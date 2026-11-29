@@ -3,3 +3,6 @@
 .brand{display:inline-flex;align-items:center;gap:9px}
 .brand-icon{width:30px;height:30px;object-fit:contain;vertical-align:middle;border-radius:7px;flex:none}
 .brand-icon:focus{outline:2px solid var(--blue)}
+
+/* Marca inteiramente branca */
+.brand,.brand span,.brand:visited,.brand:hover{color:#fff!important;text-decoration:none}
