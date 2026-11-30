@@ -1,0 +1,37 @@
+<section class="library-section" id="biblioteca" aria-labelledby="biblioteca-title"><div class="music-container">
+<div class="library-section-header"><div><span class="eyebrow">EXPLORE AS NOSSAS PASTAS</span>
+<h2 class="music-section-title" id="biblioteca-title">A biblioteca de histórias.</h2></div>
+<p>Primeiro escolha um assunto. Dentro de cada pasta, encontre os artigos publicados sobre ele.</p></div>
+{% assign library_posts = site.posts | where: "category", "musica" %}
+<div class="library-folders library-folders-v3">
+{% for folder in site.data.music_folders %}
+{% assign folder_posts = library_posts | where: "music_section", folder.slug %}
+{% assign folder_count = folder_posts.size %}
+{% if folder.slug == 'samba-de-raiz' %}{% assign folder_count = folder_count | plus: 1 %}{% endif %}
+{% capture folder_url %}/musica/{{ folder.slug }}/{% endcapture %}
+<article class="library-folder library-folder-v3">
+<a class="folder-banner folder-banner-v3 {{ folder.art }}" href="{{ folder_url | relative_url }}" aria-label="Abrir pasta {{ folder.title | escape }}">
+{% case folder.slug %}
+{% when 'artistas' %}<img loading="lazy" src="{{ '/assets/uploads/belchior-sobral.webp' | relative_url }}" alt="Ilustração artística do músico Belchior">
+{% when 'samba-de-raiz' %}<img loading="lazy" src="https://upload.wikimedia.org/wikipedia/commons/9/9c/M%C3%BAsico_Cartola.jpg" alt="Fotografia histórica de Cartola">
+{% when 'discografia' %}<img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Vinyl%20record%20close%20up.jpg?width=600" alt="Disco de vinil em fotografia">
+{% when 'memoria-afetiva' %}<img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Man%20sitting%20bench%20sunset%20%28Unsplash%29.jpg?width=600" alt="Pessoa sentada em um banco ao pôr do sol">
+{% endcase %}
+</a>
+<div class="folder-content">
+<div class="folder-head"><h3 class="folder-name"><span class="folder-icon" aria-hidden="true">▣</span>{{ folder.title | escape }}</h3>
+<span class="folder-count">{{ folder_count }} artigo(s)</span></div>
+<p class="folder-description">{{ folder.description | escape }}</p>
+<div class="folder-contents">
+<span class="folder-contents-title">DENTRO DESTA PASTA</span>
+{% if folder.slug == 'samba-de-raiz' %}<a class="folder-article" href="{{ '/musica/cartola/' | relative_url }}">Cartola, o poeta das coisas simples</a>{% endif %}
+{% for post in folder_posts limit:2 %}<a class="folder-article" href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>{% endfor %}
+{% if folder_posts.size == 0 and folder.slug != 'samba-de-raiz' %}
+<span class="folder-empty">{{ folder.pending | escape }}</span>{% endif %}
+</div>
+<a class="folder-all" href="{{ folder_url | relative_url }}">Abrir pasta {{ folder.title | escape }} →</a>
+</div></article>
+{% endfor %}
+</div>
+<p class="library-photo-credits"><a href="https://commons.wikimedia.org/wiki/File:M%C3%BAsico_Cartola.jpg" target="_blank" rel="noopener noreferrer">Cartola</a> · imagem em domínio público via Wikimedia Commons. <a href="https://commons.wikimedia.org/wiki/File:Vinyl_record_close_up.jpg" target="_blank" rel="noopener noreferrer">Vinil</a> e <a href="https://commons.wikimedia.org/wiki/File:Man_sitting_bench_sunset_(Unsplash).jpg" target="_blank" rel="noopener noreferrer">pôr do sol</a> · imagens disponibilizadas sob CC0 no Wikimedia Commons. Ilustração de Belchior: Belchior Lab.</p>
+</div></section>
