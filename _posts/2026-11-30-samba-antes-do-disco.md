@@ -46,6 +46,8 @@ Em **27 de novembro de 1916**, a Biblioteca Nacional efetuou o registro de *Pelo
 
 As rodas do **Estácio**, as escolas de samba e seus compositores tiveram papel importante nas transformações das décadas de 1920 e 1930. Partido-alto, samba de terreiro e samba-enredo expressam maneiras diferentes de criar e compartilhar música. O Ministério da Cultura destaca essa ligação entre criação coletiva, ancestralidade e transmissão entre gerações. ([Ministério da Cultura](https://www.gov.br/cultura/pt-br/assuntos/noticias/matrizes-do-samba-no-rio-de-janeiro-reunem-memoria-ancestralidade-e-criacao-coletiva/))
 
+**Ismael Silva, Bide, Nilton Bastos, Brancura e Heitor dos Prazeres**, entre outros, participam desse capítulo de transformação do samba urbano. O pesquisador Humberto M. Franceschi examina essa geração em *Samba de sambar do Estácio — 1928 a 1931*. A **Deixa Falar**, fundada no Estácio em 1928 e associada à formação das escolas de samba, é outro marco desse processo. Esses nomes ajudam a acompanhar a história; não substituem as redes de músicos e comunidades em que trabalharam. ([Instituto Moreira Salles](https://ims.com.br/publicacao/samba-de-sambar-do-estacio-1928-a-1931/), [Biblioteca Nacional](https://bndigital.bn.gov.br/artigos/cultura-popular-12-de-agosto-de-1928-no-bairro-do-estacio-no-rio-de-janeiro-e-fundada-a-deixa-falar-primeira-escola-de-samba/))
+
 Essa continuidade não pertence apenas a quem ficou famoso. Há quem componha, quem ensine a tocar, quem organize a roda e quem preserve um repertório que quase não entrou nos discos. Reconhecer os nomes conhecidos faz sentido; deixar a comunidade fora da fotografia, não.
 
 ## Para guardar junto do disco
