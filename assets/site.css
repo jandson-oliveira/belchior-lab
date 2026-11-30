@@ -46,3 +46,8 @@
 @media(max-width:800px){.music-editorial,.music-article-layout{grid-template-columns:1fr}.music-feature{min-height:310px}.music-aside{position:static}.music-topics{grid-template-columns:1fr}.music-rail{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:auto}}
 @media(max-width:560px){.music-feature{min-height:305px;padding:24px}.music-rail{grid-template-columns:1fr}.music-record{width:235px;right:-90px;top:-40px}.music-page .page-head{padding:45px 0 30px}}
 @media(prefers-reduced-motion:no-preference){.music-topic,.music-rail .card{transition:border-color .18s ease,transform .18s ease}.music-topic:hover,.music-rail .card:hover{transform:translateY(-2px)}}
+
+/* Ilustrações e créditos dos artigos — Belchior Lab */
+.article-illustration{margin:30px 0 36px;max-width:850px}
+.article-illustration img{display:block;width:100%;height:auto;border-radius:13px;border:1px solid var(--border);background:var(--surface)}
+.article-illustration figcaption{font-size:.81rem;line-height:1.5;color:var(--muted);margin-top:8px}
