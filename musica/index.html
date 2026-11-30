@@ -1,3 +1,5 @@
+---
+---
 <!doctype html>
 <html lang="pt-BR">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -46,6 +48,17 @@
 <article class="card"><span class="tag">PRIMEIRA MATÉRIA PUBLICADA</span><h3>Cartola: a poesia que o tempo não leva</h3><p>Um ensaio introdutório sobre sua vida, a Mangueira, o reconhecimento artístico e três canções para começar a escutar.</p><a class="more" href="cartola/">Ler agora →</a></article>
 <article class="card"><span class="tag">PARA APROFUNDAR</span><h3>Além da primeira escuta</h3><p>Conheça um acervo de música popular brasileira e explore a trajetória do compositor.</p><a class="more" href="https://dicionariompb.com.br/artista/cartola/" target="_blank" rel="noopener noreferrer">Consultar o Dicionário Cravo Albin →</a></article>
 </div></div></section>
+{% assign music_posts = site.posts | where: "category", "musica" %}
+{% if music_posts.size > 0 %}
+<section class="section" id="artigos"><div class="wrap"><div class="kicker">Publicações recentes</div><h2>Novas histórias de música</h2><div class="grid">
+{% for post in music_posts %}
+<article class="card"><span class="tag">{{ post.date | date: '%d/%m/%Y' }} · MÚSICA</span>
+<h3><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3>
+<p>{{ post.description | default: post.excerpt | strip_html | truncate: 150 | escape }}</p>
+<a class="more" href="{{ post.url | relative_url }}">Ler matéria →</a></article>
+{% endfor %}
+</div></div></section>
+{% endif %}
 <section class="section" id="classicos"><div class="wrap prose"><div class="kicker">Canções que permanecem</div><h2>Uma discoteca de boas histórias</h2><p>Este espaço crescerá com textos autorais sobre discos, intérpretes, contextos históricos e experiências pessoais de escuta. A ideia é valorizar a música e contar por que ela ainda importa.</p><p>Vamos indicar onde encontrar gravações oficiais quando houver referências verificadas, mas o Belchior Lab não hospedará cópias de músicas protegidas por direitos autorais.</p></div></section>
 <section class="section" id="dejavus"><div class="wrap prose"><div class="kicker">Memória afetiva</div><h2>O que uma música faz você lembrar?</h2><p>Uma canção pode nos transportar para uma casa antiga, um fim de tarde, um reencontro. Os déjà-vus musicais serão pequenos relatos sobre essas experiências, com espaço para sugestões de temas e artistas.</p><div class="callout"><strong>Quer sugerir uma história ou um artista?</strong> Você pode propor um tema por meio de uma issue no GitHub do Belchior Lab. É gratuito, mas requer uma conta GitHub.</div><p><a class="btn" href="https://github.com/jandson-oliveira/belchior-lab/issues/new">Sugerir um tema no GitHub</a></p></div></section>
 </main>
