@@ -55,4 +55,4 @@ Documentação de desenvolvimento da Dolores consultada em 30/11/2026: `docs/REA
 
 Continue: [Revarie, investigação de incidentes]({{ '/diario/revarie-investigar-antes-de-agir/' | relative_url }}) e [Revarie Flags, liberação gradual]({{ '/diario/revarie-flags-liberar-com-contexto/' | relative_url }}).
 
-*Pesquisa e redação assistidas por IA. Prévia para revisão editorial de Jandson Mendes.*
+*Pesquisa e redação assistidas por IA, com base na documentação indicada.*

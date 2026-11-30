@@ -53,4 +53,4 @@ Documentação local consultada em 30/11/2026: `README.md`, `docs/ROADMAP.md`, `
 
 Continue na [apresentação do Revarie Flags]({{ '/projetos/revarie-flags/' | relative_url }}) ou leia sobre [investigação com Revarie]({{ '/diario/revarie-investigar-antes-de-agir/' | relative_url }}).
 
-*Pesquisa e redação assistidas por IA. Prévia para revisão editorial de Jandson Mendes.*
+*Pesquisa e redação assistidas por IA, com base na documentação indicada.*

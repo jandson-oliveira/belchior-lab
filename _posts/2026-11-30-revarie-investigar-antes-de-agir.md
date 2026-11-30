@@ -55,4 +55,4 @@ Fontes locais consultadas em 30/11/2026: `README.md`, `docs/FRONTEND-INVESTIGACA
 
 Veja a [apresentação do Revarie no portal]({{ '/projetos/revarie/' | relative_url }}) e a proposta complementar do [Revarie Flags]({{ '/diario/revarie-flags-liberar-com-contexto/' | relative_url }}).
 
-*Pesquisa e redação assistidas por IA. Prévia para revisão editorial de Jandson Mendes.*
+*Pesquisa e redação assistidas por IA, com base na documentação indicada.*

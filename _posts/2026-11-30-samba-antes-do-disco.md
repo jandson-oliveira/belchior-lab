@@ -58,4 +58,4 @@ Aqui no Lab, a ideia é escutar com essa história por perto. Quando o disco gir
 
 Para continuar a leitura: [Cartola, o poeta das coisas simples]({{ '/musica/cartola/' | relative_url }}) e [a pasta Samba de raiz]({{ '/musica/samba-de-raiz/' | relative_url }}).
 
-*Pesquisa e redação assistidas por IA, com fontes indicadas no texto. Esta versão está em prévia para revisão editorial de Jandson Mendes.*
+*Pesquisa e redação assistidas por IA, com fontes indicadas no texto.*
