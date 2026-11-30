@@ -6,3 +6,43 @@
 
 /* Marca inteiramente branca */
 .brand,.brand span,.brand:visited,.brand:hover{color:#fff!important;text-decoration:none}
+
+/* Música & Déjà-vus — edição editorial */
+.music-page .page-head{border-bottom:0;padding:64px 0 46px}
+.music-page .page-head h1{font-size:clamp(2.6rem,6vw,5rem);max-width:920px;margin-bottom:17px}
+.music-page .lead{max-width:690px}
+.music-editorial{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(260px,.65fr);gap:16px;align-items:stretch}
+.music-feature{display:flex;flex-direction:column;justify-content:flex-end;min-height:370px;position:relative;overflow:hidden;border:1px solid #38404b;background:radial-gradient(circle at 88% 15%,#262f35 0,transparent 45%),#141b22;border-radius:16px;padding:38px}
+.music-feature .kicker{z-index:1;position:relative}
+.music-feature h2{font-size:clamp(2rem,4vw,3.05rem);line-height:1.12;letter-spacing:-.055em;max-width:490px;z-index:1;position:relative}
+.music-feature p{color:#b0bdc9;max-width:490px;position:relative;z-index:1}
+.music-feature a{position:relative;z-index:1}
+.music-record{position:absolute;right:-84px;top:-116px;width:315px;aspect-ratio:1;border:3px solid #454b51;border-radius:50%;opacity:.35;background:repeating-radial-gradient(circle at center,transparent 0 9px,#636c77 10px 11px,transparent 12px 17px)}
+.music-record:before{content:"";position:absolute;inset:40%;border-radius:50%;background:#5e7a95;border:8px solid #23292f}
+.music-feature .more,.music-aside .btn{margin-top:18px;display:inline-block}
+.music-rail{display:grid;grid-template-rows:1fr 1fr;gap:16px}
+.music-rail a{color:var(--text)}
+.music-rail .card{justify-content:space-between;min-height:172px}
+.music-rail .card:hover,.music-topic:hover{border-color:#627a93}
+.music-topics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.music-topic{display:block;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:25px;color:var(--text)}
+.music-topic h3{margin:7px 0 6px}.music-topic p{margin:0;color:var(--muted);font-size:.92rem}.music-topic .tag{color:#7ee787}
+.music-prelude{padding-top:0}
+.music-section-header{display:flex;align-items:baseline;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-bottom:20px}
+.music-section-header p{margin:0;color:var(--muted)}
+.music-article-head{background:linear-gradient(180deg,#141b23,#0d1117)}
+.music-meta{font-size:.82rem;color:#8995a3;margin:18px 0 0}
+.music-article-layout{display:grid;grid-template-columns:minmax(0,760px) minmax(190px,270px);align-items:start;gap:54px}
+.music-drop{font-size:1.14rem}
+.music-aside{position:sticky;top:22px}
+.music-aside-inner{background:var(--surface);padding:25px;border:1px solid var(--border);border-radius:14px}
+.music-aside-inner h3{margin:16px 0 7px}.music-aside-inner p{color:var(--muted);font-size:.93rem}
+.music-rule{border-top:1px solid var(--border);margin:25px 0}.music-aside-note{display:block;color:var(--muted);font-size:.8rem}
+.music-tracklist{border:1px solid var(--border);border-radius:12px;overflow:hidden;margin:22px 0}
+.music-tracklist>div{display:grid;grid-template-columns:38px 1fr;grid-template-rows:auto auto;gap:0 12px;padding:14px 18px;background:var(--surface);border-bottom:1px solid var(--border)}
+.music-tracklist>div:last-child{border-bottom:0}
+.music-track-num{grid-row:span 2;color:var(--blue);font-variant-numeric:tabular-nums;font-weight:700;align-self:center}
+.music-tracklist strong{font-size:.95rem}.music-tracklist small{color:var(--muted)}
+@media(max-width:800px){.music-editorial,.music-article-layout{grid-template-columns:1fr}.music-feature{min-height:310px}.music-aside{position:static}.music-topics{grid-template-columns:1fr}.music-rail{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:auto}}
+@media(max-width:560px){.music-feature{min-height:305px;padding:24px}.music-rail{grid-template-columns:1fr}.music-record{width:235px;right:-90px;top:-40px}.music-page .page-head{padding:45px 0 30px}}
+@media(prefers-reduced-motion:no-preference){.music-topic,.music-rail .card{transition:border-color .18s ease,transform .18s ease}.music-topic:hover,.music-rail .card:hover{transform:translateY(-2px)}}
