@@ -24,11 +24,11 @@
 <div class="kicker">DIÁRIO · {{ page.category | default: "ARTIGO" | upcase | escape }}</div>
 <h1>{{ page.title | escape }}</h1>
 {% if page.description %}<p class="lead">{{ page.description | escape }}</p>{% endif %}
-<p class="muted"><time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: '%d/%m/%Y' }}</time></p>
+<p class="muted">{% if page.author %}Por {{ page.author | escape }} · {% endif %}<time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: '%d/%m/%Y' }}</time>{% if page.reviewer %} · Revisão: {{ page.reviewer | escape }}{% endif %}</p>
 </div></div>
 <div class="wrap section"><article class="prose">
 {% if page.cover %}
-<figure style="margin:0 0 28px"><img src="{{ page.cover | escape }}" alt="Imagem de capa da publicação" loading="lazy" style="max-width:100%;height:auto;border-radius:12px;border:1px solid #30363d">
+<figure style="margin:0 0 28px"><img src="{{ page.cover | relative_url | escape }}" alt="{{ page.cover_alt | default: 'Imagem de capa da publicação' | escape }}" fetchpriority="high" decoding="async" style="display:block;width:100%;height:auto;border-radius:12px;border:1px solid #d4c3a9">
 {% if page.image_credit %}<figcaption class="muted" style="font-size:.8rem">{{ page.image_credit | escape }}</figcaption>{% endif %}</figure>
 {% endif %}
 {{ content }}

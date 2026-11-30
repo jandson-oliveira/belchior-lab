@@ -1,5 +1,11 @@
 # Artes do diário
 
+## Origens do samba — prévia editorial de 30/11/2026
+
+`samba-origens.webp`: capa original gerada com imagegen integrado para o artigo "Antes do disco, a roda". Ilustração retrô em creme, azul-petróleo e terracota, com pandeiro, cavaquinho e tambor em um quintal imaginado. Não representa um acontecimento, personagem ou lugar histórico específico. Não utiliza fotografia de acervo ou letras de canções. O PNG original foi preservado na saída da ferramenta; a cópia WebP no projeto apenas comprime a distribuição, sem alterações de composição.
+
+Direção do prompt: capa editorial horizontal 5:3 inspirada em capas de discos brasileiros dos anos 1960/1970, textura de serigrafia, instrumentos em natureza-morta, quintal ao entardecer, sem texto, marcas ou pessoas identificáveis. A legenda identifica o uso de IA e a natureza ilustrativa.
+
 ## Capa Feature Flags para o card da home
 
 `feature-flags-retro.jpg` foi gerada com imagegen integrado em 30/11/2026: arte editorial retrô para o card Revarie Flags, com bandeira e chave de ativação ilustrada. Não representa a interface do projeto. PNG original preservado e convertido para JPEG para uso na web.

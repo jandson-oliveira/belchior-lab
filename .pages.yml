@@ -53,6 +53,15 @@ content:
       - name: image_credit
         label: Crédito e licença da imagem
         type: string
+      - name: cover_alt
+        label: Descrição acessível da capa
+        type: string
+      - name: author
+        label: Autor
+        type: string
+      - name: reviewer
+        label: Revisor
+        type: string
       - name: body
         label: Conteúdo do artigo
         type: rich-text
