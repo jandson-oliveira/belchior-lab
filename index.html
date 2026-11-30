@@ -1,45 +1,78 @@
 <!doctype html>
 <html lang="pt-BR">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Belchior Lab: um laboratório aberto para compartilhar projetos, estudos e experiências reais em tecnologia.">
-<meta name="theme-color" content="#0d1117">
-<title>Belchior Lab — Laboratório Aberto de Tecnologia</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Belchior Lab: um diário nada convencional de tecnologia, projetos reais, DevOps e música brasileira. Entre commits e canções.">
+<meta name="theme-color" content="#172a37">
+<title>Belchior Lab — Entre commits e canções</title>
+<link rel="icon" href="assets/belchior-logo.svg?v=2" type="image/svg+xml">
 <style>
-:root{color-scheme:dark;--bg:#0d1117;--surface:#161b22;--border:#30363d;--text:#e6edf3;--muted:#919ba7;--blue:#58a6ff;--accent:#238636}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--text);background:var(--bg)}
-a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}
-.wrap{max-width:1090px;margin:auto;padding:0 26px}
-header{border-bottom:1px solid var(--border);background:#10151d}
-nav{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:15px;min-height:75px}
-.brand{font-size:1.18rem;color:var(--text);font-weight:800;letter-spacing:-.4px}.brand span{color:var(--blue)}
-.menu{display:flex;flex-wrap:wrap;gap:19px;font-size:.92rem}
-.hero{padding:88px 0 65px;border-bottom:1px solid var(--border)}
-.kicker{color:#7ee787;font-size:.82rem;font-weight:750;letter-spacing:.14em;text-transform:uppercase}
-h1{font-size:clamp(2.5rem,6vw,4.8rem);line-height:1.1;letter-spacing:-.065em;margin:15px 0 18px;max-width:760px}
-.lead{max-width:690px;font-size:1.16rem;color:var(--muted);margin:0 0 28px}
-.cta{display:flex;gap:12px;flex-wrap:wrap}.btn{border:1px solid var(--border);border-radius:8px;padding:10px 17px;color:var(--text);font-weight:650;background:var(--surface)}.btn.primary{background:#238636;border-color:#2ea043}
-section{padding:65px 0}h2{font-size:1.85rem;letter-spacing:-.035em;margin:0 0 10px}.sub{color:var(--muted);margin:0 0 25px}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
-.card{border:1px solid var(--border);background:var(--surface);padding:25px;border-radius:12px;min-height:180px;display:flex;flex-direction:column}
-.card h3{margin:0 0 8px;font-size:1.17rem}.card p{margin:0;color:var(--muted);font-size:.95rem}.card .tag{font-size:.76rem;color:#7ee787;font-weight:700;margin-top:auto;padding-top:17px}
-.diary{border-top:1px solid var(--border);background:#0b1017}.note{border-left:3px solid var(--blue);padding:10px 0 10px 20px;color:var(--muted)}footer{padding:30px 0;border-top:1px solid var(--border);color:var(--muted);font-size:.9rem}
-@media(max-width:580px){.hero{padding:58px 0}.menu{gap:12px}section{padding:48px 0}}
-.brand,.brand span,.brand:visited,.brand:hover{color:#fff!important;text-decoration:none}</style>
-<link rel="icon" href="assets/belchior-logo.svg?v=2" type="image/svg+xml"></head>
+:root{color-scheme:light;--paper:#f4eddf;--ink:#252b29;--navy:#172a37;--blue:#2861a8;--rust:#b94d38;--gold:#edb454}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}a:focus-visible{outline:3px solid #2378cc;outline-offset:4px}a:hover{text-decoration:underline}
+.container{max-width:1192px;margin:auto;padding:0 32px}
+header{background:var(--navy);color:white}nav{min-height:78px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;font-size:19px;font-weight:850;letter-spacing:-.5px;white-space:nowrap}.brand img{width:44px;height:36px;object-fit:contain}
+.nav-links{display:flex;align-items:center;gap:23px;flex-wrap:wrap;font-size:13px;font-weight:750}
+.nav-links .nav-cta{background:var(--gold);color:var(--navy);padding:10px 15px;border-radius:5px}
+.topline{background:var(--gold);color:var(--navy);font-size:11px;font-weight:850;letter-spacing:.16em;text-transform:uppercase;text-align:center;padding:9px 16px}
+.hero{display:grid;grid-template-columns:1.04fr .96fr;gap:40px;align-items:center;padding-top:55px;padding-bottom:60px}
+.eyebrow{font-weight:800;font-size:11px;letter-spacing:.19em;color:var(--rust);text-transform:uppercase;display:inline-block;border-bottom:2px solid;padding-bottom:8px}
+h1,h2,h3,p{margin-top:0}
+h1{font-family:Georgia,serif;font-size:clamp(3.5rem,6.7vw,6rem);line-height:1;letter-spacing:-.065em;margin:22px 0 26px}h1 em{font-weight:400;color:var(--rust)}
+.hero-lead{font-size:17px;line-height:1.7;max-width:510px;color:#575e59}
+.buttons{display:flex;flex-wrap:wrap;gap:12px;margin-top:27px}
+.button{display:inline-flex;align-items:center;justify-content:center;border-radius:6px;font-size:14px;font-weight:800;padding:13px 21px;transition:transform .16s ease}.button:hover{transform:translateY(-2px);text-decoration:none}
+.button.primary{background:#1b3540;color:white}.button.secondary{border:1px solid #6b7b7b;color:#263a3f}
+.collage{height:490px;position:relative}.disc{position:absolute;right:3%;top:6px;width:320px;height:320px;border-radius:50%;background:repeating-radial-gradient(circle at center,#222 0 2px,#343230 3px 5px,#242426 6px 7px);box-shadow:0 18px 42px #776b584f}.disc:after{content:"";position:absolute;inset:36%;background:#df9151;border:19px solid #171a1d;border-radius:50%}
+.portrait{position:absolute;left:2%;bottom:12px;width:72%;height:373px;border:9px solid #f9f4e8;background:#974b34;box-shadow:0 28px 60px #5d524a66;transform:rotate(-5deg);overflow:hidden}.portrait img{width:100%;height:100%;display:block;object-fit:cover;object-position:center}.portrait-label{position:absolute;left:0;right:0;bottom:0;padding:12px;background:#bb5234ef;color:white;letter-spacing:.12em;font-size:11px;font-weight:850}
+.sticky{position:absolute;right:0;bottom:31px;transform:rotate(10deg);background:var(--blue);color:white;width:153px;min-height:109px;padding:17px;box-shadow:0 10px 20px #19233133;z-index:1;font-size:18px;font-weight:850;line-height:1.1}.sticky span{display:block;margin-top:9px;font:12px/1.3 monospace;color:#d5f1fd}
+.edition{background:#1a343e;color:white;padding:52px 0 70px}.section-heading{display:flex;justify-content:space-between;align-items:end;gap:16px;border-bottom:1px solid #718089;padding-bottom:18px;margin-bottom:21px}.section-heading h2{font:500 clamp(1.85rem,3.1vw,2.55rem) Georgia,serif;margin:0}.section-heading span{font-size:11px;letter-spacing:.1em;color:#b5c5cb;font-weight:700}
+.columns{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:16px}.feature{display:flex;flex-direction:column;min-height:230px;padding:25px;background:#f8f0e2;color:#26343b;border-radius:3px;transition:transform .16s ease}.feature:hover{transform:translateY(-3px);text-decoration:none}
+.feature small{font-size:11px;font-weight:850;letter-spacing:.12em;color:#af513a}.feature h3{font:600 clamp(1.6rem,2.5vw,2.05rem)/1.1 Georgia,serif;letter-spacing:-.03em;margin:19px 0 12px}.feature p{color:#59635e;font-size:14px;margin:0}.feature strong{font-size:12px;letter-spacing:.02em;margin-top:auto;padding-top:18px}
+.feature:nth-child(2){background:#e6ad5f}.feature:nth-child(3){background:#c85839;color:white}.feature:nth-child(3) p,.feature:nth-child(3) small{color:#ffede2}
+.projects{padding:60px 0 65px}.projects h2{font:500 clamp(2rem,3vw,2.65rem) Georgia,serif;margin:0 0 12px}.projects>div>p{max-width:720px;color:#53615c;margin-bottom:28px}
+.project-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.project{border:1px solid #cdc2af;background:#fffaf0;display:flex;flex-direction:column;gap:10px;padding:24px;border-radius:3px;min-height:200px}.project:hover{border-color:#986b4b;text-decoration:none}.project .number{font:800 12px monospace;color:#a74d35}.project h3{font:600 27px Georgia,serif;margin:0}.project p{font-size:14px;color:#58625c;margin:0}.project .more{margin-top:auto;padding-top:12px;font-weight:850;font-size:13px;color:#99513c}
+.quote{background:#e5ded0;text-align:center;padding:35px 16px;font:italic 22px Georgia,serif;color:#38494c}
+footer{padding:27px 0;color:#58605c;font-size:13px}footer .container{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:990px){.hero{grid-template-columns:1fr}.collage{max-width:570px;width:100%;margin:auto}.columns{grid-template-columns:1fr 1fr}.feature:first-child{grid-column:span 2}.project-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:760px){.container{padding:0 20px}nav{padding:15px 0;align-items:flex-start;flex-direction:column}.nav-links{gap:10px 17px}.nav-links .nav-cta{padding:6px 10px}.hero{padding-top:38px;padding-bottom:44px;gap:6px}.collage{max-width:430px;height:370px}.disc{width:245px;height:245px}.portrait{height:285px}.sticky{width:125px;min-height:87px;font-size:14px}.section-heading{flex-direction:column;align-items:flex-start}.project-grid{grid-template-columns:1fr}}
+@media(max-width:550px){h1{font-size:clamp(3.4rem,13vw,4.7rem)}.columns{grid-template-columns:1fr}.feature:first-child{grid-column:auto}.collage{height:335px}.portrait{height:260px}.disc{width:215px;height:215px}.edition{padding:42px 0}.projects{padding:45px 0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.button,.feature{transition:none}}
+</style>
+</head>
 <body>
-<header><div class="wrap"><nav aria-label="Navegação principal"><a class="brand" href="#inicio"><img src="assets/belchior-logo.svg?v=2" alt="" style="height:32px;width:32px;vertical-align:middle;border-radius:7px;margin-right:6px"> Belchior<span>Lab</span></a><div class="menu"><a href="#projetos">Projetos</a><a href="sobre/">Sobre</a><a href="diario/">Diário</a><a href="musica/">Música &amp; Déjà-vus</a><a href="#laboratorios">Laboratórios</a><a href="https://github.com/jandson-oliveira/belchior-lab">GitHub</a></div></nav></div></header>
-<main id="inicio">
-<div class="hero"><div class="wrap"><div class="kicker">Laboratório aberto • Aprendizado em público</div><h1>Tecnologia se aprende construindo.</h1><p class="lead">Um espaço para acompanhar projetos de verdade, experimentos, decisões, erros e descobertas em desenvolvimento, DevOps e infraestrutura. Sem atalhos: documentando a jornada.</p><div class="cta"><a class="btn primary" href="#projetos">Explorar projetos</a><a class="btn" href="https://github.com/jandson-oliveira">Ver no GitHub</a></div></div></div>
-<section id="projetos"><div class="wrap"><h2>Projetos em construção</h2><p class="sub">O que estamos desenvolvendo e aprendendo, do primeiro commit à evolução das funcionalidades.</p><div class="cards">
-<article class="card"><h3><a href="projetos/revarie/">Revarie</a></h3><p>Explorando observabilidade, Kubernetes, incidentes e operações de infraestrutura.</p><div class="tag">PLATAFORMA · EM EVOLUÇÃO</div></article>
-<article class="card"><h3><a href="projetos/revarie-flags/">Revarie Flags</a></h3><p>Feature flags, rollout gradual, configuração remota e processos de release.</p><div class="tag">PRODUTO · EM EVOLUÇÃO</div></article>
-<article class="card"><h3><a href="sobre/">Belchior Lab</a></h3><p>Este próprio portal: uma experiência aberta de documentação e publicação técnica.</p><div class="tag">COMUNIDADE · PRIMEIRA VERSÃO</div></article></div></div></section>
-<section id="laboratorios"><div class="wrap"><h2>Laboratórios e estudos</h2><p class="sub">Experiências práticas com ferramentas que usamos para aprender.</p><div class="cards">
-<article class="card"><h3>☸ Kubernetes</h3><p>Clusters, workloads, operações, diagnósticos e experimentos reais.</p></article>
-<article class="card"><h3>⌘ Git e DevOps</h3><p>Versionamento, integração, automações, QA e boas práticas.</p></article>
-<article class="card"><h3>▤ Infraestrutura</h3><p>Azure, Proxmox, máquinas virtuais, redes e infraestrutura como código.</p></article></div></div></section>
-<section id="musica" class="diary"><div class="wrap"><div class="kicker">NOVA SEÇÃO · CULTURA</div><h2>Música &amp; Déjà-vus</h2><p class="sub">Música brasileira, memórias e samba de raiz. A primeira matéria é dedicada a Cartola e às canções que o tempo não leva.</p><div class="cta"><a class="btn" href="musica/">Explorar a revista cultural</a><a class="btn" href="musica/cartola/">Ler: Cartola e a poesia do samba</a></div></div></section>
-<section id="diario" class="diary"><div class="wrap"><h2>Diário de construção</h2><p class="sub">Já publicamos nosso primeiro relato técnico: um laboratório Kubernetes K3s na Azure com Terraform e o Revarie Flags.</p><div class="note">O objetivo não é mostrar apenas o resultado final, mas compartilhar como cada solução foi construída, testada e melhorada.</div><p><a class="btn" href="diario/">Ler o diário técnico</a> <a class="btn" href="diario/k3s-azure/">Primeiro artigo: Kubernetes na Azure</a></p></div></section>
-</main><footer><div class="wrap">Belchior Lab · Conteúdo educacional aberto · <a href="https://github.com/jandson-oliveira/belchior-lab">Acompanhe o projeto no GitHub</a></div></footer>
+<header><div class="container"><nav aria-label="Navegação principal">
+<a class="brand" href="./"><img src="assets/belchior-logo.svg?v=2" alt="" width="44" height="36">Belchior Lab</a>
+<div class="nav-links"><a href="diario/">Diário</a><a href="#projetos">Projetos</a><a href="musica/">Música &amp; Déjà-vus</a><a href="sobre/">Sobre</a><a class="nav-cta" href="diario/">Ler as histórias ↗</a></div>
+</nav></div></header>
+<div class="topline">Desenvolvimento · Experimentação · Música brasileira</div>
+<main>
+<section class="hero container" aria-labelledby="home-title">
+<div><span class="eyebrow">Um diário nada convencional</span><h1 id="home-title">Entre<br>commits<br><em>e canções.</em></h1>
+<p class="hero-lead">Um caderno aberto de tecnologia real: projetos, erros, descobertas e histórias contadas sem gravata. E, quando o terminal descansa, toca música brasileira.</p>
+<div class="buttons"><a class="button primary" href="diario/">Comece pelo diário ↗</a><a class="button secondary" href="musica/">Explore a música</a></div></div>
+<div class="collage" aria-label="Colagem com disco de vinil e ilustração artística de Belchior">
+<div class="disc" aria-hidden="true"></div>
+<div class="portrait"><img src="assets/uploads/belchior-palco.webp" alt="Ilustração artística de Belchior cantando no palco" width="540" height="450" fetchpriority="high"><div class="portrait-label">BELCHIOR LAB · MÚSICA &amp; MEMÓRIA</div></div>
+<div class="sticky" aria-hidden="true">CÓDIGO<br>NA MÃO!<span>git push origin vida</span></div>
+</div></section>
+<section class="edition" aria-labelledby="edicao-title"><div class="container">
+<div class="section-heading"><h2 id="edicao-title">As histórias desta edição</h2><span>TECNOLOGIA NA PRÁTICA · CULTURA COMO RESPIRO</span></div>
+<div class="columns">
+<a class="feature" href="projetos/revarie/"><small>01 / NA BANCADA</small><h3>O que o cluster está tentando dizer?</h3><p>Revarie, Kubernetes e o prazer de investigar o que acontece por trás das telas.</p><strong>CONHECER O REVARIE →</strong></a>
+<a class="feature" href="diario/site-no-ar-antes-do-dominio/"><small>02 / DIÁRIO TÉCNICO</small><h3>Um site no ar. Um domínio a caminho.</h3><p>Como publicar primeiro e complicar depois — com método.</p><strong>LER O RELATO →</strong></a>
+<a class="feature" href="musica/cartola/"><small>03 / DISCO DA VEZ</small><h3>Cartola e as palavras que ficam.</h3><p>Histórias da música brasileira para acompanhar a caminhada.</p><strong>LER A MATÉRIA →</strong></a>
+</div></div></section>
+<section class="projects" id="projetos" aria-labelledby="projetos-title"><div class="container">
+<span class="eyebrow">A bancada de experimentos</span><h2 id="projetos-title">Projetos que saem do papel.</h2><p>Construção, testes e decisões reais — do Kubernetes às feature flags, sem esconder as partes difíceis.</p>
+<div class="project-grid">
+<a class="project" href="projetos/revarie/"><span class="number">01 · PLATAFORMA</span><h3>Revarie</h3><p>Observabilidade, operações Kubernetes, diagnóstico de incidentes e recuperação.</p><span class="more">Explorar projeto →</span></a>
+<a class="project" href="projetos/revarie-flags/"><span class="number">02 · FEATURE FLAGS</span><h3>Revarie Flags</h3><p>Rollouts progressivos, configuração remota e segurança das publicações.</p><span class="more">Explorar projeto →</span></a>
+<a class="project" href="diario/"><span class="number">03 · DIÁRIO ABERTO</span><h3>Notas do laboratório</h3><p>Aprendizados com Git, infraestrutura, automação, testes e experimentos cotidianos.</p><span class="more">Ler publicações →</span></a>
+</div></div></section>
+<div class="quote">“O laboratório é aberto. A curiosidade também.”</div>
+</main>
+<footer><div class="container"><span>Belchior Lab · Tecnologia, cultura e aprendizado aberto</span><span><a href="https://github.com/jandson-oliveira/belchior-lab">Repositório no GitHub</a> · <a href="sobre/">Sobre o projeto</a></span></div></footer>
 </body></html>
