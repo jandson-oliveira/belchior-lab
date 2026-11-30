@@ -9,9 +9,25 @@ Imagine a cena: um jovem cearense, cheio de livros, perguntas e ideias, decide q
 
 E sim: antes de qualquer coisa, precisamos falar do bigode. Difícil encontrar outro artista brasileiro cuja silhueta seja reconhecível por dois traços de cabelo no rosto. Mas, se o bigode chamava atenção, eram as palavras que faziam as pessoas parar para ouvir.
 
+{% assign imagem_belchior_capa = site.static_files | where: "path", "/assets/uploads/belchior-capa.webp" | first %}
+{% if imagem_belchior_capa %}
+<figure class="article-illustration">
+  <img src="{{ '/assets/uploads/belchior-capa.webp' | relative_url }}" alt="Ilustração artística de Belchior, cabelo ondulado e bigode marcante, com violão e colagem de tons quentes." loading="lazy" decoding="async">
+  <figcaption>Ilustração artística gerada por IA para o Belchior Lab. Não é fotografia histórica.</figcaption>
+</figure>
+{% endif %}
+
 ## Um menino de Sobral com música por todos os lados
 
 Belchior nasceu em **26 de outubro de 1946**, em **Sobral, no Ceará**. Seu nome completo era daqueles que exigem fôlego: **Antônio Carlos Gomes Belchior Fontenelle Fernandes**.
+
+{% assign imagem_belchior_sobral = site.static_files | where: "path", "/assets/uploads/belchior-sobral.webp" | first %}
+{% if imagem_belchior_sobral %}
+<figure class="article-illustration">
+  <img src="{{ '/assets/uploads/belchior-sobral.webp' | relative_url }}" alt="Ilustração imaginativa de Belchior em ambiente inspirado no interior do Ceará, com livros e violão." loading="lazy" decoding="async">
+  <figcaption>Interpretação artística gerada por IA, inspirada na trajetória de Belchior no Ceará. Cena ilustrativa, não documental.</figcaption>
+</figure>
+{% endif %}
 
 A música já fazia parte da família. O pai tocava instrumentos de sopro; a mãe cantava no coro da igreja. Belchior cresceu entre rádio, canto, poesia e a cultura popular do interior cearense. Antes de ser conhecido no Brasil inteiro, já convivia com melodias e histórias que certamente ampliaram seu repertório.
 
@@ -40,6 +56,14 @@ A história ficou ainda mais interessante quando Elis também interpretou canç�
 Se a vida artística fosse um filme, **1976** seria aquele momento em que a trilha sonora fica mais alta.
 
 Foi nesse ano que Belchior lançou **_Alucinação_**, álbum que se tornou um marco de sua carreira e da MPB. O disco reúne canções como *Apenas um Rapaz Latino-Americano*, *Como Nossos Pais*, *Velha Roupa Colorida* e a faixa-título.
+
+{% assign imagem_belchior_palco = site.static_files | where: "path", "/assets/uploads/belchior-palco.webp" | first %}
+{% if imagem_belchior_palco %}
+<figure class="article-illustration">
+  <img src="{{ '/assets/uploads/belchior-palco.webp' | relative_url }}" alt="Ilustração artística de Belchior cantando e tocando violão diante de um microfone vintage." loading="lazy" decoding="async">
+  <figcaption>Ilustração original gerada por IA para o Belchior Lab. Não representa uma apresentação específica.</figcaption>
+</figure>
+{% endif %}
 
 O encanto não estava apenas no som. Belchior cantava sobre juventude, transformações, contradições, identidade e sobre essa sensação de que o mundo muda depressa demais — enquanto nós tentamos entendê-lo.
 
