@@ -2,9 +2,10 @@
 title: "Como nasce o Belchior Lab: do repositório ao primeiro site"
 date: 2026-11-29
 category: tecnologia
-description: "Os primeiros passos para criar um portal público, didático e gratuito usando GitHub Pages."
+description: Os primeiros passos para criar um portal público, didático e
+  gratuito usando GitHub Pages. Uma jornada de aprendizado que está apenas
+  começando.
 ---
-
 O **Belchior Lab** nasceu como um lugar para mostrar a jornada, não somente o resultado final. Aqui cabem experimentos com Kubernetes, ferramentas de desenvolvimento, samba de raiz, discos antigos e tudo que desperte curiosidade.
 
 ## O que precisamos para ter um site?
@@ -32,3 +33,4 @@ O laboratório também tem uma seção chamada **Música & Déjà-vus**, dedicad
 Vamos aprender a publicar artigos com imagens autorizadas, melhorar a documentação dos projetos e registrar cada descoberta de forma acessível. As pessoas poderão acompanhar tudo pelo site público e pelo histórico do GitHub.
 
 > Este portal é educacional e foi planejado sem despesas recorrentes de hospedagem. O domínio personalizado continua em preparação.
+
