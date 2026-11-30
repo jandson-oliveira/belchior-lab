@@ -2,6 +2,7 @@
 title: "Belchior: o rapaz de Sobral que resolveu cantar o mundo"
 date: 2026-11-29
 category: musica
+music_section: artistas
 description: "De Sobral ao disco Alucinação: a história de Belchior, entre seminário, medicina, poesia e um bigode que virou marca registrada."
 ---
 

@@ -11,6 +11,7 @@
 <meta property="og:description" content="Canções que o tempo não leva: música brasileira, vitrola e histórias de discos.">
 <link rel="icon" href="{{ '/assets/belchior-logo.svg' | relative_url }}" type="image/svg+xml">
 <link rel="stylesheet" href="{{ '/assets/music-vinyl.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/music-library.css' | relative_url }}">
 <title>Música &amp; Déjà-vus · Belchior Lab</title>
 </head>
 <body class="music-experience">
@@ -76,6 +77,7 @@
 <a class="memory-card" href="{{ '/musica/cartola/' | relative_url }}"><div class="memory-art cartola" aria-hidden="true"></div><div class="memory-body"><span class="memory-label">CARTOLA · SAMBA DE RAIZ</span><h3>Cartola, o poeta das coisas simples</h3><p>O compositor da Mangueira e as canções que permaneceram.</p><span class="memory-more">Ler a matéria →</span></div></a>
 <a class="memory-card" href="#dejavus"><div class="memory-art records" aria-hidden="true"></div><div class="memory-body"><span class="memory-label">DÉJÀ-VUS · MEMÓRIA AFETIVA</span><h3>A música como máquina do tempo</h3><p>Aquelas canções que devolvem um lugar, uma conversa ou um fim de tarde.</p><span class="memory-more">Conhecer a proposta →</span></div></a>
 </div></div></section>
+{% include music-library.html %}
 {% assign music_posts = site.posts | where: "category", "musica" %}
 {% if music_posts.size > 0 %}
 <section class="music-archive" id="artigos"><div class="music-container">
