@@ -1,0 +1,40 @@
+/* Paisagem contínua aprovada para todo o portal. */
+body {
+  isolation:isolate;
+  background:#f4eddf !important;
+}
+body::before {
+  content:"";
+  position:fixed;
+  inset:0;
+  z-index:-1;
+  pointer-events:none;
+  background-image:linear-gradient(90deg,#f4eddfeb,#f4eddfcc),url("music-v4/memory-city.webp");
+  background-size:cover;
+  background-position:center;
+  background-repeat:no-repeat;
+}
+/* A mesma paisagem continua entre as seções, sem novos recortes de imagens. */
+body.home-dejavu .hero-backdrop,
+body.home-dejavu .projects,
+body.home-dejavu .latest,
+body.home-dejavu .guestbook,
+body.home-dejavu .quote,
+body.articles-page .page-head,
+body.editorial-page .page-head,
+body.music-experience .music-hero,
+body .footer {
+  background:transparent !important;
+}
+/* Seções de contraste conservam a leitura clara sobre o verde-petróleo. */
+body.home-dejavu .edition,
+body.home-dejavu .newsletter,
+body.home-dejavu .contact {
+  background:#082e35eb !important;
+}
+@media(max-width:650px) {
+  body::before {
+    background-image:linear-gradient(#f4eddfdd,#f4eddfe8),url("music-v4/memory-city.webp");
+    background-position:58% center;
+  }
+}
