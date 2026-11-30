@@ -1,0 +1,20 @@
+- slug: artistas
+  title: "Artistas"
+  art: artists
+  description: "Vidas e trajetórias de quem escreveu a trilha sonora das nossas histórias."
+  pending: "Os primeiros perfis de artistas estão a caminho."
+- slug: samba-de-raiz
+  title: "Samba de raiz"
+  art: samba
+  description: "A poesia do samba, a Mangueira, os compositores e as canções que atravessam gerações."
+  pending: "Novas histórias de samba estão a caminho."
+- slug: discografia
+  title: "Discografia"
+  art: discography
+  description: "Discos, álbuns, capas, curiosidades e histórias de gravações."
+  pending: "Em preparação: novas leituras sobre discos marcantes."
+- slug: memoria-afetiva
+  title: "Memória afetiva"
+  art: memories
+  description: "A música que nos devolve pessoas, lugares e os momentos mais simples."
+  pending: "Em preparação: crônicas e lembranças musicais."
