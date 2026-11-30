@@ -1,0 +1,5 @@
+# Token público do beacon, fornecido pelo Cloudflare Web Analytics.
+# Nunca inserir senha, chave de API ou token de administração.
+enabled: true
+hostname: "belchior.is-a.dev"
+cloudflare_token: "8d43ab1608ef4726a44a28fae5dbe240"
