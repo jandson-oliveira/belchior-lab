@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#052832">
+<meta name="description" content="{{ page.description | escape }}">
+<title>{{ page.title | escape }} · Música &amp; Déjà-vus · Belchior Lab</title>
+<link rel="icon" href="{{ '/assets/belchior-logo.svg' | relative_url }}" type="image/svg+xml">
+<link rel="stylesheet" href="{{ '/assets/music-vinyl.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/music-library.css' | relative_url }}">
+</head>
+<body class="music-experience">
+<header class="music-header"><div class="music-container music-header-inner">
+<a class="music-logo" href="{{ '/' | relative_url }}"><img src="{{ '/assets/belchior-logo.svg' | relative_url }}" alt="" width="47" height="42">Belchior <span>Lab</span></a>
+<nav class="music-nav" aria-label="Navegação principal">
+<a href="{{ '/' | relative_url }}">Início</a>
+<a href="{{ '/diario/' | relative_url }}">Diário</a>
+<a href="{{ '/#projetos' | relative_url }}">Projetos</a>
+<a href="{{ '/musica/' | relative_url }}" aria-current="page">Música &amp; Déjà-vus</a>
+<a href="{{ '/sobre/' | relative_url }}">Sobre</a>
+</nav></div></header>
+<main>
+<section class="library-category-hero"><div class="music-container">
+<nav class="library-breadcrumb" aria-label="Caminho da biblioteca"><a href="{{ '/' | relative_url }}">Início</a><span aria-hidden="true">/</span><a href="{{ '/musica/' | relative_url }}">Música &amp; Déjà-vus</a><span aria-hidden="true">/</span><strong aria-current="page">{{ page.title | escape }}</strong></nav>
+<span class="eyebrow">Biblioteca de Música &amp; Déjà-vus</span>
+<h1>{{ page.title | escape }}</h1>
+<p>{{ page.description | escape }}</p>
+</div></section>
+<section class="library-category-list"><div class="music-container">
+{% assign music_posts = site.posts | where: "category", "musica" %}
+{% assign section_posts = music_posts | where: "music_section", page.section %}
+<div class="library-category-bar"><h2>Artigos nesta pasta</h2><label for="library-search" class="folder-description">Filtrar nesta pasta:
+<input id="library-search" class="library-search" type="search" placeholder="Pesquisar artigos…" autocomplete="off" aria-label="Pesquisar artigos nesta categoria"></label></div>
+<div class="library-post-list" id="library-post-list">
+{% if page.section == 'samba-de-raiz' %}
+<article class="library-post" data-library-item>
+<small>Samba de raiz · Cartola</small>
+<h3>Cartola, o poeta das coisas simples</h3>
+<p>Uma história sobre o compositor, a Mangueira e as canções que o tempo não leva.</p>
+<a href="{{ '/musica/cartola/' | relative_url }}">Ler matéria →</a>
+</article>
+{% endif %}
+{% for post in section_posts %}
+<article class="library-post" data-library-item>
+<small><time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: '%d/%m/%Y' }}</time> · {{ page.title | escape }}</small>
+<h3>{{ post.title | escape }}</h3>
+<p>{{ post.description | default: post.excerpt | strip_html | truncate: 170 | escape }}</p>
+<a href="{{ post.url | relative_url }}">Ler artigo →</a>
+</article>
+{% endfor %}
+</div>
+<p class="library-no-results" id="library-no-results" hidden>Nenhum artigo encontrado para a busca.</p>
+{% if section_posts.size == 0 and page.section != 'samba-de-raiz' %}
+<p class="library-no-results" id="library-empty">Esta pasta está aberta para novas histórias. Os próximos artigos aparecerão aqui automaticamente.</p>
+{% endif %}
+<nav class="library-pagination" aria-label="Páginas de artigos" hidden>
+<button type="button" id="library-prev">← Anterior</button><span data-page-label aria-live="polite"></span><button type="button" id="library-next">Próxima →</button>
+</nav>
+<p class="folder-description"><a href="{{ '/musica/' | relative_url }}">← Voltar para a vitrola e as outras pastas</a></p>
+</div></section>
+</main>
+<footer class="music-footer"><div class="music-container music-footer-inner"><span>Belchior Lab · Tecnologia, música e memória.</span><a href="{{ '/musica/' | relative_url }}">Todas as pastas da biblioteca</a></div></footer>
+<script src="{{ '/assets/music-library.js' | relative_url }}" defer></script>
+</body></html>
