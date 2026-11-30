@@ -1,0 +1,52 @@
+# Editor gratuito em https://app.pagescms.org
+# Os arquivos do Belchior Lab continuam hospedados no GitHub.
+# Nunca configurar ações do GitHub Actions neste CMS.
+media:
+  input: assets/uploads
+  output: /belchior-lab/assets/uploads
+
+content:
+  - name: artigos
+    label: Artigos do Belchior Lab
+    type: collection
+    path: _posts
+    filename: "{year}-{month}-{day}-{primary}.md"
+    view:
+      fields: [title, date, category]
+      primary: title
+      sort: [date, title]
+      default:
+        sort: date
+        order: desc
+    fields:
+      - name: title
+        label: Título do artigo
+        type: string
+        required: true
+      - name: date
+        label: Data de publicação
+        type: date
+        required: true
+      - name: category
+        label: Categoria
+        type: select
+        options:
+          values:
+            - tecnologia
+            - musica
+            - laboratorios
+      - name: description
+        label: Resumo
+        type: text
+      - name: cover
+        label: Imagem de capa
+        type: image
+      - name: image_credit
+        label: Crédito e licença da imagem
+        type: string
+      - name: body
+        label: Conteúdo do artigo
+        type: rich-text
+settings:
+  content:
+    merge: true
