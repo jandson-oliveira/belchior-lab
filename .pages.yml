@@ -3,7 +3,7 @@
 # Nunca configurar ações do GitHub Actions neste CMS.
 media:
   input: assets/uploads
-  output: /belchior-lab/assets/uploads
+  output: /assets/uploads
 
 content:
   - name: artigos

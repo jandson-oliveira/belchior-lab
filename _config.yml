@@ -1,8 +1,8 @@
 title: "Belchior Lab"
 description: "Laboratório aberto de tecnologia, música brasileira e memórias."
 lang: "pt-BR"
-url: "https://jandson-oliveira.github.io"
-baseurl: "/belchior-lab"
+url: "https://belchior.is-a.dev"
+baseurl: ""
 markdown: kramdown
 permalink: "/diario/:title/"
 defaults:
