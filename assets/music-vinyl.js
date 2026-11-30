@@ -18,6 +18,17 @@
   const holder = $("spotify-embed"), status = $("playback-status");
   if (!holder || !status) return;
   const playButton = $("toggle-play"), record = $("vinyl-disc"), led = $("turntable-led");
+  const disclosure = $("spotify-disclosure");
+  const progress = $("player-progress"), clock = $("player-current"), durationLabel = $("player-duration");
+  const formatTime = ms => {
+    const seconds = Math.max(0, Math.floor(ms / 1000));
+    return Math.floor(seconds / 60) + ":" + String(seconds % 60).padStart(2, "0");
+  };
+  function resetClock() {
+    if (progress) { progress.max = 100; progress.value = 0; }
+    if (clock) clock.textContent = "0:00";
+    if (durationLabel) durationLabel.textContent = "—:—";
+  }
   const discButtons = Array.from(document.querySelectorAll("[data-disc]"));
   let selected = 0, controller = null, fallback = false, isPlaying = false;
 
@@ -41,13 +52,13 @@
     iframe.title = "Player Spotify — " + albums[selected].title;
     iframe.src = embedUrl(albums[selected]);
     iframe.width = "100%";
-    iframe.height = "352";
+    iframe.height = "152";
     iframe.loading = "lazy";
     iframe.setAttribute("allow", "autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture");
     iframe.setAttribute("allowfullscreen", "");
     holder.replaceChildren(iframe);
     playButton.disabled = true;
-    status.textContent = "Use os botões dentro do player oficial do Spotify para reproduzir ou pausar.";
+    status.textContent = "Abra o player oficial do Spotify para reproduzir ou pausar.";
   }
 
   function setAlbum(index) {
@@ -59,9 +70,11 @@
     $("spotify-open").href = albumUrl(album);
     discButtons.forEach((button, i) => button.setAttribute("aria-pressed", String(i === selected)));
     updatePlaybackState(false);
+    resetClock();
     if (controller) {
       try {
         // Troca só o álbum. Não inicia áudio sem ação do visitante.
+        controller.pause();
         controller.loadEntity(albumUrl(album));
         status.textContent = album.title + " selecionado. Toque no player oficial do Spotify para ouvir.";
       } catch (error) {
@@ -87,10 +100,12 @@
 
   playButton.addEventListener("click", () => {
     if (!controller) {
+      if (disclosure) disclosure.open = true;
       status.textContent = "Use os controles dentro do Spotify.";
       return;
     }
     try {
+      if (disclosure) disclosure.open = true;
       if (isPlaying) controller.pause();
       else controller.play();
       status.textContent = "Comando enviado ao Spotify. Se necessário, use o botão no player.";
@@ -104,7 +119,7 @@
     if (fallback || controller || !IFrameAPI || typeof IFrameAPI.createController !== "function") return;
     try {
       IFrameAPI.createController(holder, {
-        url: albumUrl(albums[selected]), width: "100%", height: 352
+        url: albumUrl(albums[selected]), width: "100%", height: 152
       }, function (embedController) {
         if (fallback) {
           if (embedController && typeof embedController.destroy === "function") embedController.destroy();
@@ -118,6 +133,11 @@
           if (!state) return;
           const playing = !state.isPaused && !state.isBuffering;
           updatePlaybackState(playing);
+          if (Number.isFinite(state.duration) && state.duration > 0 && Number.isFinite(state.position)) {
+            if (progress) { progress.max = state.duration; progress.value = Math.max(0, Math.min(state.duration, state.position)); }
+            if (clock) clock.textContent = formatTime(state.position);
+            if (durationLabel) durationLabel.textContent = formatTime(state.duration);
+          }
           status.textContent = playing
             ? "Tocando pelo Spotify."
             : (state.isBuffering ? "Spotify carregando a faixa…" : "Reprodução pausada no Spotify.");
@@ -127,5 +147,12 @@
       createNativeEmbed();
     }
   };
+  if (disclosure) disclosure.addEventListener("toggle", function () {
+    // Nunca deixar áudio tocando com o player oficial escondido.
+    if (!disclosure.open && isPlaying && controller) {
+      controller.pause();
+    }
+  });
+  resetClock();
   window.setTimeout(createNativeEmbed, 9000);
 })();
