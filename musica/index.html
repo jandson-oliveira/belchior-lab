@@ -2,65 +2,103 @@
 ---
 <!doctype html>
 <html lang="pt-BR">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#0d1117">
-<meta name="description" content="Música & Déjà-vus no Belchior Lab: Cartola, Belchior, samba de raiz, discos antigos e memórias musicais.">
-<link rel="icon" href="../assets/belchior-logo.svg?v=2" type="image/svg+xml">
-<link rel="stylesheet" href="../assets/site.css">
-<title>Música & Déjà-vus · Belchior Lab</title>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#052832">
+<meta name="description" content="Música & Déjà-vus no Belchior Lab: uma vitrola virtual com álbuns oficiais do Spotify, histórias de Belchior e Cartola, samba de raiz e memórias.">
+<meta property="og:title" content="Música & Déjà-vus — Belchior Lab">
+<meta property="og:description" content="Canções que o tempo não leva: música brasileira, vitrola e histórias de discos.">
+<link rel="icon" href="{{ '/assets/belchior-logo.svg' | relative_url }}" type="image/svg+xml">
+<link rel="stylesheet" href="{{ '/assets/music-vinyl.css' | relative_url }}">
+<title>Música &amp; Déjà-vus · Belchior Lab</title>
 </head>
-<body class="music-page">
-<header class="site-head"><div class="wrap nav">
-<a class="brand" href="../"><img class="brand-icon" src="../assets/belchior-logo.svg?v=2" alt=""> Belchior<span>Lab</span></a>
-<nav class="links" aria-label="Navegação principal"><a href="../">Início</a><a href="../sobre/">Sobre</a><a href="../#projetos">Projetos</a><a href="../diario/">Diário</a><a aria-current="page" href="./">Música &amp; Déjà-vus</a></nav>
-</div></header>
+<body class="music-experience">
+<header class="music-header"><div class="music-container music-header-inner">
+<a class="music-logo" href="{{ '/' | relative_url }}"><img src="{{ '/assets/belchior-logo.svg' | relative_url }}" alt="" width="47" height="42">Belchior <span>Lab</span></a>
+<nav class="music-nav" aria-label="Navegação principal">
+<a href="{{ '/' | relative_url }}">Início</a>
+<a href="{{ '/diario/' | relative_url }}">Diário</a>
+<a href="{{ '/#projetos' | relative_url }}">Projetos</a>
+<a href="{{ '/musica/' | relative_url }}" aria-current="page">Música &amp; Déjà-vus</a>
+<a href="{{ '/sobre/' | relative_url }}">Sobre</a>
+</nav></div></header>
 <main>
-<header class="page-head"><div class="wrap">
-<div class="kicker">Cultura · Discos · Memória</div>
-<h1>Canções que o tempo não leva.</h1>
-<p class="lead">Uma coleção de histórias sobre a música que nos acompanha. De Belchior a Cartola, do samba de raiz aos discos antigos que ainda fazem sentido hoje.</p>
-</div></header>
-<section class="music-prelude"><div class="wrap">
-<div class="music-editorial">
-<article class="music-feature">
-<div class="music-record" aria-hidden="true"></div>
-<div class="kicker">Matéria de capa · Samba de raiz</div>
-<h2>Cartola, o poeta das coisas simples</h2>
-<p>Uma homenagem à sensibilidade do compositor, à história da Mangueira e às canções que permanecem vivas.</p>
-<a class="btn primary" href="cartola/">Ler a matéria completa</a>
-</article>
-<div class="music-rail">
-<article class="card"><div><span class="tag">NOVA MATÉRIA · BELCHIOR</span><h3>O rapaz de Sobral que resolveu cantar o mundo</h3><p>Uma história descontraída, do seminário e da medicina ao álbum <em>Alucinação</em>.</p></div><a class="more" href="../diario/belchior-de-sobral-para-o-brasil/">Ler a história de Belchior →</a></article>
-<article class="card"><div><span class="tag">MEMÓRIA AFETIVA</span><h3>A música como máquina do tempo</h3><p>Há canções que nos devolvem lugares, vozes e momentos.</p></div><a class="more" href="#dejavus">Conhecer a proposta →</a></article>
+<section class="music-hero"><div class="music-container">
+<div class="music-hero-copy"><span class="eyebrow">Cultura · Discos · Memória</span>
+<h1>Música <em>&amp; Déjà-vus</em></h1>
+<p class="music-subtitle">Canções que o tempo não leva.</p>
+<p class="music-intro">Um canto do Belchior Lab para discos, memórias, samba de raiz e músicas que continuam dizendo muito. Aqui a tecnologia dá uma mãozinha para a saudade tocar.</p>
+</div></div>
+<div class="music-hero-art" aria-hidden="true"><img src="{{ '/assets/uploads/belchior-capa.webp' | relative_url }}" alt="" width="360" height="360"></div>
+</section>
+<section class="music-player-section" aria-label="Vitrola Belchior Lab"><div class="music-container"><div class="music-player-shell">
+<div class="turntable-scene" aria-label="Ilustração de uma vitrola de madeira com disco de vinil e braço">
+<div class="turntable-top">
+<div class="record" id="vinyl-disc" aria-hidden="true"></div>
+<div class="tonearm" aria-hidden="true"></div>
+<span class="turntable-badge">Belchior Lab &lt;/&gt;</span>
+<span class="turntable-led" id="turntable-led" aria-hidden="true"></span>
+</div></div>
+<div class="player-panel">
+<div class="player-flag">DISCO SELECIONADO · SPOTIFY OFICIAL</div>
+<h2 class="player-title" id="album-title">Alucinação</h2>
+<p class="player-meta" id="album-meta">Belchior · 1976 · MPB</p>
+<p class="player-note" id="album-note">Um disco para ouvir com atenção: palavra, inquietação e um Brasil inteiro nas entrelinhas.</p>
+<div class="spotify-holder" id="spotify-embed" aria-label="Player oficial do Spotify">
+<p id="spotify-loading" style="color:#fff;padding:20px;margin:0;font-size:14px">Carregando o player oficial do Spotify…</p>
+<noscript><iframe title="Ouvir Alucinação de Belchior no Spotify" src="https://open.spotify.com/embed/album/2AwtTIdUFaUl69alioeFut" width="100%" height="352" style="border:0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe></noscript>
 </div>
+<p class="embed-explainer">O Spotify fornece o áudio e os controles das faixas. A reprodução pode exigir login e variar por país ou dispositivo. Ajuste o volume pelo Spotify ou pelo aparelho.</p>
+<div class="player-controls" aria-label="Controles da coleção">
+<button type="button" id="previous-disc" aria-label="Selecionar disco anterior" title="Disco anterior">⏮</button>
+<button type="button" class="main-play" id="toggle-play" aria-label="Reproduzir no Spotify" title="Reproduzir ou pausar" disabled>▶</button>
+<button type="button" id="next-disc" aria-label="Selecionar próximo disco" title="Próximo disco">⏭</button>
 </div>
+<p id="playback-status" class="playback-state" role="status" aria-live="polite">Iniciando conexão com o Spotify…</p>
+<a class="spotify-external" id="spotify-open" target="_blank" rel="noopener noreferrer" href="https://open.spotify.com/album/2AwtTIdUFaUl69alioeFut">Abrir este álbum no Spotify ↗</a>
+</div>
+</div></div></section>
+<section class="shelf" id="discos"><div class="music-container">
+<div class="music-section-line"><div><span class="eyebrow">A agulha escolhe a história</span><h2 class="music-section-title">Trocar disco.</h2><p class="music-section-sub">Escolha um álbum para carregar no player. A reprodução não começa automaticamente.</p></div></div>
+<div class="record-grid" aria-label="Seleção de discos">
+<button class="record-choice" type="button" data-disc="0" aria-pressed="true"><span class="record-cover" aria-hidden="true"><span class="cover-number">01</span></span><span class="genre">MPB · 1976</span><strong>Alucinação</strong><small>Belchior · Canções que inquietam e acompanham.</small></button>
+<button class="record-choice" type="button" data-disc="1" aria-pressed="false"><span class="record-cover" aria-hidden="true"><span class="cover-number">02</span></span><span class="genre">Samba · 1976</span><strong>Cartola (1976)</strong><small>Cartola · Poesia, delicadeza e vida em canção.</small></button>
+<button class="record-choice" type="button" data-disc="2" aria-pressed="false"><span class="record-cover" aria-hidden="true"><span class="cover-number">03</span></span><span class="genre">Samba · 1977</span><strong>Verde Que Te Quero Rosa</strong><small>Cartola · Outra visita à sensibilidade do mestre.</small></button>
+<button class="record-choice" type="button" data-disc="3" aria-pressed="false"><span class="record-cover" aria-hidden="true"><span class="cover-number">04</span></span><span class="genre">MPB · 1974</span><strong>Belchior (1974)</strong><small>Belchior · Os primeiros registros de uma voz singular.</small></button>
+</div>
+<p class="record-shelf-footer">As imagens dos cartões são artes gráficas originais do Belchior Lab, não reproduções de capas oficiais. As capas e músicas oficiais aparecem dentro do Spotify.</p>
 </div></section>
-<section class="section" id="colecoes"><div class="wrap">
-<div class="music-section-header"><div><div class="kicker">Coleções</div><h2>Três maneiras de escutar</h2></div><p>Um espaço para descobrir, revisitar e compartilhar.</p></div>
-<div class="music-topics">
-<a class="music-topic" href="#samba"><span class="tag">01 · TRADIÇÃO</span><h3>Samba de raiz</h3><p>Histórias de compositores, rodas de samba e canções que atravessam o tempo.</p></a>
-<a class="music-topic" href="#classicos"><span class="tag">02 · DISCOGRAFIA</span><h3>Clássicos brasileiros</h3><p>Álbuns, intérpretes e canções que marcaram épocas, sem pressa para ouvir.</p></a>
-<a class="music-topic" href="#dejavus"><span class="tag">03 · MEMÓRIA</span><h3>Déjà-vus musicais</h3><p>A lembrança que aparece inesperadamente quando uma música começa.</p></a>
-</div>
-</div></section>
-<section class="section" id="samba"><div class="wrap"><div class="music-section-header"><div><div class="kicker">Em destaque</div><h2>Cartola e a história do samba</h2></div></div>
-<div class="grid">
-<article class="card"><span class="tag">PRIMEIRA MATÉRIA PUBLICADA</span><h3>Cartola: a poesia que o tempo não leva</h3><p>Um ensaio introdutório sobre sua vida, a Mangueira, o reconhecimento artístico e três canções para começar a escutar.</p><a class="more" href="cartola/">Ler agora →</a></article>
-<article class="card"><span class="tag">PARA APROFUNDAR</span><h3>Além da primeira escuta</h3><p>Conheça um acervo de música popular brasileira e explore a trajetória do compositor.</p><a class="more" href="https://dicionariompb.com.br/artista/cartola/" target="_blank" rel="noopener noreferrer">Consultar o Dicionário Cravo Albin →</a></article>
+<section class="memory-section" id="memorias"><div class="music-container">
+<div class="memory-head"><div><span class="eyebrow" style="color:#e9a852">Da agulha para a lembrança</span><h2 class="music-section-title">Memórias que a música guarda.</h2></div><p>Canções, lugares, pessoas e momentos que o tempo não apagou — apenas afinou a lembrança.</p></div>
+<div class="memory-grid">
+<a class="memory-card" href="{{ '/diario/belchior-de-sobral-para-o-brasil/' | relative_url }}"><div class="memory-art belchior" role="img" aria-label="Ilustração artística de Belchior"></div><div class="memory-body"><span class="memory-label">BELCHIOR · HISTÓRIA</span><h3>O rapaz de Sobral que resolveu cantar o mundo</h3><p>Do Ceará para o Brasil, uma trajetória contada com curiosidade e afeto.</p><span class="memory-more">Ler a história →</span></div></a>
+<a class="memory-card" href="{{ '/musica/cartola/' | relative_url }}"><div class="memory-art cartola" aria-hidden="true"></div><div class="memory-body"><span class="memory-label">CARTOLA · SAMBA DE RAIZ</span><h3>Cartola, o poeta das coisas simples</h3><p>O compositor da Mangueira e as canções que permaneceram.</p><span class="memory-more">Ler a matéria →</span></div></a>
+<a class="memory-card" href="#dejavus"><div class="memory-art records" aria-hidden="true"></div><div class="memory-body"><span class="memory-label">DÉJÀ-VUS · MEMÓRIA AFETIVA</span><h3>A música como máquina do tempo</h3><p>Aquelas canções que devolvem um lugar, uma conversa ou um fim de tarde.</p><span class="memory-more">Conhecer a proposta →</span></div></a>
 </div></div></section>
 {% assign music_posts = site.posts | where: "category", "musica" %}
 {% if music_posts.size > 0 %}
-<section class="section" id="artigos"><div class="wrap"><div class="kicker">Publicações recentes</div><h2>Novas histórias de música</h2><div class="grid">
-{% for post in music_posts %}
-<article class="card"><span class="tag">{{ post.date | date: '%d/%m/%Y' }} · MÚSICA</span>
-<h3><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3>
-<p>{{ post.description | default: post.excerpt | strip_html | truncate: 150 | escape }}</p>
-<a class="more" href="{{ post.url | relative_url }}">Ler matéria →</a></article>
+<section class="music-archive" id="artigos"><div class="music-container">
+<span class="eyebrow">No diário do Belchior Lab</span><h2 class="music-section-title">Novas histórias de música.</h2>
+<div class="music-post-grid">
+{% for post in music_posts limit:6 %}
+<article class="music-post"><small>{{ post.date | date: '%d/%m/%Y' }} · MÚSICA</small><h3><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3><p>{{ post.description | default: post.excerpt | strip_html | truncate: 145 | escape }}</p><a href="{{ post.url | relative_url }}">Ler matéria →</a></article>
 {% endfor %}
 </div></div></section>
 {% endif %}
-<section class="section" id="classicos"><div class="wrap prose"><div class="kicker">Canções que permanecem</div><h2>Uma discoteca de boas histórias</h2><p>Este espaço crescerá com textos autorais sobre discos, intérpretes, contextos históricos e experiências pessoais de escuta. A ideia é valorizar a música e contar por que ela ainda importa.</p><p>Vamos indicar onde encontrar gravações oficiais quando houver referências verificadas, mas o Belchior Lab não hospedará cópias de músicas protegidas por direitos autorais.</p></div></section>
-<section class="section" id="dejavus"><div class="wrap prose"><div class="kicker">Memória afetiva</div><h2>O que uma música faz você lembrar?</h2><p>Uma canção pode nos transportar para uma casa antiga, um fim de tarde, um reencontro. Os déjà-vus musicais serão pequenos relatos sobre essas experiências, com espaço para sugestões de temas e artistas.</p><div class="callout"><strong>Quer sugerir uma história ou um artista?</strong> Você pode propor um tema por meio de uma issue no GitHub do Belchior Lab. É gratuito, mas requer uma conta GitHub.</div><p><a class="btn" href="https://github.com/jandson-oliveira/belchior-lab/issues/new">Sugerir um tema no GitHub</a></p></div></section>
+<section class="music-archive" id="dejavus"><div class="music-container">
+<span class="eyebrow">Para continuar a conversa</span><h2 class="music-section-title">Mais música, mais histórias.</h2>
+<p class="music-section-sub">Samba de raiz, discografias, arquivos de memória afetiva e relatos para quem gosta de ouvir com calma.</p>
+<details class="music-archive-details"><summary>Explorar coleções e referências</summary><div class="music-archive-body">
+<a href="{{ '/musica/cartola/' | relative_url }}">Samba de raiz<p>Cartola, Mangueira, compositores e caminhos para novas descobertas.</p></a>
+<a href="https://dicionariompb.com.br/artista/cartola/" target="_blank" rel="noopener noreferrer">Clássicos brasileiros<p>Conheça o acervo do Dicionário Cravo Albin e a história da música popular brasileira.</p></a>
+<a href="https://github.com/jandson-oliveira/belchior-lab/issues/new" target="_blank" rel="noopener noreferrer">Déjà-vus musicais<p>Tem uma música ou lembrança que merece uma história? Sugira um tema no GitHub.</p></a>
+</div></details>
+<p class="record-shelf-footer">O Belchior Lab não hospeda cópias das gravações nem modifica as restrições de reprodução do Spotify.</p>
+</div></section>
 </main>
-<footer class="footer"><div class="wrap">Belchior Lab · Tecnologia, música e aprendizado · <a href="https://github.com/jandson-oliveira/belchior-lab">Código e conteúdo no GitHub</a></div></footer>
-</body></html>
+<footer class="music-footer"><div class="music-container music-footer-inner"><span>Belchior Lab · Tecnologia, música e memória.</span><span><a href="{{ '/' | relative_url }}">Voltar à home</a> · <a href="https://github.com/jandson-oliveira/belchior-lab">Projeto no GitHub</a></span></div></footer>
+<script src="{{ '/assets/music-vinyl.js' | relative_url }}"></script>
+<script src="https://open.spotify.com/embed/iframe-api/v1" async></script>
+</body>
+</html>
