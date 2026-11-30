@@ -1,0 +1,29 @@
+{
+  "networkSubmissions": 0,
+  "cases": [
+    {
+      "case": "desativado_com_conta",
+      "status": "pass"
+    },
+    {
+      "case": "ativado_sem_conta",
+      "status": "pass"
+    },
+    {
+      "case": "buttondown_ativo",
+      "status": "pass"
+    },
+    {
+      "case": "alternativa_https",
+      "status": "pass"
+    },
+    {
+      "case": "url_insegura_rejeitada",
+      "status": "pass"
+    },
+    {
+      "case": "identificador_codificado",
+      "status": "pass"
+    }
+  ]
+}

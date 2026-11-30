@@ -1,0 +1,22 @@
+[
+  {
+    "album": "Alucinação",
+    "url": "https://open.spotify.com/album/2AwtTIdUFaUl69alioeFut",
+    "status": 200
+  },
+  {
+    "album": "Cartola (1976)",
+    "url": "https://open.spotify.com/album/1I9bhj5qpHvIBIPWXZUXAt",
+    "status": 200
+  },
+  {
+    "album": "Verde Que Te Quero Rosa",
+    "url": "https://open.spotify.com/album/4eg7RnkSQfHphqQKK6x0UT",
+    "status": 200
+  },
+  {
+    "album": "Belchior (1974)",
+    "url": "https://open.spotify.com/album/33QkfOhtj0BGPEy05vAcdy",
+    "status": 200
+  }
+]

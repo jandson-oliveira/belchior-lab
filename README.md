@@ -13,4 +13,8 @@ Laboratório aberto de tecnologia. Um portal didático para acompanhar projetos,
 
 Compartilhar conhecimento de forma aberta, gratuita e acessível, registrando o processo real de construção dos projetos.
 
-> Site público em preparação. Hospedagem planejada: GitHub Pages. Domínio desejado: `belchior.is-a.dev` (pendente de aprovação).
+> Site público: [belchior.is-a.dev](https://belchior.is-a.dev/), hospedado no GitHub Pages com HTTPS obrigatório.
+
+A Home inclui as Correspondências do Lab, integradas ao formulário público do Buttondown. A inscrição exige concordância e confirmação por e-mail; nenhuma chave privada é incluída no site. Artigos e categorias continuam gerenciados pelo Jekyll e pelo Pages CMS.
+
+Ferramentas de teste e evidências ficam no repositório e são excluídas da compilação pública. A prévia local mantém o caminho `/belchior-lab/` via `tools/jekyll-local.yml`.

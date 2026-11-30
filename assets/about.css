@@ -1,0 +1,41 @@
+/* Sobre: composição editorial, limitada a esta página. Artes locais existentes. */
+.about-page{color-scheme:light;--bg:#f4eddf;--surface:#fffaf0;--surface2:#ecdfc9;--border:#d1bea2;--text:#203638;--muted:#4b5c5c;--blue:#a33e28;--green:#a33e28;background:linear-gradient(#f4eddfed,#f4eddfd9),url("music-v4/memory-bench.webp") center/cover fixed;color:var(--text);font-size:1rem;line-height:1.75}
+.about-page .wrap{max-width:1200px;padding-inline:32px}
+.about-page .links a{color:#fff7e8}
+.about-page .links [aria-current=page]{text-decoration:underline;text-decoration-color:#efb451;text-underline-offset:8px}
+.about-page h1,.about-page h2,.about-page h3{font-family:Georgia,"Times New Roman",serif;letter-spacing:-.035em}
+.about-page h2{font-size:clamp(1.85rem,3vw,2.75rem);line-height:1.15;margin-bottom:22px}
+.about-page h3{font-size:1.35rem;line-height:1.3}
+.about-page em{color:#aa452c;font-weight:inherit}
+.about-page p{margin:0 0 18px}
+.about-page .about-eyebrow{color:#a33e28;font-size:.8rem;line-height:1.5;font-weight:800;text-transform:uppercase;letter-spacing:.14em;margin-bottom:17px}
+.about-intro{display:grid;grid-template-columns:1fr 1.05fr;gap:64px;align-items:center;padding-block:65px 76px}
+.about-intro>*,.about-story>*,.about-bottom>*{min-width:0}
+.about-page h1{font-size:clamp(3.4rem,6vw,5.5rem);line-height:1.02;letter-spacing:-.055em;margin:0 0 25px}
+.about-page .about-deck{font:italic 1.5rem/1.4 Georgia,serif;color:#a33e28;margin-bottom:24px}
+.about-photo{margin:0;transform:rotate(2deg);padding:12px 12px 0;background:#fffaf0;box-shadow:0 20px 42px #46331c33;border:1px solid #d1bea2}
+.about-photo img{display:block;width:100%;height:auto;aspect-ratio:5/4;object-fit:cover}
+.about-photo figcaption{padding:17px 6px;font:italic 1.1rem/1.5 Georgia,serif;color:#74543b;text-align:center}
+.about-button{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:11px 22px;border-radius:5px;background:#103c43;color:#fff7e8;font-weight:750;margin-top:10px}
+.about-page .about-button:hover{background:#1c5057;color:#fff7e8}
+.about-story{display:grid;grid-template-columns:.85fr 1.15fr;gap:54px;align-items:center;padding-block:48px;border-top:1px solid #b99e7a80;border-bottom:1px solid #b99e7a80}
+.about-portrait{margin:0;background:#fffaf0;border:1px solid #d1bea2;border-radius:12px;overflow:hidden}
+.about-portrait img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;display:block}
+.about-portrait figcaption{padding:16px 20px;color:#675540;font:italic 1rem/1.6 Georgia,serif}
+.about-story-copy h3{margin-top:28px}
+.about-story-copy p:last-child{margin-bottom:0}
+.about-discover{padding-block:64px}
+.about-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:30px}
+.about-cards article{display:flex;flex-direction:column;align-items:flex-start;min-width:0;padding:29px;background:#fffaf0;border:1px solid #d1bea2;border-radius:10px;box-shadow:0 5px 18px #4b35250d}
+.about-mark{font:700 1.8rem/1.2 Georgia,serif;color:#b34d2c;display:block;margin-bottom:23px}
+.about-cards h3{margin-bottom:15px}.about-cards a{font-weight:750;margin-top:auto;padding-top:12px}
+.about-bottom{display:grid;grid-template-columns:1fr 1fr;gap:45px;padding-block:0 60px}
+.about-projects{padding-top:20px}.about-projects a{font-weight:750}
+.about-promise{padding:30px;background:#103c43 url("music-v4/paper.svg");color:#fff7e8;border-radius:10px;border-top:4px solid #efb451}
+.about-promise h2{font-size:1.7rem}.about-promise p:last-child{margin:0}
+.about-follow{display:flex;align-items:center;justify-content:space-between;gap:40px;padding-block:34px 48px;border-top:1px solid #b99e7a80}
+.about-follow>div{max-width:700px}.about-follow .about-button{flex-shrink:0}
+.about-page .footer{background:#f4eddfd9;margin-top:0}
+.about-skip{position:absolute;left:16px;top:-100px;z-index:10;background:#fffaf0;padding:12px 20px;color:#103c43}.about-skip:focus{top:12px}
+@media(max-width:900px){.about-intro{gap:35px}.about-story{gap:30px}.about-cards{gap:15px}.about-cards article{padding:22px}.about-follow{align-items:flex-start;flex-direction:column;gap:0}}
+@media(max-width:650px){.about-page{background-attachment:scroll}.about-page .wrap{padding-inline:22px}.about-intro,.about-story,.about-bottom{grid-template-columns:1fr}.about-intro{padding-block:42px 46px;gap:32px}.about-page h1{font-size:3.7rem}.about-photo{transform:none}.about-photo img{aspect-ratio:5/3}.about-story{padding-block:35px;gap:28px}.about-portrait img{aspect-ratio:5/4}.about-cards{grid-template-columns:1fr;gap:18px}.about-discover{padding-block:40px}.about-bottom{gap:22px;padding-bottom:38px}.about-projects{padding-top:0}.about-promise{padding:25px}.about-follow{padding-block:30px 36px}.about-page .nav{padding-block:13px}}

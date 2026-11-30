@@ -11,3 +11,9 @@ defaults:
       type: posts
     values:
       layout: post
+
+# Ferramentas e evidências ficam no repositório, fora do site publicado.
+exclude:
+  - tools
+  - evidencias
+  - RELATORIO-CODEX-MUSICA-V4.md

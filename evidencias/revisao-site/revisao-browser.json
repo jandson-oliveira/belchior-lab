@@ -1,0 +1,56 @@
+{
+  "date": "2026-11-30",
+  "method": "CUA controlando o Chrome existente; observação da tela e árvore de acessibilidade, sem executar JavaScript no DevTools",
+  "desktop": {
+    "browserWindow": "1280 × 1025 incluindo interface do Chrome",
+    "zoom": "100%",
+    "pages": [
+      "/",
+      "/diario/",
+      "/sobre/",
+      "/musica/cartola/",
+      "/musica/",
+      "/projetos/revarie-flags/"
+    ],
+    "observed": "Títulos, capas, cabeçalhos e superfícies de leitura sem sobreposição aparente nas regiões inspecionadas."
+  },
+  "mobile": {
+    "mode": "emulação Responsive do Chrome",
+    "viewport": "400 × 816",
+    "pages": [
+      "/musica/cartola/",
+      "/#newsletter",
+      "/diario/",
+      "/musica/"
+    ],
+    "observed": "Composição empilhada, newsletter com campo/botão íntegros, saudação centralizada, vitrola inteira e player oficial visível."
+  },
+  "keyboard": {
+    "page": "/projetos/revarie-flags/",
+    "steps": [
+      "Tab exibiu Pular para o conteúdo",
+      "Enter navegou a #conteudo e levou a tela para o início do main"
+    ],
+    "result": "pass"
+  },
+  "spotify": {
+    "page": "/musica/",
+    "ready": "Spotify pronto",
+    "play": "Status Tocando pelo Spotify, botão Pausar no Spotify, progresso observado 0:04 / 0:29 e vinil em nova posição",
+    "pause": "Status Reprodução pausada no Spotify e Vinil em repouso",
+    "albumSelection": "Cartola (1976) atualizou título e iframe oficial, botão permaneceu Reproduzir no Spotify",
+    "finalState": "pausado",
+    "limits": "Estado recebido do player e interface observados; não foi feita gravação ou avaliação acústica da saída."
+  },
+  "console": {
+    "homeAndCartola": "Não foram observados erros nas regiões visíveis do console",
+    "spotify": "Avisos de allowfullscreen/allow e PlayReady da integração externa; player iniciou e pausou apesar deles."
+  },
+  "screenshots": "Capturas mostradas pelo CUA no chat; não foram gravados novos PNGs de evidência no repositório.",
+  "limits": [
+    "Não é teste em aparelho físico",
+    "Não foram medidas programaticamente todas as larguras ou overflow",
+    "Não é certificação completa de acessibilidade",
+    "Cancelamento da newsletter não executado"
+  ]
+}

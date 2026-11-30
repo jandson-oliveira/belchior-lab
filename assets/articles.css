@@ -1,0 +1,20 @@
+/* Diário: paisagens originais do acervo local, com superfícies de leitura. */
+.article-index .diary-greeting{display:flex;align-items:center;justify-content:center;gap:12px;width:fit-content;max-width:100%;margin:0 auto 32px;padding:14px clamp(18px,4vw,46px) 18px;background:url("music-v4/brush.svg") center/100% 100% no-repeat;color:#fff1d7;font:italic 600 clamp(1.35rem,3vw,2rem)/1.3 Georgia,"Times New Roman",serif;text-align:center}
+.article-index .diary-greeting span{color:#efb64f;font:bold 1.6em/.6 Georgia,serif;align-self:center}
+.articles-page{color-scheme:light;--bg:#f4eddf;--surface:#fffaf0;--surface2:#eee3cf;--border:#d4c3a9;--text:#203438;--muted:#4c5d60;--blue:#a53e29;--green:#a53e29;background:linear-gradient(#f4eddfe6,#f4eddfca),url("music-v4/memory-city.webp") center/cover fixed;color:var(--text)}
+.articles-page .site-head{background:#192e38;border-color:#30464e}
+.articles-page .links a{color:#fffaf0}
+.articles-page .page-head{background:transparent;border-bottom:0}
+.articles-page h1,.articles-page h2,.articles-page h3{font-family:Georgia,"Times New Roman",serif;letter-spacing:-.035em}
+.articles-page .kicker,.articles-page .tag{font-size:.8rem}
+.article-index .grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:28px}
+.article-index .card{min-width:0;overflow:hidden;border-radius:14px;background:#fffaf0;box-shadow:0 7px 24px #39270f14;padding:24px;gap:14px}
+.article-cover{display:block;margin:-24px -24px 6px;overflow:hidden;background:#e3d2b5;aspect-ratio:5/3}
+.article-cover img{display:block;width:100%;height:100%;object-fit:cover}
+.article-index h3{font-size:1.5rem;line-height:1.2}
+.article-index h3 a{color:var(--text)}
+.article-index .card .more{color:var(--blue)}
+.article-detail .prose{background:#fffaf0;border:1px solid var(--border);border-radius:14px;padding:clamp(22px,4vw,44px);box-shadow:0 7px 24px #39270f14}
+.articles-page .footer{background:#f4eddfeb}
+@media(max-width:850px){.article-index .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:580px){.article-index .grid{grid-template-columns:1fr}.article-index .card{padding:22px}.article-cover{margin:-22px -22px 6px}.articles-page{background-attachment:scroll}}

@@ -11,6 +11,7 @@
 <link rel="stylesheet" href="{{ '/assets/music-library.css' | relative_url }}">
 </head>
 <body class="music-experience">
+<a class="site-skip" href="#conteudo">Pular para o conteúdo</a>
 <header class="music-header"><div class="music-container music-header-inner">
 <a class="music-logo" href="{{ '/' | relative_url }}"><img src="{{ '/assets/belchior-logo.svg' | relative_url }}" alt="" width="47" height="42">Belchior <span>Lab</span></a>
 <nav class="music-nav" aria-label="Navegação principal">
@@ -20,7 +21,7 @@
 <a href="{{ '/musica/' | relative_url }}" aria-current="page">Música &amp; Déjà-vus</a>
 <a href="{{ '/sobre/' | relative_url }}">Sobre</a>
 </nav></div></header>
-<main>
+<main id="conteudo" tabindex="-1">
 <section class="library-category-hero"><div class="music-container">
 <nav class="library-breadcrumb" aria-label="Caminho da biblioteca"><a href="{{ '/' | relative_url }}">Início</a><span aria-hidden="true">/</span><a href="{{ '/musica/' | relative_url }}">Música &amp; Déjà-vus</a><span aria-hidden="true">/</span><strong aria-current="page">{{ page.title | escape }}</strong></nav>
 <span class="eyebrow">Biblioteca de Música &amp; Déjà-vus</span>

@@ -1,0 +1,11 @@
+/* Fundo aprovado: mesma cor e textura da barra de Música & Déjà-vus.
+ * O !important mantém este fundo comum diante dos temas locais das páginas.
+ */
+body > header.site-head,
+body > header.music-header,
+body.home-dejavu > header {
+  background: #082e35 url("music-v4/paper.svg") repeat !important;
+  color: #fff7e8;
+}
+.site-skip{position:fixed;top:10px;left:10px;z-index:99;transform:translateY(calc(-100% - 20px));padding:12px 20px;background:#fff0d8;color:#103c43;font-weight:700}
+.site-skip:focus{transform:none;outline:3px solid #efb451;outline-offset:3px}

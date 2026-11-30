@@ -8,24 +8,28 @@
 <meta name="description" content="Diário técnico do Belchior Lab: aprendizados e publicações sobre tecnologia, música e experimentos reais.">
 <title>Diário técnico · Belchior Lab</title>
 <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/articles.css' | relative_url }}?v=20261130-4">
 <link rel="icon" href="{{ '/assets/belchior-logo.svg' | relative_url }}" type="image/svg+xml">
 </head>
-<body>
+<body class="articles-page article-index">
+<a class="site-skip" href="#conteudo">Pular para o conteúdo</a>
 <header class="site-head"><div class="wrap nav">
 <a class="brand" href="{{ '/' | relative_url }}"><img class="brand-icon" src="{{ '/assets/belchior-logo.svg' | relative_url }}" alt=""> Belchior<span>Lab</span></a>
 <nav class="links" aria-label="Navegação principal">
 <a href="{{ '/' | relative_url }}">Início</a><a href="{{ '/sobre/' | relative_url }}">Sobre</a><a href="{{ '/#projetos' | relative_url }}">Projetos</a><a href="{{ '/musica/' | relative_url }}">Música &amp; Déjà-vus</a>
 </nav></div></header>
-<main>
+<main id="conteudo" tabindex="-1">
 <section class="page-head"><div class="wrap"><div class="kicker">Aprendizado em público</div>
 <h1>Diário de construção</h1>
 <p class="lead">O registro do caminho: projetos, experiências, falhas, soluções, tecnologia e música. Cada publicação ajuda a contar o que aprendemos.</p>
 </div></section>
 <section class="section"><div class="wrap">
+<p class="diary-greeting"><span>“</span>Ei, moçoooooo !<span>”</span></p>
 <div class="kicker">Novas publicações</div><h2>Artigos do laboratório</h2>
 <div class="grid">
 {% for post in site.posts %}
 <article class="card">
+{% include article-card-image.html post=post %}
 <span class="tag">{{ post.category | default: 'ARTIGO' | upcase | escape }} · {{ post.date | date: '%d/%m/%Y' }}</span>
 <h3><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3>
 <p>{{ post.description | default: post.excerpt | strip_html | truncate: 155 | escape }}</p>
@@ -37,7 +41,7 @@
 </div>
 </div></section>
 <section class="section"><div class="wrap"><div class="kicker">Registros do começo</div><h2>Primeiros laboratórios</h2>
-<div class="grid"><article class="card"><span class="tag">KUBERNETES · AZURE · K3S</span>
+<div class="grid"><article class="card"><a class="article-cover" href="{{ '/diario/k3s-azure/' | relative_url }}" tabindex="-1" aria-hidden="true"><img src="{{ '/assets/articles/k8s-retro-aprovada.jpg' | relative_url }}" alt="" width="800" height="480" loading="lazy"></a><span class="tag">KUBERNETES · AZURE · K3S</span>
 <h3>Nosso primeiro Kubernetes na Azure</h3>
 <p>Como construímos um laboratório com Terraform e K3s, implantamos uma aplicação de teste e entendemos alguns resultados inesperados.</p>
 <a class="more" href="{{ '/diario/k3s-azure/' | relative_url }}">Ler o relato →</a>

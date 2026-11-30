@@ -1,4 +1,6 @@
-# Complemento exclusivo para QA; não modifica _config.yml nem o baseurl.
+url: "http://127.0.0.1:4177"
+baseurl: "/belchior-lab"
+# Complemento exclusivo para QA; mantém a prévia no caminho local histórico.
 exclude:
   - tools
   - evidencias

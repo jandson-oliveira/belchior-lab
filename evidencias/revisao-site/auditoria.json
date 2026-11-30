@@ -1,0 +1,440 @@
+{
+  "pages": [
+    "/",
+    "/diario/",
+    "/musica/",
+    "/newsletter/",
+    "/sobre/",
+    "/projetos/revarie/",
+    "/projetos/revarie-flags/",
+    "/musica/artistas/",
+    "/musica/cartola/",
+    "/musica/discografia/",
+    "/musica/memoria-afetiva/",
+    "/musica/samba-de-raiz/",
+    "/diario/belchior-de-sobral-para-o-brasil/",
+    "/diario/como-nasce-o-belchior-lab/",
+    "/diario/k3s-azure/",
+    "/diario/site-no-ar-antes-do-dominio/"
+  ],
+  "pageCount": 16,
+  "pageThemes": [
+    {
+      "route": "/",
+      "bodyClass": "home-dejavu",
+      "skipLink": true
+    },
+    {
+      "route": "/diario/",
+      "bodyClass": "articles-page article-index",
+      "skipLink": true
+    },
+    {
+      "route": "/musica/",
+      "bodyClass": "music-v4",
+      "skipLink": true
+    },
+    {
+      "route": "/newsletter/",
+      "bodyClass": "articles-page article-detail",
+      "skipLink": true
+    },
+    {
+      "route": "/sobre/",
+      "bodyClass": "about-page",
+      "skipLink": true
+    },
+    {
+      "route": "/projetos/revarie/",
+      "bodyClass": "editorial-page editorial-project",
+      "skipLink": true
+    },
+    {
+      "route": "/projetos/revarie-flags/",
+      "bodyClass": "editorial-page editorial-project",
+      "skipLink": true
+    },
+    {
+      "route": "/musica/artistas/",
+      "bodyClass": "music-experience",
+      "skipLink": true
+    },
+    {
+      "route": "/musica/cartola/",
+      "bodyClass": "editorial-page editorial-cartola",
+      "skipLink": true
+    },
+    {
+      "route": "/musica/discografia/",
+      "bodyClass": "music-experience",
+      "skipLink": true
+    },
+    {
+      "route": "/musica/memoria-afetiva/",
+      "bodyClass": "music-experience",
+      "skipLink": true
+    },
+    {
+      "route": "/musica/samba-de-raiz/",
+      "bodyClass": "music-experience",
+      "skipLink": true
+    },
+    {
+      "route": "/diario/belchior-de-sobral-para-o-brasil/",
+      "bodyClass": "articles-page article-detail",
+      "skipLink": true
+    },
+    {
+      "route": "/diario/como-nasce-o-belchior-lab/",
+      "bodyClass": "articles-page article-detail",
+      "skipLink": true
+    },
+    {
+      "route": "/diario/k3s-azure/",
+      "bodyClass": "editorial-page editorial-project",
+      "skipLink": true
+    },
+    {
+      "route": "/diario/site-no-ar-antes-do-dominio/",
+      "bodyClass": "articles-page article-detail",
+      "skipLink": true
+    }
+  ],
+  "localResources": [
+    {
+      "url": "http://127.0.0.1:4177/belchior-lab/",
+      "status": 200,
+      "bytes": 21547
+    },
+    {
+      "url": "http://127.0.0.1:4177/belchior-lab/assets/about.css?v=20261130-1",
+      "status": 200,
+      "bytes": 4772
+    },
+    {
+      "url": "http://127.0.0.1:4177/belchior-lab/assets/articles.css?v=20261130-2",
+      "status": 200,
+      "bytes": 2210
+    },
+    {
+      "url": "http://127.0.0.1:4177/belchior-lab/assets/articles.css?v=20261130-4",
+      "status": 200,
+      "bytes": 2210
+    },
+    {
+      "url": "http://127.0.0.1:4177/belchior-lab/assets/articles/feature-flags-retro.jpg",
+      "status": 200,
+      "bytes": 584827
+    },
+    {
+      "url": "http://127.0.0.1:4177/belchior-lab/assets/articles/k8s-retro-aprovada.jpg",
+      "status": 200,
+      "bytes": 585505
+    },
+    {
+      "url": "http://127.0.0.1:4177/belchior-lab/assets/articles/origem-lab-v2.jpg",
+      "status": 200,
+      "bytes": 352369
+    },
+    {
+      "url": "http://127.0.0.1:4177/belchior-lab/assets/articles/publicacao-v2.jpg",
+      "status": 200,
+      "bytes": 417024
+    },
+    {
+      "url": "http://127.0.0.1:4177/belchior-lab/assets/belchior-logo.svg",
+      "status": 200,
+      "bytes": 2610
+    },
+    {
+      "url": "http://127.0.0.1:4177/belchior-lab/assets/belchior-logo.svg?v=2",
+      "status": 200,
+      "bytes": 2610
+    },
+    {
+      "url": "http://127.0.0.1:4177/belchior-lab/assets/editorial-pages.css?v=20261130-1",
+      "status": 200,
+      "bytes": 4233
+    },
+    {
+      "url": "http://127.0.0.1:4177/belchior-lab/assets/header-theme.css?v=20261130-1",
+      "status": 200,
+      "bytes": 567
+    },
+    {
+      "url": "http://127.0.0.1:4177/belchior-lab/assets/home-dejavu.css?v=20261130-3",
+      "status": 200,
+      "bytes": 2725
+    },
+    {
+      "url": "http://127.0.0.1:4177/belchior-lab/assets/music-library.css",
+      "status": 200,
+      "bytes": 6266
+    },
+    {
+      "url": "http://127.0.0.1:4177/belchior-lab/assets/music-library.js",
+      "status": 200,
+      "bytes": 1926
+    },
+    {
+      "url": "http://127.0.0.1:4177/belchior-lab/assets/music-v4-player.js",
+      "status": 200,
+      "bytes": 8712
+    },
+    {
+      "url": "http://127.0.0.1:4177/belchior-lab/assets/music-v4.css",
+      "status": 200,
+      "bytes": 28937
+    },
+    {
+      "url": "http://127.0.0.1:4177/belchior-lab/assets/music-v4/belchior-portrait.webp",
+      "status": 200,
+      "bytes": 275972
+    },
+    {
+      "url": "http://127.0.0.1:4177/belchior-lab/assets/music-v4/cartola-illustration.webp",
+      "status": 200,
+      "bytes": 151324
+    },
+    {
+      "url": "http://127.0.0.1:4177/belchior-lab/assets/music-v4/turntable-scene.webp",
+      "status": 200,
+      "bytes": 329840
+    },
+    {
+      "url": "http://127.0.0.1:4177/belchior-lab/assets/music-vinyl.css",
+      "status": 200,
+      "bytes": 12573
+    },
+    {
+      "url": "http://127.0.0.1:4177/belchior-lab/assets/newsletter.css?v=20261130-1",
+      "status": 200,
+      "bytes": 3376
+    },
+    {
+      "url": "http://127.0.0.1:4177/belchior-lab/assets/site.css",
+      "status": 200,
+      "bytes": 7873
+    },
+    {
+      "url": "http://127.0.0.1:4177/belchior-lab/assets/uploads/belchior-capa.webp",
+      "status": 200,
+      "bytes": 62844
+    },
+    {
+      "url": "http://127.0.0.1:4177/belchior-lab/assets/uploads/belchior-palco.webp",
+      "status": 200,
+      "bytes": 88262
+    },
+    {
+      "url": "http://127.0.0.1:4177/belchior-lab/assets/uploads/belchior-sobral.webp",
+      "status": 200,
+      "bytes": 165712
+    },
+    {
+      "url": "http://127.0.0.1:4177/belchior-lab/diario/",
+      "status": 200,
+      "bytes": 4859
+    },
+    {
+      "url": "http://127.0.0.1:4177/belchior-lab/diario/belchior-de-sobral-para-o-brasil/",
+      "status": 200,
+      "bytes": 10270
+    },
+    {
+      "url": "http://127.0.0.1:4177/belchior-lab/diario/como-nasce-o-belchior-lab/",
+      "status": 200,
+      "bytes": 4327
+    },
+    {
+      "url": "http://127.0.0.1:4177/belchior-lab/diario/k3s-azure/",
+      "status": 200,
+      "bytes": 4518
+    },
+    {
+      "url": "http://127.0.0.1:4177/belchior-lab/diario/site-no-ar-antes-do-dominio/",
+      "status": 200,
+      "bytes": 7326
+    },
+    {
+      "url": "http://127.0.0.1:4177/belchior-lab/musica/",
+      "status": 200,
+      "bytes": 16386
+    },
+    {
+      "url": "http://127.0.0.1:4177/belchior-lab/musica/artistas/",
+      "status": 200,
+      "bytes": 3676
+    },
+    {
+      "url": "http://127.0.0.1:4177/belchior-lab/musica/cartola/",
+      "status": 200,
+      "bytes": 6572
+    },
+    {
+      "url": "http://127.0.0.1:4177/belchior-lab/musica/discografia/",
+      "status": 200,
+      "bytes": 3385
+    },
+    {
+      "url": "http://127.0.0.1:4177/belchior-lab/musica/memoria-afetiva/",
+      "status": 200,
+      "bytes": 3380
+    },
+    {
+      "url": "http://127.0.0.1:4177/belchior-lab/musica/samba-de-raiz/",
+      "status": 200,
+      "bytes": 3512
+    },
+    {
+      "url": "http://127.0.0.1:4177/belchior-lab/newsletter/",
+      "status": 200,
+      "bytes": 3108
+    },
+    {
+      "url": "http://127.0.0.1:4177/belchior-lab/projetos/revarie-flags/",
+      "status": 200,
+      "bytes": 3366
+    },
+    {
+      "url": "http://127.0.0.1:4177/belchior-lab/projetos/revarie/",
+      "status": 200,
+      "bytes": 3252
+    },
+    {
+      "url": "http://127.0.0.1:4177/belchior-lab/sobre/",
+      "status": 200,
+      "bytes": 6113
+    },
+    {
+      "url": "http://127.0.0.1:4177/belchior-lab/assets/music-v4/brush.svg",
+      "status": 200,
+      "bytes": 667
+    },
+    {
+      "url": "http://127.0.0.1:4177/belchior-lab/assets/music-v4/memories-triptych.webp",
+      "status": 200,
+      "bytes": 382516
+    },
+    {
+      "url": "http://127.0.0.1:4177/belchior-lab/assets/music-v4/memory-bench.webp",
+      "status": 200,
+      "bytes": 153586
+    },
+    {
+      "url": "http://127.0.0.1:4177/belchior-lab/assets/music-v4/memory-city.webp",
+      "status": 200,
+      "bytes": 164514
+    },
+    {
+      "url": "http://127.0.0.1:4177/belchior-lab/assets/music-v4/memory-records.webp",
+      "status": 200,
+      "bytes": 94058
+    },
+    {
+      "url": "http://127.0.0.1:4177/belchior-lab/assets/music-v4/paper.svg",
+      "status": 200,
+      "bytes": 326
+    },
+    {
+      "url": "http://127.0.0.1:4177/belchior-lab/assets/music-v4/record-sleeves.webp",
+      "status": 200,
+      "bytes": 339678
+    },
+    {
+      "url": "http://127.0.0.1:4177/belchior-lab/assets/music-v4/turntable-scene-lps-v2.webp",
+      "status": 200,
+      "bytes": 263912
+    }
+  ],
+  "external": [
+    {
+      "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/cultura/audio/2026-10/belchior-completaria-80-anos-nesta-segunda-feira",
+      "status": 200,
+      "bytes": 106672
+    },
+    {
+      "url": "https://buttondown.com/legal/privacy",
+      "status": 200,
+      "bytes": 128258
+    },
+    {
+      "url": "https://buttondown.com/refer/jandson",
+      "status": 200,
+      "bytes": 115316
+    },
+    {
+      "url": "https://dicionariompb.com.br/artista/cartola/",
+      "status": 200,
+      "bytes": 344462
+    },
+    {
+      "url": "https://github.com/is-a-dev/register/pull/63510",
+      "status": 200,
+      "bytes": 279604
+    },
+    {
+      "url": "https://github.com/jandson-oliveira",
+      "status": 200,
+      "bytes": 163670
+    },
+    {
+      "url": "https://github.com/jandson-oliveira/belchior-lab",
+      "status": 200,
+      "bytes": 228685
+    },
+    {
+      "url": "https://github.com/jandson-oliveira/belchior-lab/issues/new",
+      "status": 200,
+      "bytes": 45280
+    },
+    {
+      "url": "https://jandson-oliveira.github.io/belchior-lab/",
+      "status": 200,
+      "bytes": 17165
+    },
+    {
+      "url": "https://jandson-oliveira.github.io/belchior-lab/musica/",
+      "status": 200,
+      "bytes": 16371
+    },
+    {
+      "url": "https://jornal.usp.br/cultura/olhar-brasileiro-explora-a-musica-de-belchior/",
+      "status": 200,
+      "bytes": 357808
+    },
+    {
+      "url": "https://open.spotify.com/album/2AwtTIdUFaUl69alioeFut",
+      "status": 200,
+      "bytes": 268285
+    },
+    {
+      "url": "https://pesquisaescolar.fundaj.gov.br/pt-br/artigo/cartola-cantor-e-compositor/",
+      "status": null,
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "url": "https://sites.usp.br/portalatinoamericano/espanol-cartola",
+      "status": null,
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "url": "https://www.ebc.com.br/especiais/belchior-70-anos",
+      "status": 200,
+      "bytes": 42785
+    },
+    {
+      "url": "https://www.linkedin.com/in/jandson-o-mendes-aa993245/",
+      "status": null,
+      "error": "HTTP Error 999: <none>"
+    },
+    {
+      "url": "https://www12.senado.leg.br/radio/1/escala-brasileira/2017/05/05/homenagem-belchior",
+      "status": 200,
+      "bytes": 44805
+    }
+  ],
+  "issues": [],
+  "warnings": [],
+  "visualAudit": "Revisão visual manual via CUA/Chrome registrada separadamente em revisao-browser.json; o script HTTP não testa renderização."
+}

@@ -1,5 +1,7 @@
 # Relatório Codex — Música & Déjà-vus V4
 
+> Registro histórico da etapa inicial V4. A Home, o Diário, Sobre e os estilos compartilhados evoluíram posteriormente por solicitação do usuário; as afirmações abaixo sobre arquivos preservados referem-se àquela etapa. Para o estado atual, consulte [a revisão geral do site](evidencias/revisao-site/RELATORIO-REVISAO-SITE.md).
+
 Data: 30/11/2026 (America/Sao_Paulo). Repositório: `E:\Projetos\Belchior-Lab`.
 Branch local: `codex/musica-fidelidade-mockup`. Base: `747ee3a46b340a49fd609ce4f87dddeafb09bf68` (`main` e `origin/main`; SHA da main remota confirmado por leitura).
 

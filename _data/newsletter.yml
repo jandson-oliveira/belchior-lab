@@ -1,0 +1,8 @@
+# Integração pública: não inserir senhas, tokens ou chaves de API.
+# Ativar somente após criar/verificar a conta e conferir a URL da newsletter.
+# buttondown_username é o identificador real da URL buttondown.com/IDENTIFICADOR.
+enabled: true
+provider: buttondown
+buttondown_username: "jandson"
+# Alternativa para um formulário hospedado em outro serviço, se necessário.
+signup_url: ""

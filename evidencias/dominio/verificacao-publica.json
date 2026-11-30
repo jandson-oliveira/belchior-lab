@@ -1,0 +1,333 @@
+{
+  "pages": 15,
+  "checked": 51,
+  "results": [
+    {
+      "url": "https://belchior.is-a.dev/",
+      "status": 200,
+      "final_url": "https://belchior.is-a.dev/",
+      "bytes": 16905
+    },
+    {
+      "url": "https://belchior.is-a.dev/diario/",
+      "status": 200,
+      "final_url": "https://belchior.is-a.dev/diario/",
+      "bytes": 3349
+    },
+    {
+      "url": "https://belchior.is-a.dev/musica/",
+      "status": 200,
+      "final_url": "https://belchior.is-a.dev/musica/",
+      "bytes": 15959
+    },
+    {
+      "url": "https://belchior.is-a.dev/sobre/",
+      "status": 200,
+      "final_url": "https://belchior.is-a.dev/sobre/",
+      "bytes": 3765
+    },
+    {
+      "url": "https://belchior.is-a.dev/projetos/revarie/",
+      "status": 200,
+      "final_url": "https://belchior.is-a.dev/projetos/revarie/",
+      "bytes": 2743
+    },
+    {
+      "url": "https://belchior.is-a.dev/projetos/revarie-flags/",
+      "status": 200,
+      "final_url": "https://belchior.is-a.dev/projetos/revarie-flags/",
+      "bytes": 2916
+    },
+    {
+      "url": "https://belchior.is-a.dev/musica/artistas/",
+      "status": 200,
+      "final_url": "https://belchior.is-a.dev/musica/artistas/",
+      "bytes": 3318
+    },
+    {
+      "url": "https://belchior.is-a.dev/musica/cartola/",
+      "status": 200,
+      "final_url": "https://belchior.is-a.dev/musica/cartola/",
+      "bytes": 5969
+    },
+    {
+      "url": "https://belchior.is-a.dev/musica/discografia/",
+      "status": 200,
+      "final_url": "https://belchior.is-a.dev/musica/discografia/",
+      "bytes": 3045
+    },
+    {
+      "url": "https://belchior.is-a.dev/musica/memoria-afetiva/",
+      "status": 200,
+      "final_url": "https://belchior.is-a.dev/musica/memoria-afetiva/",
+      "bytes": 3040
+    },
+    {
+      "url": "https://belchior.is-a.dev/musica/samba-de-raiz/",
+      "status": 200,
+      "final_url": "https://belchior.is-a.dev/musica/samba-de-raiz/",
+      "bytes": 3154
+    },
+    {
+      "url": "https://belchior.is-a.dev/diario/belchior-de-sobral-para-o-brasil/",
+      "status": 200,
+      "final_url": "https://belchior.is-a.dev/diario/belchior-de-sobral-para-o-brasil/",
+      "bytes": 9872
+    },
+    {
+      "url": "https://belchior.is-a.dev/diario/como-nasce-o-belchior-lab/",
+      "status": 200,
+      "final_url": "https://belchior.is-a.dev/diario/como-nasce-o-belchior-lab/",
+      "bytes": 3968
+    },
+    {
+      "url": "https://belchior.is-a.dev/diario/k3s-azure/",
+      "status": 200,
+      "final_url": "https://belchior.is-a.dev/diario/k3s-azure/",
+      "bytes": 3947
+    },
+    {
+      "url": "https://belchior.is-a.dev/diario/site-no-ar-antes-do-dominio/",
+      "status": 200,
+      "final_url": "https://belchior.is-a.dev/diario/site-no-ar-antes-do-dominio/",
+      "bytes": 6967
+    },
+    {
+      "url": "https://belchior.is-a.dev/",
+      "status": 200,
+      "final_url": "https://belchior.is-a.dev/",
+      "bytes": 16905
+    },
+    {
+      "url": "https://belchior.is-a.dev/assets/belchior-logo.svg",
+      "status": 200,
+      "final_url": "https://belchior.is-a.dev/assets/belchior-logo.svg",
+      "bytes": 2607
+    },
+    {
+      "url": "https://belchior.is-a.dev/assets/belchior-logo.svg?v=2",
+      "status": 200,
+      "final_url": "https://belchior.is-a.dev/assets/belchior-logo.svg?v=2",
+      "bytes": 2607
+    },
+    {
+      "url": "https://belchior.is-a.dev/assets/music-library.css",
+      "status": 200,
+      "final_url": "https://belchior.is-a.dev/assets/music-library.css",
+      "bytes": 6214
+    },
+    {
+      "url": "https://belchior.is-a.dev/assets/music-library.js",
+      "status": 200,
+      "final_url": "https://belchior.is-a.dev/assets/music-library.js",
+      "bytes": 1888
+    },
+    {
+      "url": "https://belchior.is-a.dev/assets/music-v4-player.js",
+      "status": 200,
+      "final_url": "https://belchior.is-a.dev/assets/music-v4-player.js",
+      "bytes": 8542
+    },
+    {
+      "url": "https://belchior.is-a.dev/assets/music-v4.css",
+      "status": 200,
+      "final_url": "https://belchior.is-a.dev/assets/music-v4.css",
+      "bytes": 26316
+    },
+    {
+      "url": "https://belchior.is-a.dev/assets/music-v4/belchior-portrait.webp",
+      "status": 200,
+      "final_url": "https://belchior.is-a.dev/assets/music-v4/belchior-portrait.webp",
+      "bytes": 275972
+    },
+    {
+      "url": "https://belchior.is-a.dev/assets/music-v4/cartola-illustration.webp",
+      "status": 200,
+      "final_url": "https://belchior.is-a.dev/assets/music-v4/cartola-illustration.webp",
+      "bytes": 151324
+    },
+    {
+      "url": "https://belchior.is-a.dev/assets/music-v4/turntable-scene.webp",
+      "status": 200,
+      "final_url": "https://belchior.is-a.dev/assets/music-v4/turntable-scene.webp",
+      "bytes": 329840
+    },
+    {
+      "url": "https://belchior.is-a.dev/assets/music-vinyl.css",
+      "status": 200,
+      "final_url": "https://belchior.is-a.dev/assets/music-vinyl.css",
+      "bytes": 12507
+    },
+    {
+      "url": "https://belchior.is-a.dev/assets/site.css",
+      "status": 200,
+      "final_url": "https://belchior.is-a.dev/assets/site.css",
+      "bytes": 7773
+    },
+    {
+      "url": "https://belchior.is-a.dev/assets/uploads/belchior-capa.webp",
+      "status": 200,
+      "final_url": "https://belchior.is-a.dev/assets/uploads/belchior-capa.webp",
+      "bytes": 62844
+    },
+    {
+      "url": "https://belchior.is-a.dev/assets/uploads/belchior-palco.webp",
+      "status": 200,
+      "final_url": "https://belchior.is-a.dev/assets/uploads/belchior-palco.webp",
+      "bytes": 88262
+    },
+    {
+      "url": "https://belchior.is-a.dev/assets/uploads/belchior-sobral.webp",
+      "status": 200,
+      "final_url": "https://belchior.is-a.dev/assets/uploads/belchior-sobral.webp",
+      "bytes": 165712
+    },
+    {
+      "url": "https://belchior.is-a.dev/diario/",
+      "status": 200,
+      "final_url": "https://belchior.is-a.dev/diario/",
+      "bytes": 3349
+    },
+    {
+      "url": "https://belchior.is-a.dev/diario/belchior-de-sobral-para-o-brasil/",
+      "status": 200,
+      "final_url": "https://belchior.is-a.dev/diario/belchior-de-sobral-para-o-brasil/",
+      "bytes": 9872
+    },
+    {
+      "url": "https://belchior.is-a.dev/diario/como-nasce-o-belchior-lab/",
+      "status": 200,
+      "final_url": "https://belchior.is-a.dev/diario/como-nasce-o-belchior-lab/",
+      "bytes": 3968
+    },
+    {
+      "url": "https://belchior.is-a.dev/diario/k3s-azure/",
+      "status": 200,
+      "final_url": "https://belchior.is-a.dev/diario/k3s-azure/",
+      "bytes": 3947
+    },
+    {
+      "url": "https://belchior.is-a.dev/diario/site-no-ar-antes-do-dominio/",
+      "status": 200,
+      "final_url": "https://belchior.is-a.dev/diario/site-no-ar-antes-do-dominio/",
+      "bytes": 6967
+    },
+    {
+      "url": "https://belchior.is-a.dev/musica/",
+      "status": 200,
+      "final_url": "https://belchior.is-a.dev/musica/",
+      "bytes": 15959
+    },
+    {
+      "url": "https://belchior.is-a.dev/musica/artistas/",
+      "status": 200,
+      "final_url": "https://belchior.is-a.dev/musica/artistas/",
+      "bytes": 3318
+    },
+    {
+      "url": "https://belchior.is-a.dev/musica/cartola/",
+      "status": 200,
+      "final_url": "https://belchior.is-a.dev/musica/cartola/",
+      "bytes": 5969
+    },
+    {
+      "url": "https://belchior.is-a.dev/musica/discografia/",
+      "status": 200,
+      "final_url": "https://belchior.is-a.dev/musica/discografia/",
+      "bytes": 3045
+    },
+    {
+      "url": "https://belchior.is-a.dev/musica/memoria-afetiva/",
+      "status": 200,
+      "final_url": "https://belchior.is-a.dev/musica/memoria-afetiva/",
+      "bytes": 3040
+    },
+    {
+      "url": "https://belchior.is-a.dev/musica/samba-de-raiz/",
+      "status": 200,
+      "final_url": "https://belchior.is-a.dev/musica/samba-de-raiz/",
+      "bytes": 3154
+    },
+    {
+      "url": "https://belchior.is-a.dev/projetos/revarie-flags/",
+      "status": 200,
+      "final_url": "https://belchior.is-a.dev/projetos/revarie-flags/",
+      "bytes": 2916
+    },
+    {
+      "url": "https://belchior.is-a.dev/projetos/revarie/",
+      "status": 200,
+      "final_url": "https://belchior.is-a.dev/projetos/revarie/",
+      "bytes": 2743
+    },
+    {
+      "url": "https://belchior.is-a.dev/sobre/",
+      "status": 200,
+      "final_url": "https://belchior.is-a.dev/sobre/",
+      "bytes": 3765
+    },
+    {
+      "url": "https://belchior.is-a.dev/assets/music-v4/brush.svg",
+      "status": 200,
+      "final_url": "https://belchior.is-a.dev/assets/music-v4/brush.svg",
+      "bytes": 666
+    },
+    {
+      "url": "https://belchior.is-a.dev/assets/music-v4/memories-triptych.webp",
+      "status": 200,
+      "final_url": "https://belchior.is-a.dev/assets/music-v4/memories-triptych.webp",
+      "bytes": 382516
+    },
+    {
+      "url": "https://belchior.is-a.dev/assets/music-v4/memory-bench.webp",
+      "status": 200,
+      "final_url": "https://belchior.is-a.dev/assets/music-v4/memory-bench.webp",
+      "bytes": 153586
+    },
+    {
+      "url": "https://belchior.is-a.dev/assets/music-v4/memory-city.webp",
+      "status": 200,
+      "final_url": "https://belchior.is-a.dev/assets/music-v4/memory-city.webp",
+      "bytes": 164514
+    },
+    {
+      "url": "https://belchior.is-a.dev/assets/music-v4/memory-records.webp",
+      "status": 200,
+      "final_url": "https://belchior.is-a.dev/assets/music-v4/memory-records.webp",
+      "bytes": 94058
+    },
+    {
+      "url": "https://belchior.is-a.dev/assets/music-v4/paper.svg",
+      "status": 200,
+      "final_url": "https://belchior.is-a.dev/assets/music-v4/paper.svg",
+      "bytes": 325
+    },
+    {
+      "url": "https://belchior.is-a.dev/assets/music-v4/record-sleeves.webp",
+      "status": 200,
+      "final_url": "https://belchior.is-a.dev/assets/music-v4/record-sleeves.webp",
+      "bytes": 339678
+    }
+  ],
+  "redirects": [
+    {
+      "url": "http://belchior.is-a.dev/",
+      "status": 200,
+      "final_url": "https://belchior.is-a.dev/",
+      "bytes": 16905
+    },
+    {
+      "url": "https://jandson-oliveira.github.io/belchior-lab/",
+      "status": 200,
+      "final_url": "https://belchior.is-a.dev/",
+      "bytes": 16905
+    },
+    {
+      "url": "https://jandson-oliveira.github.io/belchior-lab/musica/",
+      "status": 200,
+      "final_url": "https://belchior.is-a.dev/musica/",
+      "bytes": 15959
+    }
+  ],
+  "issues": []
+}

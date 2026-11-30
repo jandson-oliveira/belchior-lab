@@ -1,0 +1,11 @@
+{
+  "status": "prévia local preparada",
+  "homeHTTP": 200,
+  "newsletterCSS": 200,
+  "position": "entre publicações e contato",
+  "emailDisabled": true,
+  "buttonDisabled": true,
+  "formSubmission": false,
+  "serviceConfigured": false,
+  "visualBrowserTest": "indisponível"
+}

@@ -1,0 +1,11 @@
+{% assign article_image = include.post.cover %}
+{% unless article_image %}
+  {% if include.post.category == 'musica' %}
+    {% assign article_image = '/assets/uploads/belchior-sobral.webp' | relative_url %}
+  {% elsif include.post.slug == 'site-no-ar-antes-do-dominio' %}
+    {% assign article_image = '/assets/articles/publicacao-v2.jpg' | relative_url %}
+  {% else %}
+    {% assign article_image = '/assets/articles/origem-lab-v2.jpg' | relative_url %}
+  {% endif %}
+{% endunless %}
+{% unless include.unlinked %}<a class="article-cover" href="{{ include.post.url | relative_url }}" tabindex="-1" aria-hidden="true">{% endunless %}<img{% if include.image_class %} class="{{ include.image_class | escape }}"{% endif %} src="{{ article_image | escape }}" alt="" width="800" height="480" loading="lazy" decoding="async">{% unless include.unlinked %}</a>{% endunless %}

@@ -1,0 +1,41 @@
+/* Acabamento das matérias e apresentações do portal; não altera os aplicativos. */
+.editorial-page{color-scheme:light;--bg:#f4eddf;--surface:#fffaf0;--surface2:#eee3cf;--border:#d4c3a9;--text:#203438;--muted:#4c5d60;--blue:#a53e29;--green:#a53e29;background:linear-gradient(#f4eddfed,#f4eddfdf),url("music-v4/memory-city.webp") center/cover fixed;color:var(--text)}
+.editorial-cartola{background-image:linear-gradient(#f4eddfed,#f4eddfdf),url("music-v4/memory-records.webp")}
+.editorial-page .wrap{max-width:1200px;padding-inline:32px}
+.editorial-page .links a{color:#fff7e8}
+.editorial-page h1,.editorial-page h2,.editorial-page h3{font-family:Georgia,"Times New Roman",serif;letter-spacing:-.035em}
+.editorial-page .page-head{padding-block:54px 42px;border-bottom:0;background:transparent}
+.editorial-hero{display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:55px}
+.editorial-hero>*{min-width:0}
+.editorial-page .page-head h1{font-size:clamp(2.8rem,4.6vw,4.3rem);line-height:1.06;letter-spacing:-.045em;margin-block:16px 24px}
+.editorial-page .lead{font-size:1.12rem;line-height:1.7;color:#4c5d60}
+.editorial-page .kicker{font-size:.8rem;letter-spacing:.13em}
+.editorial-page .music-meta{color:#55625b;font-size:.85rem}
+.editorial-cover{margin:0;padding:10px 10px 0;background:#fffaf0;border:1px solid #d4c3a9;box-shadow:0 14px 30px #4b352522;transform:rotate(1deg)}
+.editorial-cover img{display:block;width:100%;height:auto}
+.editorial-cover figcaption{padding:12px 10px;color:#655640;font:italic 1rem/1.5 Georgia,serif;text-align:center}
+.editorial-cartola .editorial-cover{max-width:340px;margin-inline:auto;transform:rotate(2deg)}
+.editorial-page .section{padding-top:16px;padding-bottom:54px}
+.editorial-page .prose{max-width:900px;padding:clamp(23px,3vw,40px);border:1px solid #d4c3a9;border-radius:12px;background:#fffaf0;box-shadow:0 6px 24px #4b352510;overflow-wrap:anywhere}
+.editorial-project .prose{margin-inline:auto}
+.editorial-page .prose h2{font-size:clamp(1.65rem,2.4vw,2rem);line-height:1.2}
+.editorial-page .prose>h2:first-child{margin-top:0}
+.editorial-page .prose a{color:#a53e29;text-decoration:underline;text-underline-offset:3px}
+.editorial-page .callout{background:#eee3cf;border-left-color:#a53e29;color:#344541;line-height:1.7}
+.editorial-page .music-article-layout{grid-template-columns:minmax(0,1fr) 270px;gap:30px}
+.editorial-page .music-article-layout>*{min-width:0}
+.editorial-page .music-aside-inner{background:#103c43 url("music-v4/paper.svg");border-color:#103c43;border-top:4px solid #efb451;color:#fff7e8;padding:25px;border-radius:12px}
+.editorial-page .music-aside-inner p,.editorial-page .music-aside-note{color:#f3e6ce}
+.editorial-page .music-aside-inner .tag{color:#efb451}
+.editorial-page .music-aside .btn{background:#fff0d8;border-color:#fff0d8;color:#103c43}
+.editorial-page .music-rule{border-color:#627d7b}
+.editorial-page .music-tracklist>div{background:#f4eddf}
+.editorial-page .music-track-num{color:#a53e29}
+.editorial-page .music-tracklist small{color:#4c5d60}
+.editorial-page .footer{background:#f4eddfeb;margin-top:0}
+.editorial-skip{position:absolute;top:-120px;left:15px;z-index:20;padding:12px 20px;background:#fffaf0;color:#103c43}
+.editorial-skip:focus{top:12px}
+.editorial-page :focus-visible{outline:3px solid #a53e29;outline-offset:5px}
+.editorial-page .site-head :focus-visible,.editorial-page .music-aside :focus-visible{outline-color:#efb451}
+@media(max-width:900px){.editorial-hero{gap:30px}.editorial-page .music-article-layout{grid-template-columns:1fr}.editorial-page .music-aside{position:static}.editorial-page .music-aside-inner{max-width:100%}}
+@media(max-width:650px){.editorial-page{background-attachment:scroll}.editorial-page .wrap{padding-inline:22px}.editorial-hero{grid-template-columns:1fr;gap:24px}.editorial-page .page-head{padding-block:34px}.editorial-page .page-head h1{font-size:clamp(2.5rem,10vw,3.3rem)}.editorial-cover,.editorial-cartola .editorial-cover{transform:none}.editorial-cartola .editorial-cover{max-width:300px}.editorial-page .section{padding-bottom:36px}.editorial-page .nav{padding-block:13px}.editorial-page .music-tracklist>div{padding-inline:12px;grid-template-columns:28px minmax(0,1fr);gap:0 8px}}

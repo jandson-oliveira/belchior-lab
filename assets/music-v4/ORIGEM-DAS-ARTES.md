@@ -5,6 +5,7 @@ As artes raster desta pasta foram criadas com a ferramenta integrada imagegen em
 - `belchior-portrait.webp`: retrato artístico gerado, fundo transparente.
 - `cartola-illustration.webp`: retrato artístico gerado; não é fotografia documental.
 - `turntable-scene.webp`: cena original de vitrola, planta, caneca e LPs. A rotação usa uma camada circular de CSS com a própria arte; gabinete, braço e caneca são estáticos.
+- `turntable-scene-lps-v2.webp`: edição da cena original pela ferramenta imagegen em 30/11/2026, ampliando as capas de LP apoiadas à esquerda da vitrola, conforme a correção do usuário. A cena original permanece preservada; a V2 é aplicada como camada visual pelo CSS e também fornece a textura do vinil animado.
 - `record-sleeves.webp`: quatro artes editoriais originais em uma folha 2×2; não são as capas dos álbuns. A página informa essa distinção e o Spotify mostra as capas oficiais.
 - `memories-triptych.webp`: paisagens e natureza-morta originais; a terceira cena é usada na pasta Memória afetiva.
 - `memory-city.webp`, `memory-records.webp`, `memory-bench.webp`: imagens panorâmicas próprias, produzidas após inspeção para que skyline, caneca, banco e bicicleta apareçam inteiros nos cards.
@@ -17,6 +18,10 @@ Os PNGs originais permanecem em `.codex/generated_images` do ambiente; cópias W
 ## Prompts usados
 
 Modo: ferramenta imagegen integrada (sem CLI ou chave de API). As imagens foram redimensionadas e codificadas como WebP com Sharp; não houve recorte do mockup.
+
+### Correção das capas de LP ao lado da vitrola
+
+Editar a cena original mantendo enquadramento, caneca, planta, vitrola, braço e posição do vinil. Ampliar apenas a pilha de capas de LP à esquerda em cerca de 25–30%, com proporção próxima a capas de discos de 12 polegadas, frente com arte original de sol terracota e cidade petróleo, papéis envelhecidos e várias capas sobrepostas. Elevar o topo das capas para perto da borda superior da vitrola e conservar todas as extremidades da cena, sem zoom global, títulos de álbuns ou logos novos. Ferramenta integrada imagegen; referência: `turntable-scene.webp`.
 
 ### scene
 

@@ -1,0 +1,32 @@
+{% assign newsletter = site.data.newsletter %}
+{% assign newsletter_username = newsletter.buttondown_username | default: '' | strip %}
+{% assign newsletter_signup_scheme = newsletter.signup_url | default: '' | slice: 0, 8 %}
+<section class="newsletter" id="newsletter" aria-labelledby="newsletter-title">
+  <div class="container">
+    <div class="newsletter-letter">
+      <div class="newsletter-envelope" aria-hidden="true"><svg viewBox="0 0 64 48" width="52" height="39" fill="none"><rect x="3" y="5" width="58" height="38" rx="3"/><path d="m4 7 28 22L60 7M4 42l18-18m38 18L42 24"/></svg></div>
+      <p class="newsletter-eyebrow">Correspondências do Lab</p>
+      <h2 id="newsletter-title">Uma carta do Lab<br><em>na sua caixa de entrada.</em></h2>
+      <p class="newsletter-description">Experimentos, novas histórias e música brasileira. Um jeito de acompanhar o laboratório, sem perder o fio da conversa.</p>
+      {% if newsletter.enabled and newsletter.provider == 'buttondown' and newsletter_username != empty %}
+      <form class="newsletter-preview newsletter-form" action="https://buttondown.com/api/emails/embed-subscribe/{{ newsletter_username | url_encode }}" method="post" aria-describedby="newsletter-status">
+        <label for="newsletter-email">Seu e-mail</label>
+        <div class="newsletter-fields"><input id="newsletter-email" type="email" name="email" placeholder="Seu melhor e-mail" autocomplete="email" inputmode="email" autocapitalize="none" spellcheck="false" maxlength="254" required><button class="newsletter-button" type="submit">Quero receber as cartas</button></div>
+        <input type="hidden" name="embed" value="1">
+        <div class="newsletter-consent"><input id="newsletter-consent" type="checkbox" required><label for="newsletter-consent">Quero receber as cartas do Belchior Lab e li <a href="{{ '/newsletter/' | relative_url }}">como funciona a inscrição</a>.</label></div>
+      </form>
+      <p class="newsletter-note" id="newsletter-status">Você continuará no Buttondown. Depois, confirme sua inscrição pelo link recebido no e-mail. O cancelamento estará disponível em cada carta.</p>
+      {% elsif newsletter.enabled and newsletter_signup_scheme == 'https://' %}
+      <div class="newsletter-signup"><a class="newsletter-button" href="{{ newsletter.signup_url | escape }}">Quero receber as cartas</a><p class="newsletter-note">Continue no formulário da newsletter para se inscrever.</p></div>
+      {% else %}
+      <div class="newsletter-preview" role="group" aria-labelledby="newsletter-field-label" aria-describedby="newsletter-status">
+        <label id="newsletter-field-label" for="newsletter-email">Seu e-mail</label>
+        <div class="newsletter-fields"><input id="newsletter-email" type="email" placeholder="Seu melhor e-mail" autocomplete="email" disabled><button class="newsletter-button" type="button" disabled>Quero receber as cartas</button></div>
+      </div>
+      <p class="newsletter-note" id="newsletter-status"><span class="newsletter-badge">Inscrições em breve</span> Estamos preparando nossas primeiras cartas.</p>
+      <a class="newsletter-read" href="#publicacoes">Enquanto isso, explore as últimas histórias</a>
+      {% endif %}
+      <p class="newsletter-details"><a href="{{ '/newsletter/' | relative_url }}">Sobre a inscrição e seus dados</a>{% if newsletter.enabled and newsletter.provider == 'buttondown' and newsletter_username != empty %} · Enviado com <a href="https://buttondown.com/refer/{{ newsletter_username | url_encode }}">Buttondown</a>{% endif %}</p>
+    </div>
+  </div>
+</section>

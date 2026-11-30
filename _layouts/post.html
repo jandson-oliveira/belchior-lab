@@ -6,9 +6,11 @@
 <meta name="description" content="{{ page.description | default: site.description | escape }}">
 <title>{{ page.title | escape }} · Belchior Lab</title>
 <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/articles.css' | relative_url }}?v=20261130-2">
 <link rel="icon" href="{{ '/assets/belchior-logo.svg' | relative_url }}" type="image/svg+xml">
 </head>
-<body>
+<body class="articles-page article-detail">
+<a class="site-skip" href="#conteudo">Pular para o conteúdo</a>
 <header class="site-head"><div class="wrap nav">
 <a class="brand" href="{{ '/' | relative_url }}"><img class="brand-icon" src="{{ '/assets/belchior-logo.svg' | relative_url }}" alt=""> Belchior<span>Lab</span></a>
 <nav class="links" aria-label="Navegação principal">
@@ -17,7 +19,7 @@
 <a href="{{ '/diario/' | relative_url }}">Diário</a>
 <a href="{{ '/musica/' | relative_url }}">Música &amp; Déjà-vus</a>
 </nav></div></header>
-<main><div class="page-head"><div class="wrap">
+<main id="conteudo" tabindex="-1"><div class="page-head"><div class="wrap">
 <div class="kicker">DIÁRIO · {{ page.category | default: "ARTIGO" | upcase | escape }}</div>
 <h1>{{ page.title | escape }}</h1>
 {% if page.description %}<p class="lead">{{ page.description | escape }}</p>{% endif %}

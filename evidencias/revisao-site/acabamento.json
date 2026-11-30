@@ -1,0 +1,36 @@
+{
+  "pages": [
+    {
+      "route": "/musica/cartola/",
+      "status": 200,
+      "editorialTheme": true,
+      "cover": true,
+      "skipLink": true
+    },
+    {
+      "route": "/projetos/revarie/",
+      "status": 200,
+      "editorialTheme": true,
+      "cover": true,
+      "skipLink": true
+    },
+    {
+      "route": "/projetos/revarie-flags/",
+      "status": 200,
+      "editorialTheme": true,
+      "cover": true,
+      "skipLink": true
+    },
+    {
+      "route": "/diario/k3s-azure/",
+      "status": 200,
+      "editorialTheme": true,
+      "cover": true,
+      "skipLink": true
+    }
+  ],
+  "allPagesHaveSkipLink": true,
+  "musicQuotePreserved": true,
+  "stylesheetMatchesSource": true,
+  "browserRenderingTest": "indisponível"
+}

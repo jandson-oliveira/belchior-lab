@@ -47,14 +47,19 @@ footer{padding:27px 0;color:#58605c;font-size:13px}footer .container{display:fle
 @media(max-width:550px){h1{font-size:clamp(3.4rem,13vw,4.7rem)}.columns{grid-template-columns:1fr}.feature:first-child{grid-column:auto}.collage{height:335px}.portrait{height:260px}.disc{width:215px;height:215px}.edition{padding:42px 0}.projects{padding:45px 0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.button,.feature,.latest-card,.contact-link{transition:none}}
 </style>
+<link rel="stylesheet" href="{{ '/assets/home-dejavu.css' | relative_url }}?v=20261130-3">
+<link rel="stylesheet" href="{{ '/assets/header-theme.css' | relative_url }}?v=20261130-1">
+<link rel="stylesheet" href="{{ '/assets/newsletter.css' | relative_url }}?v=20261130-1">
 </head>
-<body>
+<body class="home-dejavu">
+<a class="site-skip" href="#conteudo">Pular para o conteúdo</a>
 <header><div class="container"><nav aria-label="Navegação principal">
 <a class="brand" href="{{ '/' | relative_url }}"><img src="{{ '/assets/belchior-logo.svg' | relative_url }}" alt="" width="44" height="36">Belchior Lab</a>
 <div class="nav-links"><a href="{{ '/diario/' | relative_url }}">Diário</a><a href="#projetos">Projetos</a><a href="{{ '/musica/' | relative_url }}">Música &amp; Déjà-vus</a><a href="{{ '/sobre/' | relative_url }}">Sobre</a><a href="#contato">Contato</a><a class="nav-cta" href="#publicacoes">Últimas histórias ↗</a></div>
 </nav></div></header>
 <div class="topline">Desenvolvimento · Experimentação · Música brasileira</div>
-<main>
+<main id="conteudo" tabindex="-1">
+<div class="hero-backdrop">
 <section class="hero container" aria-labelledby="home-title">
 <div><span class="eyebrow">Um diário nada convencional</span><h1 id="home-title">Entre<br>commits<br><em>e canções.</em></h1>
 <p class="hero-lead">Um caderno aberto de tecnologia real: projetos, erros, descobertas e histórias contadas sem gravata. E, quando o terminal descansa, toca música brasileira.</p>
@@ -64,19 +69,20 @@ footer{padding:27px 0;color:#58605c;font-size:13px}footer .container{display:fle
 <div class="portrait"><img src="{{ '/assets/uploads/belchior-palco.webp' | relative_url }}" alt="Ilustração artística de Belchior cantando no palco" width="540" height="450" fetchpriority="high"><div class="portrait-label">BELCHIOR LAB · MÚSICA &amp; MEMÓRIA</div></div>
 <div class="sticky" aria-hidden="true">CÓDIGO<br>NA MÃO!<span>git push origin vida</span></div>
 </div></section>
+</div>
 <section class="edition" aria-labelledby="edicao-title"><div class="container">
 <div class="section-heading"><h2 id="edicao-title">As histórias desta edição</h2><span>TECNOLOGIA NA PRÁTICA · CULTURA COMO RESPIRO</span></div>
 <div class="columns">
-<a class="feature" href="{{ '/projetos/revarie/' | relative_url }}"><small>01 / NA BANCADA</small><h3>O que o cluster está tentando dizer?</h3><p>Revarie, Kubernetes e o prazer de investigar o que acontece por trás das telas.</p><strong>CONHECER O REVARIE →</strong></a>
-<a class="feature" href="{{ '/diario/site-no-ar-antes-do-dominio/' | relative_url }}"><small>02 / DIÁRIO TÉCNICO</small><h3>Um site no ar. Um domínio a caminho.</h3><p>Como publicar primeiro e complicar depois — com método.</p><strong>LER O RELATO →</strong></a>
-<a class="feature" href="{{ '/musica/cartola/' | relative_url }}"><small>03 / DISCO DA VEZ</small><h3>Cartola e as palavras que ficam.</h3><p>Histórias da música brasileira para acompanhar a caminhada.</p><strong>LER A MATÉRIA →</strong></a>
+<a class="feature" href="{{ '/projetos/revarie/' | relative_url }}"><img class="edition-image edition-image-k8s" src="{{ '/assets/articles/k8s-retro-aprovada.jpg' | relative_url }}" alt="Arte retrô de Kubernetes com o leme e a inscrição K8s." width="1619" height="971" loading="lazy" decoding="async"><small>01 / NA BANCADA</small><h3>O que o cluster está tentando dizer?</h3><p>Revarie, Kubernetes e o prazer de investigar o que acontece por trás das telas.</p><strong>CONHECER O REVARIE →</strong></a>
+<a class="feature" href="{{ '/diario/site-no-ar-antes-do-dominio/' | relative_url }}"><img class="edition-image" src="{{ '/assets/articles/publicacao-v2.jpg' | relative_url }}" alt="Ilustração de um computador com um site aberto, café e caderno numa bancada ao entardecer." width="1619" height="971" loading="lazy" decoding="async"><small>02 / DIÁRIO TÉCNICO</small><h3>Um site no ar. Um domínio a caminho.</h3><p>Como publicar primeiro e complicar depois — com método.</p><strong>LER O RELATO →</strong></a>
+<a class="feature" href="{{ '/musica/cartola/' | relative_url }}"><img class="edition-image edition-image-cartola" src="{{ '/assets/music-v4/cartola-illustration.webp' | relative_url }}" alt="Ilustração artística de Cartola com chapéu, óculos escuros, violão e flores." width="550" height="711" loading="lazy" decoding="async"><small>03 / DISCO DA VEZ</small><h3>Cartola e as palavras que ficam.</h3><p>Histórias da música brasileira para acompanhar a caminhada.</p><strong>LER A MATÉRIA →</strong></a>
 </div></div></section>
 <section class="projects" id="projetos" aria-labelledby="projetos-title"><div class="container">
 <span class="eyebrow">A bancada de experimentos</span><h2 id="projetos-title">Projetos que saem do papel.</h2><p>Construção, testes e decisões reais — do Kubernetes às feature flags, sem esconder as partes difíceis.</p>
 <div class="project-grid">
-<a class="project" href="{{ '/projetos/revarie/' | relative_url }}"><span class="number">01 · PLATAFORMA</span><h3>Revarie</h3><p>Observabilidade, operações Kubernetes, diagnóstico de incidentes e recuperação.</p><span class="more">Explorar projeto →</span></a>
-<a class="project" href="{{ '/projetos/revarie-flags/' | relative_url }}"><span class="number">02 · FEATURE FLAGS</span><h3>Revarie Flags</h3><p>Rollouts progressivos, configuração remota e segurança das publicações.</p><span class="more">Explorar projeto →</span></a>
-<a class="project" href="{{ '/diario/' | relative_url }}"><span class="number">03 · DIÁRIO ABERTO</span><h3>Notas do laboratório</h3><p>Aprendizados com Git, infraestrutura, automação, testes e experimentos cotidianos.</p><span class="more">Ler publicações →</span></a>
+<a class="project" href="{{ '/projetos/revarie/' | relative_url }}"><img class="project-image" src="{{ '/assets/articles/k8s-retro-aprovada.jpg' | relative_url }}" alt="Pôster retrô de Kubernetes com a inscrição K8s." width="1619" height="971" loading="lazy" decoding="async"><span class="number">01 · PLATAFORMA</span><h3>Revarie</h3><p>Observabilidade, operações Kubernetes, diagnóstico de incidentes e recuperação.</p><span class="more">Explorar projeto →</span></a>
+<a class="project" href="{{ '/projetos/revarie-flags/' | relative_url }}"><img class="project-image" src="{{ '/assets/articles/feature-flags-retro.jpg' | relative_url }}" alt="Pôster retrô de feature flags com uma bandeira e uma chave de ativação ilustrada." width="1619" height="971" loading="lazy" decoding="async"><span class="number">02 · FEATURE FLAGS</span><h3>Revarie Flags</h3><p>Rollouts progressivos, configuração remota e segurança das publicações.</p><span class="more">Explorar projeto →</span></a>
+<a class="project" href="{{ '/diario/' | relative_url }}"><img class="project-image project-image-scene" src="{{ '/assets/articles/origem-lab-v2.jpg' | relative_url }}" alt="Ilustração de um caderno de projetos, computador e café numa bancada." width="1619" height="971" loading="lazy" decoding="async"><span class="number">03 · DIÁRIO ABERTO</span><h3>Notas do laboratório</h3><p>Aprendizados com Git, infraestrutura, automação, testes e experimentos cotidianos.</p><span class="more">Ler publicações →</span></a>
 </div></div></section>
 <section class="latest" id="publicacoes" aria-labelledby="recentes-title"><div class="container">
 <div class="latest-head"><div><span class="eyebrow">Saindo do forno</span><h2 id="recentes-title">Últimas páginas do diário.</h2><p>Um registro do que funcionou, do que deu errado e do que aprendemos pelo caminho.</p></div><a class="all-posts" href="{{ '/diario/' | relative_url }}">Ver todas as publicações →</a></div>
@@ -84,6 +90,7 @@ footer{padding:27px 0;color:#58605c;font-size:13px}footer .container{display:fle
 <div class="latest-grid">
 {% for post in recent_posts %}
 <a class="latest-card" href="{{ post.url | relative_url }}">
+{% include article-card-image.html post=post unlinked=true image_class="latest-image" %}
 <span class="latest-meta">{{ post.category | default: 'Artigo' | upcase | escape }} · <time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: '%d/%m/%Y' }}</time></span>
 <h3>{{ post.title | escape }}</h3>
 <p>{{ post.description | default: post.excerpt | strip_html | truncate: 140 | escape }}</p>
@@ -93,6 +100,7 @@ footer{padding:27px 0;color:#58605c;font-size:13px}footer .container{display:fle
 <p>O diário está sendo preparado. Confira os <a href="{{ '/projetos/revarie/' | relative_url }}">projetos</a> enquanto isso.</p>
 {% endfor %}
 </div></div></section>
+{% include newsletter.html %}
 <section class="contact" id="contato" aria-labelledby="contato-title"><div class="container contact-layout">
 <div class="contact-intro"><span class="contact-kicker">A conversa continua fora daqui</span><h2 id="contato-title">Como me <em>encontrar.</em></h2><p>Tem uma pergunta, sugestão de pauta, ideia de colaboração ou quer conversar sobre tecnologia? Me encontre por um destes caminhos.</p></div>
 <div class="contact-links">
