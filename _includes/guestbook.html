@@ -1,0 +1,57 @@
+{% assign guestbook_config = site.data.guestbook %}
+{% assign guestbook_form_id = guestbook_config.formspree_id | default: '' | strip %}
+{% assign guestbook_ready = false %}
+{% if guestbook_config.enabled == true and guestbook_form_id != empty %}{% assign guestbook_ready = true %}{% endif %}
+<section class="guestbook" id="recados" aria-labelledby="guestbook-title" data-guestbook>
+  <div class="container">
+    <div class="guestbook-layout">
+      <div class="guestbook-intro">
+        <p class="guestbook-kicker">Livro de visitas</p>
+        <h2 id="guestbook-title">Chegue mais.<br> Deixe <em>seu recado.</em></h2>
+        <p class="guestbook-copy">Gostou de uma história? Uma canção puxou uma lembrança? Ou tem uma ideia pra trocar?<br>Este cantinho também é seu.</p>
+        <div class="guestbook-record-line"><span class="guestbook-record" aria-hidden="true"></span><span>Entre um commit e o lado B.</span></div>
+        <div class="guestbook-draft" aria-label="Prévia do seu bilhete" data-guestbook-preview hidden>
+          <span class="guestbook-preview-label">Seu bilhete · prévia particular</span>
+          <p class="guestbook-draft-text" data-guestbook-preview-message>Seu recado ganha forma aqui enquanto você escreve.</p>
+          <p class="guestbook-signature" data-guestbook-preview-name>— Visitante</p>
+          <p class="guestbook-draft-status" data-guestbook-preview-status>Particular · só para o Jandson</p>
+        </div>
+      </div>
+      <div class="guestbook-sheet">
+        <div class="guestbook-sheet-top"><span>Um bilhete para o Lab</span><span class="guestbook-stamp" aria-hidden="true">BL</span></div>
+        <form id="guestbook-form"{% if guestbook_ready %} action="https://formspree.io/f/{{ guestbook_form_id | url_encode }}"{% endif %} method="post" data-guestbook-form aria-describedby="guestbook-service-note">
+          <fieldset class="guestbook-fields"{% unless guestbook_ready %} disabled{% endunless %}>
+            <legend class="guestbook-sr-only">Escreva seu recado</legend>
+            <label class="guestbook-label" for="guestbook-name">Seu nome ou apelido <span>Opcional</span></label>
+            <input class="guestbook-input" id="guestbook-name" name="name" maxlength="50" placeholder="Como quer ser chamado?" autocomplete="nickname">
+            <label class="guestbook-label" for="guestbook-message">O que você quer contar?</label>
+            <textarea class="guestbook-input" id="guestbook-message" name="message" maxlength="500" required rows="4" placeholder="Cheguei pelo código e fiquei pela música…" aria-describedby="guestbook-counter"></textarea>
+            <span class="guestbook-counter" id="guestbook-counter">Até 500 caracteres</span>
+            <fieldset class="guestbook-visibility"><legend>Esse recado é…</legend><div class="guestbook-options">
+              <label class="guestbook-option"><input type="radio" name="visibility" value="private" checked required><strong>Só para o Jandson</strong></label>
+              <label class="guestbook-option"><input type="radio" name="visibility" value="public" required><strong>Pode ir para o mural</strong></label>
+            </div></fieldset>
+            <p class="guestbook-privacy" data-guestbook-privacy>Recados privados ficam entre vocês. Ao escolher o mural, você autoriza publicar seu recado e seu nome depois da revisão do Jandson. Seu e-mail nunca será exibido.</p>
+            <label class="guestbook-reply"><input type="checkbox" id="guestbook-reply" name="reply_requested" value="yes"> Quero deixar meu e-mail para uma resposta</label>
+            <div data-guestbook-email-area>
+              <label class="guestbook-label" for="guestbook-email">Seu e-mail <span>Não será publicado</span></label>
+              <input class="guestbook-input" id="guestbook-email" type="email" name="email" maxlength="254" placeholder="voce@exemplo.com" autocomplete="email" inputmode="email" autocapitalize="none" spellcheck="false">
+              <p class="guestbook-email-note">Fica privado. Não é uma inscrição na newsletter.</p>
+            </div>
+            <input type="hidden" name="subject" value="Novo recado do Belchior Lab">
+            <div class="guestbook-trap" aria-hidden="true"><label for="guestbook-gotcha">Deixe este campo em branco</label><input id="guestbook-gotcha" name="_gotcha" type="text" tabindex="-1" autocomplete="off"></div>
+            <button class="guestbook-send" type="submit" data-guestbook-submit>Deixar meu recado</button>
+          </fieldset>
+          <p class="guestbook-service-note" id="guestbook-service-note">{% if guestbook_ready %}Enviado com Formspree. <a href="{{ '/recados/' | relative_url }}">Como funcionam os recados e seus dados</a>.{% else %}O recebimento de recados está em preparação. Enquanto isso, <a href="mailto:jandson.mendes@hotmail.com">fale com o Lab por e-mail</a>.{% endif %}</p>
+          <p class="guestbook-result" data-guestbook-result role="status" aria-live="polite" hidden></p>
+          <noscript><p class="guestbook-service-note">Você continuará no Formspree ao enviar. Preencha o e-mail se quiser uma resposta.</p></noscript>
+        </form>
+      </div>
+    </div>
+    <div class="guestbook-wall" aria-labelledby="guestbook-wall-title">
+      <div class="guestbook-wall-head"><div><p class="guestbook-kicker">Quem passou por aqui</p><h3 id="guestbook-wall-title">Recados que ficam.</h3></div><a href="{{ '/recados/#mural' | relative_url }}">Ver o mural e como participar</a></div>
+      <p class="guestbook-wall-intro">Um pouco de quem visita também faz parte do Lab. Aqui ficam as mensagens que seus autores escolheram compartilhar.</p>
+      {% include guestbook-wall.html limit=6 %}
+    </div>
+  </div>
+</section>

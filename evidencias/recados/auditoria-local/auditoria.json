@@ -1,0 +1,375 @@
+{
+  "pages": [
+    "/",
+    "/diario/",
+    "/musica/",
+    "/newsletter/",
+    "/recados/",
+    "/sobre/",
+    "/projetos/revarie/",
+    "/projetos/revarie-flags/",
+    "/musica/artistas/",
+    "/musica/cartola/",
+    "/musica/discografia/",
+    "/musica/memoria-afetiva/",
+    "/musica/samba-de-raiz/",
+    "/diario/belchior-de-sobral-para-o-brasil/",
+    "/diario/como-nasce-o-belchior-lab/",
+    "/diario/k3s-azure/",
+    "/diario/site-no-ar-antes-do-dominio/"
+  ],
+  "pageCount": 17,
+  "pageThemes": [
+    {
+      "route": "/",
+      "bodyClass": "home-dejavu",
+      "skipLink": true
+    },
+    {
+      "route": "/diario/",
+      "bodyClass": "articles-page article-index",
+      "skipLink": true
+    },
+    {
+      "route": "/musica/",
+      "bodyClass": "music-v4",
+      "skipLink": true
+    },
+    {
+      "route": "/newsletter/",
+      "bodyClass": "articles-page article-detail",
+      "skipLink": true
+    },
+    {
+      "route": "/recados/",
+      "bodyClass": "articles-page article-detail guestbook-page",
+      "skipLink": true
+    },
+    {
+      "route": "/sobre/",
+      "bodyClass": "about-page",
+      "skipLink": true
+    },
+    {
+      "route": "/projetos/revarie/",
+      "bodyClass": "editorial-page editorial-project",
+      "skipLink": true
+    },
+    {
+      "route": "/projetos/revarie-flags/",
+      "bodyClass": "editorial-page editorial-project",
+      "skipLink": true
+    },
+    {
+      "route": "/musica/artistas/",
+      "bodyClass": "music-experience",
+      "skipLink": true
+    },
+    {
+      "route": "/musica/cartola/",
+      "bodyClass": "editorial-page editorial-cartola",
+      "skipLink": true
+    },
+    {
+      "route": "/musica/discografia/",
+      "bodyClass": "music-experience",
+      "skipLink": true
+    },
+    {
+      "route": "/musica/memoria-afetiva/",
+      "bodyClass": "music-experience",
+      "skipLink": true
+    },
+    {
+      "route": "/musica/samba-de-raiz/",
+      "bodyClass": "music-experience",
+      "skipLink": true
+    },
+    {
+      "route": "/diario/belchior-de-sobral-para-o-brasil/",
+      "bodyClass": "articles-page article-detail",
+      "skipLink": true
+    },
+    {
+      "route": "/diario/como-nasce-o-belchior-lab/",
+      "bodyClass": "articles-page article-detail",
+      "skipLink": true
+    },
+    {
+      "route": "/diario/k3s-azure/",
+      "bodyClass": "editorial-page editorial-project",
+      "skipLink": true
+    },
+    {
+      "route": "/diario/site-no-ar-antes-do-dominio/",
+      "bodyClass": "articles-page article-detail",
+      "skipLink": true
+    }
+  ],
+  "localResources": [
+    {
+      "url": "http://127.0.0.1:4179/",
+      "status": 200,
+      "bytes": 26693
+    },
+    {
+      "url": "http://127.0.0.1:4179/assets/about.css?v=20261130-1",
+      "status": 200,
+      "bytes": 4772
+    },
+    {
+      "url": "http://127.0.0.1:4179/assets/articles.css?v=20261130-2",
+      "status": 200,
+      "bytes": 2210
+    },
+    {
+      "url": "http://127.0.0.1:4179/assets/articles.css?v=20261130-4",
+      "status": 200,
+      "bytes": 2210
+    },
+    {
+      "url": "http://127.0.0.1:4179/assets/articles/feature-flags-retro.jpg",
+      "status": 200,
+      "bytes": 584827
+    },
+    {
+      "url": "http://127.0.0.1:4179/assets/articles/k8s-retro-aprovada.jpg",
+      "status": 200,
+      "bytes": 585505
+    },
+    {
+      "url": "http://127.0.0.1:4179/assets/articles/origem-lab-v2.jpg",
+      "status": 200,
+      "bytes": 352369
+    },
+    {
+      "url": "http://127.0.0.1:4179/assets/articles/publicacao-v2.jpg",
+      "status": 200,
+      "bytes": 417024
+    },
+    {
+      "url": "http://127.0.0.1:4179/assets/belchior-logo.svg",
+      "status": 200,
+      "bytes": 2610
+    },
+    {
+      "url": "http://127.0.0.1:4179/assets/belchior-logo.svg?v=2",
+      "status": 200,
+      "bytes": 2610
+    },
+    {
+      "url": "http://127.0.0.1:4179/assets/editorial-pages.css?v=20261130-1",
+      "status": 200,
+      "bytes": 4233
+    },
+    {
+      "url": "http://127.0.0.1:4179/assets/guestbook.css?v=20261130-1",
+      "status": 200,
+      "bytes": 7871
+    },
+    {
+      "url": "http://127.0.0.1:4179/assets/guestbook.js?v=20261130-1",
+      "status": 200,
+      "bytes": 5196
+    },
+    {
+      "url": "http://127.0.0.1:4179/assets/header-theme.css?v=20261130-1",
+      "status": 200,
+      "bytes": 567
+    },
+    {
+      "url": "http://127.0.0.1:4179/assets/home-dejavu.css?v=20261130-3",
+      "status": 200,
+      "bytes": 2725
+    },
+    {
+      "url": "http://127.0.0.1:4179/assets/music-library.css",
+      "status": 200,
+      "bytes": 6266
+    },
+    {
+      "url": "http://127.0.0.1:4179/assets/music-library.js",
+      "status": 200,
+      "bytes": 1926
+    },
+    {
+      "url": "http://127.0.0.1:4179/assets/music-v4-player.js",
+      "status": 200,
+      "bytes": 8712
+    },
+    {
+      "url": "http://127.0.0.1:4179/assets/music-v4.css",
+      "status": 200,
+      "bytes": 28937
+    },
+    {
+      "url": "http://127.0.0.1:4179/assets/music-v4/belchior-portrait.webp",
+      "status": 200,
+      "bytes": 275972
+    },
+    {
+      "url": "http://127.0.0.1:4179/assets/music-v4/cartola-illustration.webp",
+      "status": 200,
+      "bytes": 151324
+    },
+    {
+      "url": "http://127.0.0.1:4179/assets/music-v4/turntable-scene.webp",
+      "status": 200,
+      "bytes": 329840
+    },
+    {
+      "url": "http://127.0.0.1:4179/assets/music-vinyl.css",
+      "status": 200,
+      "bytes": 12573
+    },
+    {
+      "url": "http://127.0.0.1:4179/assets/newsletter.css?v=20261130-1",
+      "status": 200,
+      "bytes": 3376
+    },
+    {
+      "url": "http://127.0.0.1:4179/assets/site.css",
+      "status": 200,
+      "bytes": 7873
+    },
+    {
+      "url": "http://127.0.0.1:4179/assets/uploads/belchior-capa.webp",
+      "status": 200,
+      "bytes": 62844
+    },
+    {
+      "url": "http://127.0.0.1:4179/assets/uploads/belchior-palco.webp",
+      "status": 200,
+      "bytes": 88262
+    },
+    {
+      "url": "http://127.0.0.1:4179/assets/uploads/belchior-sobral.webp",
+      "status": 200,
+      "bytes": 165712
+    },
+    {
+      "url": "http://127.0.0.1:4179/diario/",
+      "status": 200,
+      "bytes": 4807
+    },
+    {
+      "url": "http://127.0.0.1:4179/diario/belchior-de-sobral-para-o-brasil/",
+      "status": 200,
+      "bytes": 10361
+    },
+    {
+      "url": "http://127.0.0.1:4179/diario/como-nasce-o-belchior-lab/",
+      "status": 200,
+      "bytes": 4457
+    },
+    {
+      "url": "http://127.0.0.1:4179/diario/k3s-azure/",
+      "status": 200,
+      "bytes": 4778
+    },
+    {
+      "url": "http://127.0.0.1:4179/diario/site-no-ar-antes-do-dominio/",
+      "status": 200,
+      "bytes": 7456
+    },
+    {
+      "url": "http://127.0.0.1:4179/musica/",
+      "status": 200,
+      "bytes": 16415
+    },
+    {
+      "url": "http://127.0.0.1:4179/musica/artistas/",
+      "status": 200,
+      "bytes": 3728
+    },
+    {
+      "url": "http://127.0.0.1:4179/musica/cartola/",
+      "status": 200,
+      "bytes": 6832
+    },
+    {
+      "url": "http://127.0.0.1:4179/musica/discografia/",
+      "status": 200,
+      "bytes": 3450
+    },
+    {
+      "url": "http://127.0.0.1:4179/musica/memoria-afetiva/",
+      "status": 200,
+      "bytes": 3445
+    },
+    {
+      "url": "http://127.0.0.1:4179/musica/samba-de-raiz/",
+      "status": 200,
+      "bytes": 3564
+    },
+    {
+      "url": "http://127.0.0.1:4179/newsletter/",
+      "status": 200,
+      "bytes": 3250
+    },
+    {
+      "url": "http://127.0.0.1:4179/projetos/revarie-flags/",
+      "status": 200,
+      "bytes": 3626
+    },
+    {
+      "url": "http://127.0.0.1:4179/projetos/revarie/",
+      "status": 200,
+      "bytes": 3512
+    },
+    {
+      "url": "http://127.0.0.1:4179/recados/",
+      "status": 200,
+      "bytes": 3781
+    },
+    {
+      "url": "http://127.0.0.1:4179/sobre/",
+      "status": 200,
+      "bytes": 6422
+    },
+    {
+      "url": "http://127.0.0.1:4179/assets/music-v4/brush.svg",
+      "status": 200,
+      "bytes": 667
+    },
+    {
+      "url": "http://127.0.0.1:4179/assets/music-v4/memories-triptych.webp",
+      "status": 200,
+      "bytes": 382516
+    },
+    {
+      "url": "http://127.0.0.1:4179/assets/music-v4/memory-bench.webp",
+      "status": 200,
+      "bytes": 153586
+    },
+    {
+      "url": "http://127.0.0.1:4179/assets/music-v4/memory-city.webp",
+      "status": 200,
+      "bytes": 164514
+    },
+    {
+      "url": "http://127.0.0.1:4179/assets/music-v4/memory-records.webp",
+      "status": 200,
+      "bytes": 94058
+    },
+    {
+      "url": "http://127.0.0.1:4179/assets/music-v4/paper.svg",
+      "status": 200,
+      "bytes": 326
+    },
+    {
+      "url": "http://127.0.0.1:4179/assets/music-v4/record-sleeves.webp",
+      "status": 200,
+      "bytes": 339678
+    },
+    {
+      "url": "http://127.0.0.1:4179/assets/music-v4/turntable-scene-lps-v2.webp",
+      "status": 200,
+      "bytes": 263912
+    }
+  ],
+  "external": [],
+  "issues": [],
+  "warnings": [],
+  "visualAudit": "Este script verifica HTML e HTTP. A revisão visual e os comportamentos observados no Chrome são registrados separadamente em revisao-browser.json."
+}

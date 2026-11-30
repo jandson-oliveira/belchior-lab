@@ -1,0 +1,29 @@
+---
+---
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#082e35"><meta name="description" content="O mural de recados do Belchior Lab e como enviar uma mensagem privada ou autorizar sua publicação.">
+<title>Recados do Lab · Belchior Lab</title>
+<link rel="icon" href="{{ '/assets/belchior-logo.svg' | relative_url }}" type="image/svg+xml">
+<link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}"><link rel="stylesheet" href="{{ '/assets/articles.css' | relative_url }}?v=20261130-4"><link rel="stylesheet" href="{{ '/assets/guestbook.css' | relative_url }}?v=20261130-1">
+</head>
+<body class="articles-page article-detail guestbook-page">
+<a class="site-skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="site-head"><div class="wrap nav"><a class="brand" href="{{ '/' | relative_url }}"><img class="brand-icon" src="{{ '/assets/belchior-logo.svg' | relative_url }}" alt=""> Belchior<span>Lab</span></a><nav class="links" aria-label="Navegação principal"><a href="{{ '/' | relative_url }}">Início</a><a href="{{ '/diario/' | relative_url }}">Diário</a><a href="{{ '/musica/' | relative_url }}">Música &amp; Déjà-vus</a><a href="{{ '/sobre/' | relative_url }}">Sobre</a></nav></div></header>
+<main id="conteudo" tabindex="-1">
+<section class="page-head"><div class="wrap"><p class="kicker">Livro de visitas</p><h1>Uma conversa que fica.</h1><p class="lead">Escolha o que quer compartilhar. Recados particulares ficam entre você e o Jandson; os autorizados podem fazer parte do mural.</p></div></section>
+<div class="wrap section"><article class="prose">
+<h2>Seu recado, sua escolha</h2><p>No <a href="{{ '/#recados' | relative_url }}">formulário da Home</a>, “Só para o Jandson” vem selecionado. Essa opção envia uma mensagem privada e não autoriza sua publicação. Ao escolher “Pode ir para o mural”, você autoriza a publicação do texto e do nome ou apelido informado, depois da revisão do responsável pelo Lab.</p>
+<h2>Antes de aparecer no mural</h2><p>Todo recado público passa por revisão. O envio não significa publicação imediata ou garantida. Mensagens privadas, e-mails e dados da caixa de entrada ficam fora do mural e do repositório público do site.</p>
+<h2>Seu nome e seu e-mail</h2><p>O nome é opcional; sem ele, o recado é assinado como “Visitante”. Se quiser uma resposta, você pode informar um e-mail. Ele permanece privado e não é uma inscrição na newsletter.</p>
+<h2>Como a mensagem é recebida</h2><p>O formulário usa o Formspree para receber e guardar o recado na caixa privada do responsável e encaminhar as notificações configuradas no serviço. O texto, a escolha de privacidade e os dados opcionais preenchidos são enviados diretamente ao Formspree. Consulte a <a href="https://formspree.io/legal/privacy-policy/">política de privacidade do serviço</a>.</p>
+<h2>Quer retirar um recado?</h2><p>Para pedir a retirada do mural ou falar sobre uma mensagem, escreva para <a href="mailto:jandson.mendes@hotmail.com">jandson.mendes@hotmail.com</a>. Evite enviar informações sensíveis ou dados pessoais de outras pessoas nos recados.</p>
+<p><a href="{{ '/#recados' | relative_url }}">Deixar meu recado</a></p>
+</article>
+<section class="guestbook-wall" id="mural" aria-labelledby="mural-title"><p class="guestbook-kicker">Quem passou por aqui</p><h2 id="mural-title">Recados que ficam.</h2>{% include guestbook-wall.html %}</section>
+</div></main>
+<footer class="footer"><div class="wrap">Belchior Lab · Tecnologia, música e memória · <a href="{{ '/' | relative_url }}">Início</a></div></footer>
+{% include web-analytics.html %}
+</body></html>

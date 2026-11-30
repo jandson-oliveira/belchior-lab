@@ -50,6 +50,8 @@ footer{padding:27px 0;color:#58605c;font-size:13px}footer .container{display:fle
 <link rel="stylesheet" href="{{ '/assets/home-dejavu.css' | relative_url }}?v=20261130-3">
 <link rel="stylesheet" href="{{ '/assets/header-theme.css' | relative_url }}?v=20261130-1">
 <link rel="stylesheet" href="{{ '/assets/newsletter.css' | relative_url }}?v=20261130-1">
+<link rel="stylesheet" href="{{ '/assets/guestbook.css' | relative_url }}?v=20261130-1">
+<script defer src="{{ '/assets/guestbook.js' | relative_url }}?v=20261130-1"></script>
 </head>
 <body class="home-dejavu">
 <a class="site-skip" href="#conteudo">Pular para o conteúdo</a>
@@ -100,6 +102,7 @@ footer{padding:27px 0;color:#58605c;font-size:13px}footer .container{display:fle
 <p>O diário está sendo preparado. Confira os <a href="{{ '/projetos/revarie/' | relative_url }}">projetos</a> enquanto isso.</p>
 {% endfor %}
 </div></div></section>
+{% include guestbook.html %}
 {% include newsletter.html %}
 <section class="contact" id="contato" aria-labelledby="contato-title"><div class="container contact-layout">
 <div class="contact-intro"><span class="contact-kicker">A conversa continua fora daqui</span><h2 id="contato-title">Como me <em>encontrar.</em></h2><p>Tem uma pergunta, sugestão de pauta, ideia de colaboração ou quer conversar sobre tecnologia? Me encontre por um destes caminhos.</p></div>

@@ -1,0 +1,18 @@
+{
+  "desktop": "Página de recados exibida no Chrome com o visual de bilhete aprovado; zoom restaurado para 100%.",
+  "mobile": "Emulação Chrome Responsivo 400x850; campos, opções e botão empilhados, sem corte aparente nas regiões observadas.",
+  "privacy": "Privado inicialmente selecionado. Seleção pública mostrou autorização e revisão. E-mail apareceu apenas ao solicitar resposta. A seleção foi restaurada para privado e o campo opcional foi fechado.",
+  "service": "Endpoint público real myewqbjp; formulário habilitado, arquivo habilitado, CAPTCHA inicialmente Disabled (não alterado); conta mostrou cota de 50 envios/mês.",
+  "realSubmission": "Bloqueado pela revisão automática; pedido de autorização específica enviado ao responsável. Nenhum envio de teste concluído nesta etapa.",
+  "localAudit": {
+    "pages": 17,
+    "resources": 52,
+    "issues": []
+  },
+  "nodeTests": 6,
+  "liquidTests": 10,
+  "buildSeconds": 22.835,
+  "domainPreserved": true,
+  "newsletterPreserved": true,
+  "analyticsPreserved": true
+}

@@ -1,0 +1,45 @@
+{
+  "networkSubmissions": 0,
+  "cases": [
+    {
+      "case": "aprovado_autorizado",
+      "status": "pass"
+    },
+    {
+      "case": "sem_aprovacao",
+      "status": "pass"
+    },
+    {
+      "case": "sem_autorizacao",
+      "status": "pass"
+    },
+    {
+      "case": "sem_campos_de_consentimento",
+      "status": "pass"
+    },
+    {
+      "case": "consentimento_textual_rejeitado",
+      "status": "pass"
+    },
+    {
+      "case": "texto_vazio",
+      "status": "pass"
+    },
+    {
+      "case": "mural_vazio",
+      "status": "pass"
+    },
+    {
+      "case": "texto_escapado_e_email_ignorado",
+      "status": "pass"
+    },
+    {
+      "case": "nome_opcional",
+      "status": "pass"
+    },
+    {
+      "case": "ordem_recente_e_limite",
+      "status": "pass"
+    }
+  ]
+}

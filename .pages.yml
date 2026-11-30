@@ -56,6 +56,29 @@ content:
       - name: body
         label: Conteúdo do artigo
         type: rich-text
+  - name: recados_publicos
+    label: Mural — recados já aprovados
+    type: file
+    path: _data/recados_publicos.yml
+    list: true
+    fields:
+      - name: name
+        label: Nome ou apelido autorizado (opcional)
+        type: string
+      - name: message
+        label: Texto autorizado para publicação
+        type: text
+        required: true
+      - name: date
+        label: Data de publicação
+        type: date
+        required: true
+      - name: publication_authorized
+        label: Confirmei no formulário que o visitante escolheu público
+        type: boolean
+      - name: approved
+        label: Revisei e aprovo a publicação deste recado
+        type: boolean
 settings:
   content:
     merge: true

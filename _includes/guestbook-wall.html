@@ -1,0 +1,22 @@
+{% assign wall_notes = site.data.recados_publicos | sort: 'date' | reverse %}
+{% assign wall_count = 0 %}
+{% assign wall_limit = include.limit | default: 100000 %}
+{% capture wall_cards %}
+{% for note in wall_notes %}
+{% if note.approved == true and note.publication_authorized == true and note.message != empty and note.message %}
+{% if wall_count < wall_limit %}
+<article class="guestbook-note">
+  <div class="guestbook-note-top"><span class="guestbook-quote" aria-hidden="true">“</span><span>Deixado no Lab</span></div>
+  <blockquote>{{ note.message | escape | newline_to_br }}</blockquote>
+  <div class="guestbook-note-author"><strong>{{ note.name | default: 'Visitante' | escape }}</strong>{% if note.date %}<time datetime="{{ note.date | date: '%Y-%m-%d' }}">{{ note.date | date: '%d/%m/%Y' }}</time>{% endif %}</div>
+</article>
+{% assign wall_count = wall_count | plus: 1 %}
+{% endif %}
+{% endif %}
+{% endfor %}
+{% endcapture %}
+{% if wall_count > 0 %}
+<div class="guestbook-wall-grid">{{ wall_cards }}</div>
+{% else %}
+<p class="guestbook-empty">O mural ainda está em branco. Os recados autorizados aparecerão aqui depois da revisão.</p>
+{% endif %}
