@@ -1,5 +1,5 @@
 ---
-title: "Antes do disco, a roda: de onde vem o samba"
+title: "As origens do samba: raízes africanas e história brasileira"
 date: 2026-11-30 12:00:00 -0300
 category: musica
 music_section: samba-de-raiz
