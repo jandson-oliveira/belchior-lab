@@ -1,0 +1,36 @@
+<section class="library-section" id="biblioteca" aria-labelledby="biblioteca-title"><div class="music-container">
+<div class="library-section-header">
+<div><span class="eyebrow">Explore as nossas pastas</span><h2 class="music-section-title" id="biblioteca-title">A biblioteca de histórias.</h2></div>
+<p>Primeiro escolha um assunto. Dentro de cada pasta, encontre os artigos publicados sobre ele.</p>
+</div>
+{% assign library_posts = site.posts | where: "category", "musica" %}
+<div class="library-folders">
+{% for folder in site.data.music_folders %}
+{% assign folder_posts = library_posts | where: "music_section", folder.slug %}
+{% assign folder_count = folder_posts.size %}
+{% if folder.slug == 'samba-de-raiz' %}{% assign folder_count = folder_count | plus: 1 %}{% endif %}
+{% capture folder_url %}/musica/{{ folder.slug }}/{% endcapture %}
+<article class="library-folder">
+<a class="folder-banner {{ folder.art }}" href="{{ folder_url | relative_url }}" aria-label="Abrir pasta {{ folder.title | escape }}">
+<span class="folder-banner-label">{{ forloop.index | prepend: '0' | slice: -2, 2 }} · {{ folder.title | upcase | escape }}</span></a>
+<div class="folder-content">
+<div class="folder-head">
+<h3 class="folder-name"><span class="folder-icon" aria-hidden="true">▣</span>{{ folder.title | escape }}</h3>
+<span class="folder-count">{{ folder_count }} artigo(s)</span>
+</div>
+<p class="folder-description">{{ folder.description | escape }}</p>
+<div class="folder-contents"><span class="folder-contents-title">Dentro desta pasta</span>
+{% if folder.slug == 'samba-de-raiz' %}
+<a class="folder-article" href="{{ '/musica/cartola/' | relative_url }}">Cartola, o poeta das coisas simples</a>
+{% endif %}
+{% for post in folder_posts limit:2 %}
+<a class="folder-article" href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>
+{% endfor %}
+{% if folder_posts.size == 0 and folder.slug != 'samba-de-raiz' %}
+<span class="folder-empty">{{ folder.pending | escape }}</span>
+{% endif %}
+</div>
+<a class="folder-all" href="{{ folder_url | relative_url }}">Abrir pasta {{ folder.title | escape }} →</a>
+</div></article>
+{% endfor %}
+</div></div></section>
