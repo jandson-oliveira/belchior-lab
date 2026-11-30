@@ -1,0 +1,13 @@
+title: "Belchior Lab"
+description: "Laboratório aberto de tecnologia, música brasileira e memórias."
+lang: "pt-BR"
+url: "https://jandson-oliveira.github.io"
+baseurl: "/belchior-lab"
+markdown: kramdown
+permalink: "/diario/:title/"
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
