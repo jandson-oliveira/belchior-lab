@@ -1,1 +1,48 @@
-<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0d1117"><meta name="description" content="Relatos, experiências e aprendizados do Belchior Lab."><title>Diário técnico · Belchior Lab</title><link rel="stylesheet" href="../assets/site.css"><link rel="icon" href="../assets/belchior-logo.svg?v=2" type="image/svg+xml"></head><body><header class="site-head"><div class="wrap nav"><a class="brand" href="../"><img class="brand-icon" src="../assets/belchior-logo.svg?v=2" alt=""> Belchior<span>Lab</span></a><nav class="links"><a href="../">Início</a><a href="../sobre/">Sobre</a><a href="../#projetos">Projetos</a><a href="./">Diário</a></nav></div></header><main><div class="page-head"><div class="wrap"><div class="kicker">Aprendizado em público</div><h1>Diário técnico</h1><p class="lead">Experiências reais e registros do processo: hipóteses, testes, erros e descobertas.</p></div></div><section class="section"><div class="wrap grid"><article class="card"><span class="tag">KUBERNETES · AZURE · K3S</span><h3>Nosso primeiro Kubernetes na Azure</h3><p>Como construímos um laboratório com Terraform e K3s, implantamos uma aplicação de teste e entendemos alguns resultados inesperados.</p><a class="more" href="k3s-azure/">Ler o artigo →</a></article></div></section></main><footer class="footer"><div class="wrap">Belchior Lab · <a href="https://github.com/jandson-oliveira/belchior-lab">GitHub</a></div></footer></body></html>
+---
+---
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0d1117">
+<meta name="description" content="Diário técnico do Belchior Lab: aprendizados e publicações sobre tecnologia, música e experimentos reais.">
+<title>Diário técnico · Belchior Lab</title>
+<link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
+<link rel="icon" href="{{ '/assets/belchior-logo.svg' | relative_url }}" type="image/svg+xml">
+</head>
+<body>
+<header class="site-head"><div class="wrap nav">
+<a class="brand" href="{{ '/' | relative_url }}"><img class="brand-icon" src="{{ '/assets/belchior-logo.svg' | relative_url }}" alt=""> Belchior<span>Lab</span></a>
+<nav class="links" aria-label="Navegação principal">
+<a href="{{ '/' | relative_url }}">Início</a><a href="{{ '/sobre/' | relative_url }}">Sobre</a><a href="{{ '/#projetos' | relative_url }}">Projetos</a><a href="{{ '/musica/' | relative_url }}">Música &amp; Déjà-vus</a>
+</nav></div></header>
+<main>
+<section class="page-head"><div class="wrap"><div class="kicker">Aprendizado em público</div>
+<h1>Diário de construção</h1>
+<p class="lead">O registro do caminho: projetos, experiências, falhas, soluções, tecnologia e música. Cada publicação ajuda a contar o que aprendemos.</p>
+</div></section>
+<section class="section"><div class="wrap">
+<div class="kicker">Novas publicações</div><h2>Artigos do laboratório</h2>
+<div class="grid">
+{% for post in site.posts %}
+<article class="card">
+<span class="tag">{{ post.category | default: 'ARTIGO' | upcase | escape }} · {{ post.date | date: '%d/%m/%Y' }}</span>
+<h3><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3>
+<p>{{ post.description | default: post.excerpt | strip_html | truncate: 155 | escape }}</p>
+<a class="more" href="{{ post.url | relative_url }}">Ler publicação →</a>
+</article>
+{% else %}
+<p class="muted">Os primeiros artigos estão sendo preparados.</p>
+{% endfor %}
+</div>
+</div></section>
+<section class="section"><div class="wrap"><div class="kicker">Registros do começo</div><h2>Primeiros laboratórios</h2>
+<div class="grid"><article class="card"><span class="tag">KUBERNETES · AZURE · K3S</span>
+<h3>Nosso primeiro Kubernetes na Azure</h3>
+<p>Como construímos um laboratório com Terraform e K3s, implantamos uma aplicação de teste e entendemos alguns resultados inesperados.</p>
+<a class="more" href="{{ '/diario/k3s-azure/' | relative_url }}">Ler o relato →</a>
+</article></div>
+</div></section>
+</main>
+<footer class="footer"><div class="wrap">Belchior Lab · <a href="https://github.com/jandson-oliveira/belchior-lab">Código e conteúdo no GitHub</a></div></footer>
+</body></html>
