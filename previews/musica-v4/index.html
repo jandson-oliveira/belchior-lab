@@ -1,0 +1,93 @@
+---
+---
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="description" content="Discos, histórias e memórias musicais no Belchior Lab. Prévia V4 para homologação.">
+  <meta name="theme-color" content="#082e35">
+  <title>Música &amp; Déjà-vus · Belchior Lab · Prévia V4</title>
+  <link rel="icon" href="{{ '/assets/belchior-logo.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="stylesheet" href="{{ '/assets/music-v4.css' | relative_url }}">
+  <link rel="preload" as="image" href="{{ '/assets/music-v4/turntable-scene.webp' | relative_url }}">
+</head>
+<body class="music-v4">
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+<header class="topbar">
+  <div class="page-width nav-inner">
+    <a class="brand" href="{{ '/' | relative_url }}" aria-label="Belchior Lab — Início"><img src="{{ '/assets/belchior-logo.svg' | relative_url }}" alt="" width="62" height="44"><span>Belchior <b>Lab</b></span></a>
+    <nav aria-label="Navegação principal"><a href="{{ '/' | relative_url }}">Início</a><a href="{{ '/diario/' | relative_url }}">Diário</a><a href="{{ '/#projetos' | relative_url }}">Projetos</a><a href="{{ '/previews/musica-v4/' | relative_url }}" aria-current="page">Música &amp; Déjà-vus</a><a href="{{ '/sobre/' | relative_url }}">Sobre</a></nav>
+  </div>
+</header>
+<main id="conteudo" tabindex="-1">
+  <section class="hero" aria-labelledby="music-title">
+    <div class="page-width hero-inner">
+      <div class="hero-copy"><p class="eyebrow">CULTURA <i>•</i> DISCOS <i>•</i> MEMÓRIA</p>
+        <h1 id="music-title">Música &amp; Déjà-vus</h1>
+        <p class="hero-subtitle">Canções que o tempo não leva.</p>
+        <p class="hero-description">Um espaço do Belchior Lab para histórias, discos, sambas de raiz,<br class="desktop-break"> memórias e músicas que ainda fazem sentido hoje.</p>
+      </div>
+      <div class="hero-art" aria-hidden="true"><div class="sun"></div>
+        <svg class="skyline" viewBox="0 0 600 180" preserveAspectRatio="none"><path d="M0 180v-24h22v-16h18v-22h16v18h14v-43h26v19h14V77h21v35h15V65h18v-8h12v69h17V86h22v23h13V45h15v-7h9v91h17V77h22v48h13V59h21v48h18V27h13v-9h6v9h16v108h18v-62h16v35h18V88h16v42h21V63h21v44h18V90h21v39h15V78h14v63h19v-17h15v56Z" fill="#19444a"/><path d="M0 180v-16h25v-12h19v12h22v-19h24v35h21v-30h18v9h15v-20h14v41h27v-24h23v24h28v-23h21v23h28v-16h13v-12h21v28h19v-22h13v22h37v-19h21v19h32v-15h28v15Z" fill="#082e35"/><g fill="#f6c27d" opacity=".65"><path d="M119 87h3v5h-3zm0 14h3v5h-3zm44-26h3v5h-3zm0 14h3v5h-3zm73-34h3v6h-3zm0 15h3v6h-3zm90-1h3v6h-3zm41-30h3v5h-3z"/></g></svg>
+        <svg class="birds" viewBox="0 0 160 70"><path d="M5 35q12-9 23 5 11-13 23-6M80 13q10-5 18 5 9-8 18-3" fill="none" stroke="currentColor" stroke-width="3"/></svg>
+        <img class="hero-portrait" src="{{ '/assets/music-v4/belchior-portrait.webp' | relative_url }}" width="820" height="772" alt="">
+      </div>
+    </div>
+  </section>
+  <section class="listening-scene page-width" aria-labelledby="album-title">
+    <figure class="still-life">
+      <div class="turntable-art" role="img" aria-label="Vitrola de madeira com vinil, braço metálico, capas de discos, planta pendente e caneca de café, à luz do fim da tarde.">
+        <img class="scene-image" src="{{ '/assets/music-v4/turntable-scene.webp' | relative_url }}" width="1500" height="844" alt="" fetchpriority="high">
+        <span class="vinyl-rotor" id="vinyl-disc" aria-hidden="true"></span>
+        <span class="deck-signature" aria-hidden="true">Belchior Lab <small>&lt;/&gt;</small></span>
+      </div>
+      <figcaption><span class="deck-led" id="turntable-led" aria-hidden="true"></span><span id="record-state">À espera de uma canção</span></figcaption>
+    </figure>
+    <div class="player-panel">
+      <p class="player-label" id="player-label"><span aria-hidden="true">◉</span> ÁLBUM SELECIONADO</p>
+      <h2 id="album-title">Alucinação</h2>
+      <p class="player-meta" id="album-meta">Belchior <span>•</span> 1976 <span>•</span> MPB</p>
+      <p class="player-story" id="album-note">Um disco para ouvir com atenção: palavra, inquietação e um Brasil inteiro nas entrelinhas.</p>
+      <div class="trackbar" id="trackbar" hidden><time id="player-current"></time><progress id="player-progress" value="0" max="1" aria-label="Posição da faixa informada pelo Spotify"></progress><time id="player-duration"></time></div>
+      <div class="music-controls" aria-label="Controles do álbum">
+        <button id="previous-disc" class="album-step" type="button" aria-label="Selecionar álbum anterior" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4v16M19 5 8 12l11 7Z"/></svg><span>Álbum anterior</span></button>
+        <button id="toggle-play" class="play-button" type="button" aria-label="Reproduzir no Spotify" disabled><svg class="play-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 11 7-11 7Z"/></svg><svg class="pause-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14"/></svg></button>
+        <button id="next-disc" class="album-step" type="button" aria-label="Selecionar próximo álbum" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 4v16M5 5l11 7-11 7Z"/></svg><span>Próximo álbum</span></button>
+      </div>
+      <div class="spotify-player" id="spotify-player"><div id="spotify-embed"><p class="embed-loading">Carregando o player oficial do Spotify…</p></div></div>
+      <p class="playback-status" id="playback-status" role="status" aria-live="polite">Preparando o Spotify…</p>
+      <div class="player-bottom"><span>Volume e opções no Spotify</span><a id="spotify-open" href="https://open.spotify.com/album/2AwtTIdUFaUl69alioeFut" target="_blank" rel="noopener noreferrer">Abrir no Spotify <span class="sr-only">(nova aba)</span></a></div>
+      <noscript><p>Ative o JavaScript para trocar discos ou <a href="https://open.spotify.com/album/2AwtTIdUFaUl69alioeFut">ouça Alucinação no Spotify</a>.</p></noscript>
+    </div>
+  </section>
+  <section class="disc-section page-width" aria-labelledby="disc-title">
+    <div class="disc-shelf"><div class="disc-intro"><span class="small-record" aria-hidden="true"></span><div><h2 id="disc-title">Trocar disco</h2><p>Escolha outro álbum da coleção para ouvir e ler a história.</p></div></div>
+      <button id="shelf-prev" class="shelf-button" type="button" aria-label="Ver álbuns anteriores" disabled>‹</button>
+      <div class="disc-track" id="disc-track" aria-label="Coleção de quatro álbuns">
+        {% for album in site.data.music_v4_albums %}
+        <button class="record-choice" type="button" data-disc="{{ forloop.index0 }}" aria-pressed="{% if forloop.first %}true{% else %}false{% endif %}" aria-controls="album-title" disabled>
+          <span class="sleeve sleeve-{{ album.art }}" aria-hidden="true"></span><span class="record-copy"><strong>{{ album.title | escape }}</strong><small>{{ album.artist | escape }} · {{ album.year }}</small><span class="record-action">{% if forloop.first %}Selecionado{% else %}Escolher disco{% endif %}</span></span>
+        </button>
+        {% endfor %}
+      </div>
+      <button id="shelf-next" class="shelf-button" type="button" aria-label="Ver próximos álbuns" disabled>›</button>
+    </div><p class="sleeve-note">Artes editoriais originais; as capas oficiais estão no player do Spotify. A seleção de um álbum não inicia a reprodução.</p>
+  </section>
+  <section class="memories page-width" aria-labelledby="memories-title">
+    <div class="section-heading"><h2 id="memories-title">Memórias que a música guarda</h2><p>Canções, lugares, pessoas e momentos que o tempo não apagou — apenas afinou a lembrança.</p></div>
+    <div class="memory-grid">
+      <a class="memory-card" href="{{ '/musica/artistas/' | relative_url }}"><span class="memory-art memory-city" role="img" aria-label="Árvore e cidade ao entardecer"></span><div class="memory-copy"><h3>Territórios da Canção</h3><p>Músicas que me levam de volta a lugares, ruas e conversas que ainda moram aqui.</p><span class="round-cta" aria-hidden="true">›</span></div></a>
+      <a class="memory-card" href="{{ '/musica/discografia/' | relative_url }}"><span class="memory-art memory-records" role="img" aria-label="Caneca de café junto a uma coleção de discos de vinil"></span><div class="memory-copy"><h3>Discos de Cabeceira</h3><p>Álbuns que voltam sempre e dizem coisas novas a cada escuta.</p><span class="round-cta" aria-hidden="true">›</span></div></a>
+      <a class="memory-card" href="{{ '/musica/memoria-afetiva/' | relative_url }}"><span class="memory-art memory-bench" role="img" aria-label="Banco de praça e bicicleta à beira d’água no pôr do sol"></span><div class="memory-copy"><h3>Déjà-vus Sonoros</h3><p>Canções que parecem ter sido feitas para momentos específicos da vida.</p><span class="round-cta" aria-hidden="true">›</span></div></a>
+    </div>
+  </section>
+  <blockquote class="memory-quote page-width"><span aria-hidden="true">“</span><p>Há canções que não envelhecem, apenas mudam de lugar dentro da gente.</p></blockquote>
+  {% include music-library-v4.html %}
+</main>
+<footer class="footer"><div class="page-width"><p>Belchior Lab <span>·</span> Tecnologia, música e memória</p><p>Prévia V4 · <a href="#creditos">Créditos das ilustrações</a> · <a href="{{ '/' | relative_url }}">Início</a></p></div></footer>
+<script type="application/json" id="album-data">{{ site.data.music_v4_albums | jsonify }}</script>
+<script src="{{ '/assets/music-v4-player.js' | relative_url }}" defer></script>
+</body>
+</html>

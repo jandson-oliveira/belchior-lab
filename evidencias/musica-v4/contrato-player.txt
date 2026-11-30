@@ -1,0 +1,13 @@
+✔ clique envia comando, somente estado explícito inicia o vinil (5.8688ms)
+✔ seleção pausa, carrega álbum e limpa progresso sem reproduzir (2.7593ms)
+✔ falha de rede mantém iframe e link oficial sem rotação ou controle falso (1.5874ms)
+✔ timeout descarta controlador incompleto e ignora ready tardio (1.3563ms)
+✔ estante só rola; seleção por teclado usa caminho sem movimento suave (2.3987ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 206.0687

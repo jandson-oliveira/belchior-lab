@@ -1,0 +1,52 @@
+[
+  {
+    "path": "index.html",
+    "identical": true,
+    "sha256": "6159FFEF7343C54AA6CAB277C7BF5C2B036755192A1D41E1BAD3B09F7B7233C4"
+  },
+  {
+    "path": "musica/index.html",
+    "identical": true,
+    "sha256": "959768F36E86DA09399CD395DED2A18332B179FF136699628934C6BFCA9B38F1"
+  },
+  {
+    "path": "musica/artistas/index.html",
+    "identical": true,
+    "sha256": "FDCB2C7F47BB61F31931858D942149B30BB020509FFD72DC26D8DCB7106337F9"
+  },
+  {
+    "path": "musica/samba-de-raiz/index.html",
+    "identical": true,
+    "sha256": "1FDF44BC98D60565028058FA22694DB3CB87A046B9AC9675A7DE0E9CB0361E6C"
+  },
+  {
+    "path": "musica/discografia/index.html",
+    "identical": true,
+    "sha256": "AC5554305C1EFD34DEEBEB2C5EDC50D3BCA3E2168C2273026F20813E5A5F16EA"
+  },
+  {
+    "path": "musica/memoria-afetiva/index.html",
+    "identical": true,
+    "sha256": "6EC1AECD65C72D5AE249A36770E9FE5197C6F53931D29B7D4C7322DD99BE8C96"
+  },
+  {
+    "path": "musica/cartola/index.html",
+    "identical": true,
+    "sha256": "5519815ABE60D959F8108D58E19167A591C92FA63D991259971F59A9FA30D937"
+  },
+  {
+    "path": "previews/musica-v2/index.html",
+    "identical": true,
+    "sha256": "C4DE53E2FDE6636B6B5EB8AA7194DA5B8D59D257D5D5C5FFFA6E99DD9218BCEE"
+  },
+  {
+    "path": "previews/musica-v3/index.html",
+    "identical": true,
+    "sha256": "DF88A786050B93C243ABD2735D193F624B2B9BB20BCC47D3CF615690A1AEFCB8"
+  },
+  {
+    "path": "diario/belchior-de-sobral-para-o-brasil/index.html",
+    "identical": true,
+    "sha256": "1852E861F390E8C3AFDD084267D590F34277211AF85DCA8AF3C62BAFBF63D0EA"
+  }
+]

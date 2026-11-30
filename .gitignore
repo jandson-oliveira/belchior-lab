@@ -1,0 +1,7 @@
+# Runtime, builds e comparativos locais da homologação (não publicar).
+/_qa/
+/_site/
+/.jekyll-cache/
+/.sass-cache/
+/.bundle/
+/.codex-references/
