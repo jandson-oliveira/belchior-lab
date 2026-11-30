@@ -47,3 +47,6 @@
 .library-pagination [data-page-label]{font-size:13px;color:#53676c}
 @media(max-width:760px){.library-folders,.library-post-list{grid-template-columns:1fr}.library-section{padding:43px 0}.library-section-header{align-items:flex-start;flex-direction:column;gap:10px}.folder-banner{height:165px}.folder-content{padding:20px}.folder-name{font-size:27px}.library-category-bar{align-items:flex-start;flex-direction:column}.library-search{width:100%}}
 @media(prefers-reduced-motion:reduce){.library-folder,.folder-all{transition:none}}
+
+/* Ocultar resultados filtrados e controles inativos mesmo com estilos de layout. */
+.music-experience [hidden]{display:none!important}
