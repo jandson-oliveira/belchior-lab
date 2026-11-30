@@ -1,0 +1,75 @@
+{
+  "html": "OK",
+  "localUrls": [
+    {
+      "url": "/belchior-lab/assets/belchior-logo.svg",
+      "status": "existe"
+    },
+    {
+      "url": "/belchior-lab/assets/music-v4.css",
+      "status": "existe"
+    },
+    {
+      "url": "/belchior-lab/assets/music-v4/turntable-scene.webp",
+      "status": "existe"
+    },
+    {
+      "url": "/belchior-lab/",
+      "status": "existe"
+    },
+    {
+      "url": "/belchior-lab/diario/",
+      "status": "existe"
+    },
+    {
+      "url": "/belchior-lab/#projetos",
+      "status": "existe"
+    },
+    {
+      "url": "/belchior-lab/previews/musica-v4/",
+      "status": "existe"
+    },
+    {
+      "url": "/belchior-lab/sobre/",
+      "status": "existe"
+    },
+    {
+      "url": "/belchior-lab/assets/music-v4/belchior-portrait.webp",
+      "status": "existe"
+    },
+    {
+      "url": "/belchior-lab/musica/artistas/",
+      "status": "existe"
+    },
+    {
+      "url": "/belchior-lab/musica/discografia/",
+      "status": "existe"
+    },
+    {
+      "url": "/belchior-lab/musica/memoria-afetiva/",
+      "status": "existe"
+    },
+    {
+      "url": "/belchior-lab/diario/belchior-de-sobral-para-o-brasil/",
+      "status": "existe"
+    },
+    {
+      "url": "/belchior-lab/musica/samba-de-raiz/",
+      "status": "existe"
+    },
+    {
+      "url": "/belchior-lab/assets/music-v4/cartola-illustration.webp",
+      "status": "existe"
+    },
+    {
+      "url": "/belchior-lab/musica/cartola/",
+      "status": "existe"
+    },
+    {
+      "url": "/belchior-lab/assets/music-v4-player.js",
+      "status": "existe"
+    }
+  ],
+  "protectedSource": "idêntico à main capturada",
+  "cssAssets": "OK"
+}

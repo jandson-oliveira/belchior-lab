@@ -1,0 +1,5 @@
+# Complemento exclusivo para QA; não modifica _config.yml nem o baseurl.
+exclude:
+  - tools
+  - evidencias
+  - RELATORIO-CODEX-MUSICA-V4.md

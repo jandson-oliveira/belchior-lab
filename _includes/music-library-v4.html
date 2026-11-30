@@ -1,0 +1,36 @@
+<section class="library page-width" id="biblioteca" aria-labelledby="library-title">
+  <div class="section-heading"><div><p class="eyebrow">EXPLORE AS NOSSAS PASTAS</p><h2 id="library-title">A biblioteca de histórias.</h2></div><p>Escolha um assunto e abra a pasta.<br>As próximas histórias chegam por aqui.</p></div>
+  {% assign music_posts_v4 = site.posts | where: 'category', 'musica' %}
+  <div class="folder-grid">
+  {% for folder in site.data.music_folders %}
+    {% assign folder_posts_v4 = music_posts_v4 | where: 'music_section', folder.slug %}
+    {% assign folder_count_v4 = folder_posts_v4.size %}
+    {% if folder.slug == 'samba-de-raiz' %}{% assign folder_count_v4 = folder_count_v4 | plus: 1 %}{% endif %}
+    {% capture folder_url_v4 %}/musica/{{ folder.slug }}/{% endcapture %}
+    <article class="folder-card">
+      <a class="folder-picture folder-{{ folder.slug }}" href="{{ folder_url_v4 | relative_url }}" aria-label="Abrir pasta {{ folder.title | escape }}">
+        {% case folder.slug %}
+        {% when 'artistas' %}<img src="{{ '/assets/music-v4/belchior-portrait.webp' | relative_url }}" width="820" height="772" alt="Retrato artístico de Belchior em gravura" loading="lazy">
+        {% when 'samba-de-raiz' %}<img src="{{ '/assets/music-v4/cartola-illustration.webp' | relative_url }}" width="550" height="711" alt="Ilustração de Cartola com chapéu, óculos escuros e violão" loading="lazy">
+        {% when 'discografia' %}<img src="{{ '/assets/music-v4/turntable-scene.webp' | relative_url }}" width="1500" height="844" alt="Detalhe de vinil sobre uma vitrola de madeira" loading="lazy">
+        {% when 'memoria-afetiva' %}<span class="memory-art memory-bench" role="img" aria-label="Bicicleta e banco diante do pôr do sol"></span>
+        {% endcase %}
+      </a>
+      <div class="folder-content"><div class="folder-heading"><h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 6h8l2 3h10v11H2Z"/><path d="M2 9V4h8l2 2h8v3"/></svg>{{ folder.title | escape }}</h3><span class="folder-count">{{ folder_count_v4 }} {% if folder_count_v4 == 1 %}artigo{% else %}artigos{% endif %}</span></div>
+        <p class="folder-description">{{ folder.description | escape }}</p>
+        <div class="folder-articles">
+        {% if folder.slug == 'samba-de-raiz' %}
+          <a href="{{ '/musica/cartola/' | relative_url }}">Cartola, o poeta das coisas simples</a>
+          {% for post in folder_posts_v4 limit:1 %}<a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>{% endfor %}
+        {% else %}
+          {% for post in folder_posts_v4 limit:2 %}<a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>{% endfor %}
+          {% if folder_count_v4 == 0 %}<span class="folder-pending">Em preparação</span>{% endif %}
+        {% endif %}
+        </div>
+        <a class="open-folder" href="{{ folder_url_v4 | relative_url }}">Abrir pasta<span class="sr-only"> {{ folder.title | escape }}</span></a>
+      </div>
+    </article>
+  {% endfor %}
+  </div>
+  <details class="art-credits" id="creditos"><summary>Sobre as ilustrações e a música</summary><p>Retratos, cena da vitrola, paisagens e artes dos discos: ilustrações originais geradas por IA para esta prévia do Belchior Lab. Não são fotografias documentais nem capas oficiais. A música e as capas oficiais são disponibilizadas exclusivamente pelo Spotify, conforme o acesso de cada visitante. Nenhum áudio é hospedado aqui.</p></details>
+</section>

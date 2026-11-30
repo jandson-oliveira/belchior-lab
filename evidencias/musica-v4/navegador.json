@@ -1,0 +1,212 @@
+{
+  "browser": "Chromium integrado, testes locais",
+  "evidenceType": "Dados DOM observados; áudio real separado dos testes de contrato",
+  "checks": {
+    "album-evidence": [
+      {
+        "frame": "https://open.spotify.com/embed/album/1I9bhj5qpHvIBIPWXZUXAt?utm_source=iframe-api",
+        "pressed": [
+          "false",
+          "true",
+          "false",
+          "false"
+        ],
+        "state": "Cartola (1976) selecionado. Inicie a reprodução quando quiser.",
+        "title": "Cartola (1976)",
+        "url": "https://open.spotify.com/album/1I9bhj5qpHvIBIPWXZUXAt",
+        "vinyl": "paused"
+      },
+      {
+        "frame": "https://open.spotify.com/embed/album/4eg7RnkSQfHphqQKK6x0UT?utm_source=iframe-api",
+        "pressed": [
+          "false",
+          "false",
+          "true",
+          "false"
+        ],
+        "state": "Spotify pronto. Use os controles para ouvir.",
+        "title": "Verde Que Te Quero Rosa",
+        "url": "https://open.spotify.com/album/4eg7RnkSQfHphqQKK6x0UT",
+        "vinyl": "paused"
+      },
+      {
+        "frame": "https://open.spotify.com/embed/album/33QkfOhtj0BGPEy05vAcdy?utm_source=iframe-api",
+        "pressed": [
+          "false",
+          "false",
+          "false",
+          "true"
+        ],
+        "state": "Belchior (1974) selecionado. Inicie a reprodução quando quiser.",
+        "title": "Belchior (1974)",
+        "url": "https://open.spotify.com/album/33QkfOhtj0BGPEy05vAcdy",
+        "vinyl": "paused"
+      },
+      {
+        "frame": "https://open.spotify.com/embed/album/2AwtTIdUFaUl69alioeFut?utm_source=iframe-api",
+        "pressed": [
+          "true",
+          "false",
+          "false",
+          "false"
+        ],
+        "state": "Spotify pronto. Use os controles para ouvir.",
+        "title": "Alucinação",
+        "url": "https://open.spotify.com/album/2AwtTIdUFaUl69alioeFut",
+        "vinyl": "paused"
+      }
+    ],
+    "library-search": {
+      "noResult": {
+        "message": true,
+        "paginationHidden": true,
+        "visible": 0
+      },
+      "found": {
+        "message": false,
+        "visible": 1
+      }
+    },
+    "pagination": {
+      "page1": {
+        "label": "Página 1 de 2 · 10 artigo(s)",
+        "visible": 8
+      },
+      "page2": {
+        "label": "Página 2 de 2 · 10 artigo(s)",
+        "next": false,
+        "previous": true,
+        "visible": 2
+      },
+      "filtered": {
+        "hidden": true,
+        "visible": 1
+      }
+    },
+    "fallback": {
+      "disabled": true,
+      "status": "A conexão com a API do Spotify não está disponível. Use os controles do player oficial ou abra o álbum no Spotify.",
+      "vinyl": "paused"
+    },
+    "responsive": [
+      {
+        "size": "1440x900",
+        "client": 1425,
+        "images": [
+          {
+            "loaded": true,
+            "src": "/belchior-lab/assets/belchior-logo.svg"
+          },
+          {
+            "loaded": true,
+            "src": "/belchior-lab/assets/music-v4/belchior-portrait.webp"
+          },
+          {
+            "loaded": true,
+            "src": "/belchior-lab/assets/music-v4/turntable-scene.webp"
+          },
+          {
+            "loaded": true,
+            "src": "/belchior-lab/assets/music-v4/belchior-portrait.webp"
+          },
+          {
+            "loaded": true,
+            "src": "/belchior-lab/assets/music-v4/cartola-illustration.webp"
+          },
+          {
+            "loaded": true,
+            "src": "/belchior-lab/assets/music-v4/turntable-scene.webp"
+          }
+        ],
+        "record": "paused",
+        "scrollWidth": 1425,
+        "status": "Spotify pronto. Use os controles para ouvir.",
+        "viewport": 1440
+      },
+      {
+        "size": "1280x800",
+        "allImagesLoaded": true,
+        "client": 1265,
+        "scrollWidth": 1265,
+        "status": "Spotify pronto. Use os controles para ouvir.",
+        "viewport": 1280
+      },
+      {
+        "size": "768x1024",
+        "allImagesLoaded": true,
+        "client": 753,
+        "scrollWidth": 753,
+        "status": "Spotify pronto. Use os controles para ouvir.",
+        "viewport": 768
+      },
+      {
+        "size": "390x844",
+        "allImagesLoaded": true,
+        "client": 375,
+        "scrollWidth": 375,
+        "status": "Spotify pronto. Use os controles para ouvir.",
+        "viewport": 390
+      }
+    ],
+    "playback": {
+      "customPlaying": {
+        "current": "0:13",
+        "duration": "10s",
+        "status": "Tocando pelo Spotify.",
+        "total": "0:29",
+        "vinyl": "running"
+      },
+      "nativePlaying": {
+        "duration": "10s",
+        "status": "Tocando pelo Spotify.",
+        "time": "0:14",
+        "total": "0:29",
+        "vinyl": "running"
+      },
+      "nativePaused": {
+        "status": "Reprodução pausada no Spotify.",
+        "vinyl": "paused"
+      },
+      "shelfBefore": {
+        "album": "Alucinação",
+        "x": 3
+      },
+      "shelfAfter": {
+        "album": "Alucinação",
+        "x": 265
+      },
+      "keyboard": "Enter selecionou Cartola sem iniciar áudio"
+    },
+    "folders": [
+      {
+        "folder": "Artistas",
+        "title": "Artistas",
+        "count": 1,
+        "url": "http://127.0.0.1:4176/belchior-lab/musica/artistas/"
+      },
+      {
+        "folder": "Samba de raiz",
+        "title": "Samba de raiz",
+        "count": 1,
+        "url": "http://127.0.0.1:4176/belchior-lab/musica/samba-de-raiz/"
+      },
+      {
+        "folder": "Discografia",
+        "title": "Discografia",
+        "count": 0,
+        "url": "http://127.0.0.1:4176/belchior-lab/musica/discografia/"
+      },
+      {
+        "folder": "Memória afetiva",
+        "title": "Memória afetiva",
+        "count": 0,
+        "url": "http://127.0.0.1:4176/belchior-lab/musica/memoria-afetiva/"
+      }
+    ],
+    "a11y-console": {
+      "skipLinkFocus": "MAIN#conteudo",
+      "keyboardSelection": "Enter selecionou álbum sem autoplay",
+      "normalLogs": []
+    }
+  }
+}

@@ -1,0 +1,8 @@
+Configuration file: _config.yml
+Configuration file: tools/jekyll-local.yml
+            Source: /source
+       Destination: /qa/site/belchior-lab
+ Incremental build: disabled. Enable with --incremental
+      Generating...
+                    done in 20.194 seconds.
+ Auto-regeneration: disabled. Use --watch to enable.
