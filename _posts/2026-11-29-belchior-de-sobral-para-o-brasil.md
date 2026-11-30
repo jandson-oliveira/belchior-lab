@@ -10,9 +10,10 @@ Imagine a cena: um jovem cearense, cheio de livros, perguntas e ideias, decide q
 E sim: antes de qualquer coisa, precisamos falar do bigode. Difícil encontrar outro artista brasileiro cuja silhueta seja reconhecível por dois traços de cabelo no rosto. Mas, se o bigode chamava atenção, eram as palavras que faziam as pessoas parar para ouvir.
 
 {% assign imagem_belchior_capa = site.static_files | where: "path", "/assets/uploads/belchior-capa.webp" | first %}
+{% unless imagem_belchior_capa %}{% assign imagem_belchior_capa = site.static_files | where: "path", "/assets/uploads/Imagem do ChatGPT 29 de nov. de 2026, 21_35_14-1.png" | first %}{% endunless %}
 {% if imagem_belchior_capa %}
 <figure class="article-illustration">
-  <img src="{{ '/assets/uploads/belchior-capa.webp' | relative_url }}" alt="Ilustração artística de Belchior, cabelo ondulado e bigode marcante, com violão e colagem de tons quentes." loading="lazy" decoding="async">
+  <img src="{{ imagem_belchior_capa.path | relative_url }}" alt="Ilustração artística de Belchior, cabelo ondulado e bigode marcante, com violão e colagem de tons quentes." loading="lazy" decoding="async">
   <figcaption>Ilustração artística gerada por IA para o Belchior Lab. Não é fotografia histórica.</figcaption>
 </figure>
 {% endif %}
@@ -58,9 +59,10 @@ Se a vida artística fosse um filme, **1976** seria aquele momento em que a tril
 Foi nesse ano que Belchior lançou **_Alucinação_**, álbum que se tornou um marco de sua carreira e da MPB. O disco reúne canções como *Apenas um Rapaz Latino-Americano*, *Como Nossos Pais*, *Velha Roupa Colorida* e a faixa-título.
 
 {% assign imagem_belchior_palco = site.static_files | where: "path", "/assets/uploads/belchior-palco.webp" | first %}
+{% unless imagem_belchior_palco %}{% assign imagem_belchior_palco = site.static_files | where: "path", "/assets/uploads/Imagem do ChatGPT 29 de nov. de 2026, 21_35_18-3.png" | first %}{% endunless %}
 {% if imagem_belchior_palco %}
 <figure class="article-illustration">
-  <img src="{{ '/assets/uploads/belchior-palco.webp' | relative_url }}" alt="Ilustração artística de Belchior cantando e tocando violão diante de um microfone vintage." loading="lazy" decoding="async">
+  <img src="{{ imagem_belchior_palco.path | relative_url }}" alt="Ilustração artística de Belchior cantando e tocando violão diante de um microfone vintage." loading="lazy" decoding="async">
   <figcaption>Ilustração original gerada por IA para o Belchior Lab. Não representa uma apresentação específica.</figcaption>
 </figure>
 {% endif %}
