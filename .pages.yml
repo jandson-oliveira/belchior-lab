@@ -35,6 +35,15 @@ content:
             - tecnologia
             - musica
             - laboratorios
+      - name: music_section
+        label: "Pasta na biblioteca musical (se categoria = musica)"
+        type: select
+        options:
+          values:
+            - artistas
+            - samba-de-raiz
+            - discografia
+            - memoria-afetiva
       - name: description
         label: Resumo
         type: text
