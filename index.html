@@ -10,7 +10,7 @@
 <meta property="og:description" content="Um caderno aberto de tecnologia real e boas histórias. Projetos, erros, aprendizados e música brasileira.">
 <meta name="theme-color" content="#172a37">
 <title>Belchior Lab — Entre commits e canções</title>
-<link rel="icon" href="{{ '/assets/belchior-logo.svg?v=2' | relative_url }}" type="image/svg+xml">
+<link rel="icon" href="{{ '/assets/belchior-logo.svg' | relative_url }}" type="image/svg+xml">
 <style>
 :root{color-scheme:light;--paper:#f4eddf;--ink:#252b29;--navy:#172a37;--blue:#2861a8;--rust:#b94d38;--gold:#edb454}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif;line-height:1.6}
@@ -50,7 +50,7 @@ footer{padding:27px 0;color:#58605c;font-size:13px}footer .container{display:fle
 </head>
 <body>
 <header><div class="container"><nav aria-label="Navegação principal">
-<a class="brand" href="{{ '/' | relative_url }}"><img src="{{ '/assets/belchior-logo.svg?v=2' | relative_url }}" alt="" width="44" height="36">Belchior Lab</a>
+<a class="brand" href="{{ '/' | relative_url }}"><img src="{{ '/assets/belchior-logo.svg' | relative_url }}" alt="" width="44" height="36">Belchior Lab</a>
 <div class="nav-links"><a href="{{ '/diario/' | relative_url }}">Diário</a><a href="#projetos">Projetos</a><a href="{{ '/musica/' | relative_url }}">Música &amp; Déjà-vus</a><a href="{{ '/sobre/' | relative_url }}">Sobre</a><a href="#contato">Contato</a><a class="nav-cta" href="#publicacoes">Últimas histórias ↗</a></div>
 </nav></div></header>
 <div class="topline">Desenvolvimento · Experimentação · Música brasileira</div>
@@ -83,7 +83,7 @@ footer{padding:27px 0;color:#58605c;font-size:13px}footer .container{display:fle
 {% assign recent_posts = site.posts | slice: 0, 3 %}
 <div class="latest-grid">
 {% for post in recent_posts %}
-<a class="latest-card" href="{{ '/{{ post.url | relative_url }}' | relative_url }}">
+<a class="latest-card" href="{{ post.url | relative_url }}">
 <span class="latest-meta">{{ post.category | default: 'Artigo' | upcase | escape }} · <time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: '%d/%m/%Y' }}</time></span>
 <h3>{{ post.title | escape }}</h3>
 <p>{{ post.description | default: post.excerpt | strip_html | truncate: 140 | escape }}</p>
