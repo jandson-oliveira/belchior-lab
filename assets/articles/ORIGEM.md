@@ -14,6 +14,8 @@ Cinco artes originais geradas pela ferramenta integrada imagegen, em chamadas in
 
 A primeira parte de Dolores também recebeu arte própria, pois dividia a capa com o artigo de criação do Lab. Os três artigos de 29/11 passaram a declarar explicitamente suas imagens já usadas nos cards. O fallback que distribuía a mesma imagem entre artigos foi removido, e o CMS passou a exigir capa.
 
+Complemento de 04/12/2026: `revarie-parte1-exclusiva.jpg` foi gerada para retirar a repetição entre a Parte 1 do Revarie e o card fixo do laboratório Kubernetes. Luminária de latão iluminando fichas de eventos, com símbolo artístico de Kubernetes; mesma linguagem editorial, composição própria. A capa Kubernetes aprovada foi preservada no laboratório. A checagem inclui também os cards fixos do diário.
+
 ## Origens do samba — prévia editorial de 30/11/2026
 
 `samba-origens.webp`: capa original gerada com imagegen integrado para o artigo "As origens do samba: raízes africanas e história brasileira". Ilustração retrô em creme, azul-petróleo e terracota, com pandeiro, cavaquinho e tambor em um quintal imaginado. Não representa um acontecimento, personagem ou lugar histórico específico. Não utiliza fotografia de acervo ou letras de canções. O PNG original foi preservado na saída da ferramenta; a cópia WebP no projeto apenas comprime a distribuição, sem alterações de composição.

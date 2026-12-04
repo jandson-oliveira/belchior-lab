@@ -8,9 +8,9 @@ date: 2026-11-30 11:30:00 -0300
 category: tecnologia
 author: Jandson Mendes
 description: "Eventos, contexto e evidências para investigar incidentes Kubernetes. Uma leitura da proposta e da evolução documentada do Revarie."
-cover: /assets/articles/k8s-retro-aprovada.jpg
-cover_alt: "Pôster retrô de Kubernetes com um leme branco, fundo azul e a inscrição K8s."
-image_credit: "Arte editorial gerada por IA, já aprovada para o Belchior Lab. Não representa a interface do Revarie."
+cover: /assets/articles/revarie-parte1-exclusiva.jpg
+cover_alt: "Luminária de latão iluminando fichas de eventos e um símbolo de Kubernetes em uma mesa azul-petróleo."
+image_credit: "Ilustração editorial exclusiva gerada por IA para o Belchior Lab; não representa a interface do Revarie."
 ---
 
 Um Pod ficou indisponível. Apareceu um evento. Alguma configuração mudou. Cada informação existe em um lugar, mas o problema só começa a fazer sentido quando conseguimos olhar para a sequência e para o contexto.
