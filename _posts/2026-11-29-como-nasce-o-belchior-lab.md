@@ -2,6 +2,9 @@
 title: "Como nasce o Belchior Lab: do repositório ao primeiro site"
 date: 2026-11-29
 category: tecnologia
+cover: /assets/articles/origem-lab-v2.jpg
+cover_alt: "Mesa de criação do laboratório, com caderno de projetos e computador."
+image_credit: "Ilustração editorial gerada por IA para o Belchior Lab."
 description: Os primeiros passos para criar um portal público, didático e
   gratuito usando GitHub Pages. Uma jornada de aprendizado que está apenas
   começando.

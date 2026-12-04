@@ -7,8 +7,8 @@ series: revarie-flags
 series_title: Revarie Flags
 series_part: 2
 description: "A interface evoluiu. Um scanner de referências em Go começa outra etapa, ainda em revisão: aproximar a gestão das flags do código que as utiliza."
-cover: /assets/articles/feature-flags-retro.jpg
-cover_alt: "Pôster retrô com bandeira e chave de ativação em creme e azul-petróleo."
+cover: /assets/articles/flags-parte2-exclusiva.jpg
+cover_alt: "Lupa sobre uma faixa de código abstrato marcada por pequenas bandeiras, em uma gravura retrô."
 image_credit: "Ilustração editorial gerada por IA para o Belchior Lab; não é captura do Revarie Flags."
 ---
 

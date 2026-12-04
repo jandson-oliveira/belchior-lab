@@ -1,5 +1,19 @@
 # Artes do diário
 
+Regra editorial: cada artigo precisa de uma capa própria. Não reutilizar a capa de outro artigo, inclusive entre partes da mesma série. Antes de preparar a publicação, executar `python tools/check-article-covers.py`. A checagem rejeita capas ausentes e arquivos idênticos mesmo com nomes diferentes; a avaliação de semelhança visual continua sendo editorial.
+
+## Capas exclusivas das séries — 03/12/2026
+
+Cinco artes originais geradas pela ferramenta integrada imagegen, em chamadas independentes, para substituir as repetições. Composição horizontal 5:3, textura de impressão dos anos 1970, papel creme, azul-petróleo, terracota e mostarda. Sem fotografias de terceiros ou capturas dos aplicativos. Os PNGs originais foram preservados na saída da ferramenta; os JPEGs do site apenas comprimem o formato, sem alteração de composição.
+
+- `dolores-parte1-exclusiva.jpg`: bússola de latão e fio desenhando um caminho de retorno; experimentar preservando a possibilidade de voltar.
+- `dolores-parte2-exclusiva.jpg`: caixas de fichas conectadas por uma fita, simbolizando memória e continuidade do trabalho.
+- `flags-parte2-exclusiva.jpg`: lupa, referências de código abstrato e bandeiras; leitura estática e localização de referências.
+- `revarie-parte2-exclusiva.jpg`: folhas translúcidas, lemes sobrepostos e linha temporal; comparação e investigação de mudanças. Símbolos artísticos, sem endosso oficial ou representação de arquitetura.
+- `the-cradle-parte1-exclusiva.jpg`: maleta transportável com módulos de madeira e cápsula âmbar; metáfora do laboratório transportável, não equipamento real.
+
+A primeira parte de Dolores também recebeu arte própria, pois dividia a capa com o artigo de criação do Lab. Os três artigos de 29/11 passaram a declarar explicitamente suas imagens já usadas nos cards. O fallback que distribuía a mesma imagem entre artigos foi removido, e o CMS passou a exigir capa.
+
 ## Origens do samba — prévia editorial de 30/11/2026
 
 `samba-origens.webp`: capa original gerada com imagegen integrado para o artigo "As origens do samba: raízes africanas e história brasileira". Ilustração retrô em creme, azul-petróleo e terracota, com pandeiro, cavaquinho e tambor em um quintal imaginado. Não representa um acontecimento, personagem ou lugar histórico específico. Não utiliza fotografia de acervo ou letras de canções. O PNG original foi preservado na saída da ferramenta; a cópia WebP no projeto apenas comprime a distribuição, sem alterações de composição.

@@ -7,8 +7,8 @@ series: dolores
 series_title: Dolores
 series_part: 2
 description: "A Dolores começa a ligar sua ideia de continuidade a um laboratório real. O que já foi ensaiado e o que ainda precisa amadurecer."
-cover: /assets/articles/origem-lab-v2.jpg
-cover_alt: "Ilustração retrô de uma mesa com caderno, computador e vinil."
+cover: /assets/articles/dolores-parte2-exclusiva.jpg
+cover_alt: "Duas caixas de fichas de memória conectadas por uma fita terracota, com luz de fim de tarde."
 image_credit: "Ilustração editorial gerada por IA para o Belchior Lab; não é captura da Dolores."
 ---
 

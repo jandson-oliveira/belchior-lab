@@ -50,6 +50,7 @@ content:
       - name: cover
         label: Imagem de capa
         type: image
+        required: true
       - name: image_credit
         label: Crédito e licença da imagem
         type: string

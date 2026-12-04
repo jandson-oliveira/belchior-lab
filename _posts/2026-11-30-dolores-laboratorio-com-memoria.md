@@ -8,8 +8,8 @@ date: 2026-11-30 11:50:00 -0300
 category: tecnologia
 author: Jandson Mendes
 description: "Um laboratório de desenvolvimento com cópias de trabalho, testes, memória e revisão humana. A proposta da Dolores e o que sua documentação já permite contar."
-cover: /assets/articles/origem-lab-v2.jpg
-cover_alt: "Ilustração de um caderno de projetos ao lado de computador, teclado e disco de vinil."
+cover: /assets/articles/dolores-parte1-exclusiva.jpg
+cover_alt: "Bússola de latão e fio azul traçando um caminho de volta sobre papel, em uma composição retrô."
 image_credit: "Ilustração editorial gerada por IA para o Belchior Lab; não é captura da Dolores."
 ---
 

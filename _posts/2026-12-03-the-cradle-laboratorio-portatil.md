@@ -7,9 +7,9 @@ series: the-cradle
 series_title: The Cradle
 series_part: 1
 description: "Dentro da Dolores, um ensaio com Python e Redis começa a responder como transportar um laboratório e retomar o trabalho sem mexer no original."
-cover: /assets/articles/publicacao-v2.jpg
-cover_alt: "Ilustração retrô de um ambiente de trabalho tecnológico sobre uma mesa."
-image_credit: "Ilustração editorial gerada por IA para o Belchior Lab; imagem de acervo, não representa a interface do The Cradle."
+cover: /assets/articles/the-cradle-parte1-exclusiva.jpg
+cover_alt: "Maleta azul-petróleo com módulos de madeira e uma cápsula de memória âmbar, representando um laboratório transportável."
+image_credit: "Ilustração editorial exclusiva gerada por IA para o Belchior Lab; não representa a interface ou a arquitetura real do The Cradle."
 ---
 
 O experimento funcionou. Agora tente levá-lo para outra pasta e continuar de onde parou.

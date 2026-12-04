@@ -2,6 +2,9 @@
 title: "Belchior: o rapaz de Sobral que resolveu cantar o mundo"
 date: 2026-11-29
 category: musica
+cover: /assets/uploads/belchior-sobral.webp
+cover_alt: "Ilustração editorial de Belchior em uma mesa, com livros e violão."
+image_credit: "Ilustração editorial do acervo do Belchior Lab."
 music_section: artistas
 description: "De Sobral ao disco Alucinação: a história de Belchior, entre seminário, medicina, poesia e um bigode que virou marca registrada."
 ---

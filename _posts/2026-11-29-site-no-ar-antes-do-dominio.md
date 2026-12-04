@@ -2,6 +2,9 @@
 title: "O site ficou pronto antes do domínio — e isso foi uma boa ideia"
 date: 2026-11-29
 category: tecnologia
+cover: /assets/articles/publicacao-v2.jpg
+cover_alt: "Mesa de trabalho ao entardecer com computador e anotações sobre a publicação de um site."
+image_credit: "Ilustração editorial gerada por IA para o Belchior Lab."
 description: "GitHub Pages, Jekyll, DNS e um Pull Request: como colocar um laboratório no ar sem esperar por um endereço personalizado."
 ---
 

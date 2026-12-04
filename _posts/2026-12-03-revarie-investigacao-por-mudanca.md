@@ -7,8 +7,8 @@ series: revarie
 series_title: Revarie
 series_part: 2
 description: "Uma leitura da investigação por mudança documentada no Revarie: comparar configurações, preservar contexto e não confundir proximidade com causa."
-cover: /assets/articles/k8s-retro-aprovada.jpg
-cover_alt: "Pôster retrô azul de Kubernetes, com leme branco e a inscrição K8s."
+cover: /assets/articles/revarie-parte2-exclusiva.jpg
+cover_alt: "Folhas translúcidas sobrepostas com símbolos de leme e uma linha temporal, representando investigação de mudanças."
 image_credit: "Arte editorial gerada por IA, já aprovada para o Belchior Lab; não representa a interface do Revarie."
 ---
 
