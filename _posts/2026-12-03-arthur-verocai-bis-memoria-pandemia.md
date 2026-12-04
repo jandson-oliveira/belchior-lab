@@ -4,7 +4,7 @@ date: 2026-12-03 12:00:00 -0300
 category: musica
 music_section: memoria-afetiva
 author: Jandson Mendes
-description: "Uma live do djthiagoxa no Discord, em plena pandemia, e duas músicas de Arthur Verocai que continuam trazendo uma energia boa."
+description: "Uma live do djthiagoxa, em plena pandemia, e duas músicas de Arthur Verocai que continuam trazendo uma energia boa."
 cover: /assets/articles/arthur-verocai-toca-discos-v2.webp
 cover_alt: "Ilustração retrô de Arthur Verocai sentado ao lado de um toca-discos de madeira, diante de uma paisagem ao entardecer."
 image_credit: "Ilustração editorial gerada por IA para o Belchior Lab. Representação artística de Arthur Verocai; não é fotografia documental."
@@ -12,7 +12,7 @@ image_credit: "Ilustração editorial gerada por IA para o Belchior Lab. Represe
 
 Tem música que a gente escuta e gosta. E tem música que guarda um pedaço da nossa vida.
 
-Na pandemia, entrar na live do **djthiagoxa no Discord** e ouvir **“Bis”, do Arthur Verocai**, virou uma dessas lembranças boas. Hoje bate uma nostalgia daquele encontro: cada um no seu canto, mas com a música aproximando a gente. No meio de um período tão difícil, aquele som trazia uma energia boa demais.
+Na pandemia, entrar na live do **djthiagoxa** e ouvir **“Bis”, do Arthur Verocai**, virou uma dessas lembranças boas. Hoje bate uma nostalgia daquele encontro: cada um no seu canto, mas com a música aproximando a gente. No meio de um período tão difícil, aquele som trazia uma energia boa demais.
 
 Verocai tem esse efeito em mim. Vez ou outra, me pego voltando a “Bis” e a **“Dedicada a Ela”**. Às vezes basta começar a tocar para aquela sensação aparecer de novo. Dá vontade de deixar o som seguir, sem pressa de escolher a próxima faixa.
 
