@@ -65,6 +65,18 @@ content:
       - name: body
         label: Conteúdo do artigo
         type: rich-text
+      - name: series
+        label: Identificador da série (opcional)
+        type: string
+      - name: series_title
+        label: Nome da série (opcional)
+        type: string
+      - name: series_part
+        label: Número da parte (opcional)
+        type: number
+      - name: permalink
+        label: Endereço permanente (opcional)
+        type: string
   - name: recados_publicos
     label: Mural — recados já aprovados
     type: file

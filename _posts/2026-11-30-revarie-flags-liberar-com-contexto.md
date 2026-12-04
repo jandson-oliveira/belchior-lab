@@ -1,5 +1,9 @@
 ---
-title: "Revarie Flags: publicar o código é só uma parte da mudança"
+title: "Revarie Flags — Parte 1: publicar o código é só uma parte da mudança"
+permalink: /diario/revarie-flags-liberar-com-contexto/
+series: revarie-flags
+series_title: Revarie Flags
+series_part: 1
 date: 2026-11-30 11:40:00 -0300
 category: tecnologia
 author: Jandson Mendes

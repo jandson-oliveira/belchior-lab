@@ -1,5 +1,9 @@
 ---
-title: "Dolores: experimentar sem perder o caminho de volta"
+title: "Dolores — Parte 1: experimentar sem perder o caminho de volta"
+permalink: /diario/dolores-laboratorio-com-memoria/
+series: dolores
+series_title: Dolores
+series_part: 1
 date: 2026-11-30 11:50:00 -0300
 category: tecnologia
 author: Jandson Mendes

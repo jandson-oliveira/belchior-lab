@@ -32,6 +32,7 @@
 {% if page.image_credit %}<figcaption class="muted" style="font-size:.8rem">{{ page.image_credit | escape }}</figcaption>{% endif %}</figure>
 {% endif %}
 {{ content }}
+{% include article-series.html %}
 <p><a href="{{ '/diario/' | relative_url }}">← Voltar ao diário</a></p>
 </article></div></main>
 <footer class="footer"><div class="wrap">Belchior Lab · Tecnologia, cultura e aprendizado · <a href="https://github.com/jandson-oliveira/belchior-lab">GitHub</a></div></footer>

@@ -1,5 +1,9 @@
 ---
-title: "Revarie: antes de agir, entender o que o cluster está dizendo"
+title: "Revarie — Parte 1: antes de agir, entender o que o cluster está dizendo"
+permalink: /diario/revarie-investigar-antes-de-agir/
+series: revarie
+series_title: Revarie
+series_part: 1
 date: 2026-11-30 11:30:00 -0300
 category: tecnologia
 author: Jandson Mendes
