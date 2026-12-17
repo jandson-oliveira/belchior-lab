@@ -5,4 +5,70 @@
 <!-- Cloudflare Web Analytics: medição agregada, sem alterar DNS ou hospedagem. -->
 <script defer type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"{{ analytics_token | escape }}"}'></script>
 {% endif %}
+{% if jekyll.environment == 'production' and analytics.enabled %}
+<aside id="bl-metrics" aria-label="Preferências de medição" hidden style="background:#101827;color:#f5f6fa;padding:14px 5%;font:15px/1.5 system-ui;text-align:center">
+  <button type="button" id="bl-options" aria-controls="bl-choices" aria-expanded="false">Preferências do Google Analytics</button>
+  <div id="bl-choices" hidden>
+    <p style="color:inherit;margin:0 auto 12px;max-width:720px">Você aceita cookies do Google Analytics para medir visitas, leituras e cliques? Se aceitar, o Belchior Lab enviará dados de navegação ao Google. A medição agregada da Cloudflare continua ativa. Você pode mudar sua escolha aqui no rodapé.</p>
+    <button type="button" id="bl-no">Recusar</button>
+    <button type="button" id="bl-yes">Aceitar</button>
+  </div>
+</aside>
+<script>
+(() => {
+  if (location.hostname !== 'belchior.is-a.dev' || window.blMetricsReady) return;
+  window.blMetricsReady = true;
+  const id = 'G-LZJKKZB135', key = 'bl-ga4-v1';
+  const root = document.getElementById('bl-metrics');
+  const panel = document.getElementById('bl-choices');
+  const options = document.getElementById('bl-options');
+  let choice, started = false;
+  try { choice = localStorage.getItem(key); } catch {}
+  root.querySelectorAll('button').forEach(b => {
+    b.style.cssText = 'cursor:pointer;font:inherit;color:#fff;background:#24344c;padding:9px 16px;border:1px solid #afc1d5;border-radius:8px;margin:3px;max-width:100%';
+  });
+  function display(open) {
+    root.hidden = false;
+    panel.hidden = !open;
+    options.hidden = open;
+    options.setAttribute('aria-expanded', String(open));
+    options.textContent = 'Google Analytics: ' + (choice === 'yes' ? 'aceito' : 'recusado') + ' · Alterar';
+  }
+  function start() {
+    if (started || choice !== 'yes') return;
+    started = true;
+    window['ga-disable-' + id] = false;
+    window.dataLayer = window.dataLayer || [];
+    function tag(){ window.dataLayer.push(arguments); }
+    tag('consent','default',{analytics_storage:'granted',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
+    tag('js',new Date());
+    tag('config',id,{cookie_domain:'belchior.is-a.dev',allow_google_signals:false,allow_ad_personalization_signals:false,
+      page_location:location.origin + location.pathname, page_referrer:document.referrer.split(/[?#]/)[0]});
+    const script = document.createElement('script');
+    script.async = true;
+    script.src = 'https://www.googletagmanager.com/gtag/js?id=' + id;
+    document.head.appendChild(script);
+  }
+  function save(next) {
+    choice = next;
+    try { localStorage.setItem(key,next); } catch {}
+    if (next === 'no') {
+      window['ga-disable-' + id] = true;
+      for (const name of ['_ga','_ga_' + id.slice(2)]) {
+        for (const suffix of ['', '; Domain=belchior.is-a.dev']) document.cookie = name+'=; Max-Age=0; Path=/'+suffix;
+      }
+      if (started) { location.reload(); return; }
+    } else start();
+    display(false);
+    options.focus();
+  }
+  options.onclick = () => { display(true); document.getElementById('bl-no').focus(); };
+  document.getElementById('bl-no').onclick = () => save('no');
+  document.getElementById('bl-yes').onclick = () => save('yes');
+  window.addEventListener('storage', e => { if (e.key === key || e.key === null) location.reload(); });
+  display(choice !== 'yes' && choice !== 'no');
+  start();
+})();
+</script>
+{% endif %}
 {% endunless %}
