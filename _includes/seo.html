@@ -1,0 +1,75 @@
+{% assign home = '/' | absolute_url %}
+{% assign canonical = page.url | remove: 'index.html' | absolute_url %}
+{% assign label = page.seo_title | default: page.title | default: site.title %}
+{% assign headline = label %}
+{% unless label contains site.title %}{% assign headline = label | append: ' · ' | append: site.title %}{% endunless %}
+{% assign summary = page.seo_description | default: page.description | default: site.description | strip_html | strip %}
+{% assign kind = page.seo_type | default: 'WebPage' %}
+{% if page.collection == 'posts' %}{% assign kind = 'BlogPosting' %}{% endif %}
+{% assign picture = page.cover | default: '/assets/articles/origem-lab-v2.jpg' %}
+{% case picture %}
+{% when '/assets/articles/bee-gees-memoria-de-um-domingo.avif' %}{% assign picture = '/assets/social/bee.jpg' %}
+{% when '/assets/articles/samba-origens.webp' %}{% assign picture = '/assets/social/samba.jpg' %}
+{% when '/assets/articles/arthur-verocai-toca-discos-v2.webp' %}{% assign picture = '/assets/social/arthur.jpg' %}
+{% when '/assets/uploads/belchior-sobral.webp' %}{% assign picture = '/assets/social/belchior.jpg' %}
+{% endcase %}
+{% assign parts = page.url | split: '/' %}{% assign section = parts[1] %}
+{% if section == 'musica' %}{% assign picture = '/assets/social/musica.jpg' %}{% endif %}
+{% if page.url contains '/musica/cartola/' %}{% assign picture = '/assets/social/cartola.jpg' %}{% endif %}
+{% assign picture = page.seo_image | default: picture | absolute_url %}
+{% assign image_alt = page.cover_alt | default: label %}
+<title>{{ headline | escape }}</title>
+<meta name="description" content="{{ summary | escape }}">
+<link rel="canonical" href="{{ canonical | escape }}">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="{{ site.title | escape }}">
+<meta property="og:type" content="{% if kind == 'BlogPosting' %}article{% else %}website{% endif %}">
+<meta property="og:url" content="{{ canonical | escape }}">
+<meta property="og:title" content="{{ headline | escape }}">
+<meta property="og:description" content="{{ summary | escape }}">
+<meta property="og:image" content="{{ picture | escape }}">
+<meta property="og:image:alt" content="{{ image_alt | escape }}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{ headline | escape }}">
+<meta name="twitter:description" content="{{ summary | escape }}">
+<meta name="twitter:image" content="{{ picture | escape }}">
+<meta name="twitter:image:alt" content="{{ image_alt | escape }}">
+{% assign parent = nil %}
+{% if section == 'diario' and canonical != home %}
+  {% unless canonical == 'https://belchior.is-a.dev/diario/' %}{% assign parent = 'Diário' %}{% endunless %}
+{% elsif section == 'musica' %}
+  {% unless canonical == 'https://belchior.is-a.dev/musica/' %}{% assign parent = 'Música' %}{% endunless %}
+{% endif %}
+{% assign site_id = home | append: '#website' %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {"@type":"WebSite","@id":{{ site_id | jsonify }},"url":{{ home | jsonify }},"name":{{ site.title | jsonify }},"inLanguage":"pt-BR"},
+    {
+      "@type":{{ kind | jsonify }},
+      "url":{{ canonical | jsonify }},
+      "name":{{ page.software_name | default: label | jsonify }},
+      "description":{{ summary | jsonify }},
+      "image":{{ picture | jsonify }},
+      "inLanguage":"pt-BR",
+      {% if kind == 'SoftwareApplication' %}"applicationCategory":"DeveloperApplication",{% endif %}
+      {% if kind == 'BlogPosting' %}
+      "headline":{{ label | jsonify }},
+      "mainEntityOfPage":{{ canonical | jsonify }},
+      {% if page.date %}"datePublished":{{ page.date | date_to_xmlschema | jsonify }},{% endif %}
+      {% if page.author %}"author":{"@type":"Person","name":{{ page.author | jsonify }}},{% endif %}
+      {% endif %}
+      "isPartOf":{"@id":{{ site_id | jsonify }}}
+    }
+    {% unless canonical == home %},
+    {"@type":"BreadcrumbList","itemListElement":[
+      {"@type":"ListItem","position":1,"name":"Belchior Lab","item":{{ home | jsonify }}},
+      {% if parent %}{"@type":"ListItem","position":2,"name":{{ parent | jsonify }},"item":{{ home | append: section | append: '/' | jsonify }}},{% endif %}
+      {"@type":"ListItem","position":{% if parent %}3{% else %}2{% endif %},"name":{{ label | jsonify }},"item":{{ canonical | jsonify }}}
+    ]}
+    {% endunless %}
+  ]
+}
+</script>
