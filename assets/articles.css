@@ -24,3 +24,14 @@
 .articles-page .footer{background:#f4eddfeb}
 @media(max-width:850px){.article-index .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:580px){.article-index .grid{grid-template-columns:1fr}.article-index .card{padding:22px}.article-cover{margin:-22px -22px 6px}.articles-page{background-attachment:scroll}}
+
+/* Descoberta editorial: recomendações e inscrição sem interferir no conteúdo do artigo. */
+.article-discovery{margin:38px 0 26px;padding-top:24px;border-top:1px solid #d7c6ae}
+.article-discovery h2{font:700 clamp(1.35rem,2.8vw,1.85rem)/1.2 Georgia,"Times New Roman",serif;margin:0 0 15px}
+.article-discovery-list{padding-left:22px;margin:0 0 24px;display:grid;gap:9px}
+.article-discovery-list a{font-weight:700;text-underline-offset:3px}
+.article-discovery-letter{padding:20px 23px;border:1px solid #dcc5a8;border-radius:13px;background:#f5e7d1;color:#20383b}
+.article-discovery-letter strong{display:block;margin-bottom:5px;font-size:1.05rem}
+.article-discovery-letter p{margin:0 0 12px;line-height:1.55;font-size:.95rem;color:#49565a}
+.article-discovery-letter a{display:inline-block;font-weight:800;color:#923e26;text-underline-offset:3px}
+@media(max-width:600px){.article-discovery{margin-top:29px}.article-discovery-letter{padding:16px}}
