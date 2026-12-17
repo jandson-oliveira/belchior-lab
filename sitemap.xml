@@ -8,7 +8,7 @@ permalink: /sitemap.xml
   {% for item in site.posts %}{% unless item.sitemap == false %}
   <url><loc>{{ item.url | absolute_url | xml_escape }}</loc></url>
   {% endunless %}{% endfor %}
-  {% for item in site.html_pages %}{% unless item.sitemap == false or item.url == '/' or item.url == '/index.html' or item.url contains '404' or item.redirect_to %}
+  {% for item in site.html_pages %}{% unless item.sitemap == false or item.url == '/' or item.url == '/index.html' or item.url contains '404' or item.url contains '/previews/' or item.url contains '/assets/' or item.redirect_to %}
   <url><loc>{{ item.url | absolute_url | xml_escape }}</loc></url>
   {% endunless %}{% endfor %}
 </urlset>
