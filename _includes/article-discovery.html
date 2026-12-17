@@ -1,0 +1,38 @@
+{% comment %}
+Descoberta: artigos relacionados pelo mesmo assunto primeiro, depois pela mesma categoria.
+A lista muda automaticamente quando novos posts são criados pelo Pages CMS.
+{% endcomment %}
+{% assign related_count = 0 %}
+<aside class="article-discovery" aria-labelledby="article-discovery-title">
+  <h2 id="article-discovery-title">Continue a leitura</h2>
+  <ul class="article-discovery-list">
+  {% if page.music_section %}
+    {% for related in site.posts %}
+      {% if related_count < 3 and related.url != page.url and related.music_section == page.music_section %}
+      <li><a href="{{ related.url | relative_url }}">{{ related.title | escape }}</a></li>
+      {% assign related_count = related_count | plus: 1 %}
+      {% endif %}
+    {% endfor %}
+  {% endif %}
+  {% for related in site.posts %}
+    {% if related_count < 3 and related.url != page.url and related.category == page.category %}
+      {% unless page.music_section and related.music_section == page.music_section %}
+      <li><a href="{{ related.url | relative_url }}">{{ related.title | escape }}</a></li>
+      {% assign related_count = related_count | plus: 1 %}
+      {% endunless %}
+    {% endif %}
+  {% endfor %}
+  {% if related_count == 0 %}
+    {% if page.category == 'musica' %}
+      <li><a href="{{ '/musica/' | relative_url }}">Explore a biblioteca Música &amp; Déjà-vus</a></li>
+    {% else %}
+      <li><a href="{{ '/diario/' | relative_url }}">Veja outras histórias do laboratório</a></li>
+    {% endif %}
+  {% endif %}
+  </ul>
+  <div class="article-discovery-letter">
+    <strong>Gostou da história?</strong>
+    <p>Receba a Carta do Lab quando prepararmos novidades sobre tecnologia, música e memórias. Inscrição gratuita, com confirmação por e-mail e cancelamento a qualquer momento.</p>
+    <a href="{{ '/#newsletter' | relative_url }}">Quero receber a Carta do Lab →</a>
+  </div>
+</aside>
