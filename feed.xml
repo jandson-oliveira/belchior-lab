@@ -1,0 +1,23 @@
+---
+layout: null
+permalink: /feed.xml
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>{{ site.title | xml_escape }}</title>
+    <link>{{ '/' | absolute_url | xml_escape }}</link>
+    <description>{{ site.description | xml_escape }}</description>
+    <language>pt-BR</language>
+    <lastBuildDate>{{ site.time | date: '%a, %d %b %Y %H:%M:%S %z' }}</lastBuildDate>
+    {% for entry in site.posts limit:20 %}
+    <item>
+      <title>{{ entry.title | xml_escape }}</title>
+      <link>{{ entry.url | absolute_url | xml_escape }}</link>
+      <guid isPermaLink="true">{{ entry.url | absolute_url | xml_escape }}</guid>
+      <pubDate>{{ entry.date | date: '%a, %d %b %Y %H:%M:%S %z' }}</pubDate>
+      <description>{{ entry.description | default: entry.excerpt | strip_html | strip_newlines | xml_escape }}</description>
+    </item>
+    {% endfor %}
+  </channel>
+</rss>

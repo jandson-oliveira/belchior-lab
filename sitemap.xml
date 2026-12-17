@@ -1,0 +1,23 @@
+---
+layout: null
+permalink: /sitemap.xml
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{% assign sitemap_pages = site.pages | sort: 'url' %}
+{% for entry in sitemap_pages %}
+  {% assign source_path = entry.path | default: '' %}
+  {% assign page_url = entry.url | default: '' %}
+  {% if source_path contains 'index.html' %}
+    {% unless page_url contains '/previews/' %}
+  <url><loc>{{ page_url | absolute_url | xml_escape }}</loc></url>
+    {% endunless %}
+  {% endif %}
+{% endfor %}
+{% for entry in site.posts %}
+  <url>
+    <loc>{{ entry.url | absolute_url | xml_escape }}</loc>
+    <lastmod>{{ entry.last_modified_at | default: entry.date | date_to_xmlschema }}</lastmod>
+  </url>
+{% endfor %}
+</urlset>

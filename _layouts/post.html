@@ -9,6 +9,7 @@
 <link rel="stylesheet" href="{{ '/assets/articles.css' | relative_url }}?v=20261130-2">
 <link rel="icon" href="{{ '/assets/belchior-logo.svg' | relative_url }}" type="image/svg+xml">
 {% include site-background.html %}
+{% include seo-head.html %}
 </head>
 <body class="articles-page article-detail">
 <a class="site-skip" href="#conteudo">Pular para o conteúdo</a>
@@ -33,6 +34,7 @@
 {% endif %}
 {{ content }}
 {% include article-series.html %}
+{% include article-discovery.html %}
 <p><a href="{{ '/diario/' | relative_url }}">← Voltar ao diário</a></p>
 </article></div></main>
 <footer class="footer"><div class="wrap">Belchior Lab · Tecnologia, cultura e aprendizado · <a href="https://github.com/jandson-oliveira/belchior-lab">GitHub</a></div></footer>
