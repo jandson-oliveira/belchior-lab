@@ -6,12 +6,24 @@
 <script defer type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"{{ analytics_token | escape }}"}'></script>
 {% endif %}
 {% if jekyll.environment == 'production' and analytics.enabled %}
-<aside id="bl-metrics" aria-label="Preferências de medição" hidden style="background:#101827;color:#f5f6fa;padding:14px 5%;font:15px/1.5 system-ui;text-align:center">
-  <button type="button" id="bl-options" aria-controls="bl-choices" aria-expanded="false">Preferências do Google Analytics</button>
+<style>
+#bl-metrics{font:14px/1.45 system-ui,sans-serif;color:#172a37;text-align:center}
+#bl-metrics [hidden],#bl-metrics[hidden]{display:none!important}
+#bl-choices{position:fixed;z-index:10000;bottom:max(14px,env(safe-area-inset-bottom));right:14px;width:min(404px,calc(100vw - 28px));max-height:75vh;overflow:auto;box-sizing:border-box;background:#fffaf0;color:#172a37;border:1px solid #c9bca6;box-shadow:0 6px 30px #10182033;border-radius:16px;padding:18px;text-align:left}
+#bl-choices strong{font:bold 20px/1.2 Georgia,serif;color:#172a37}
+#bl-choices p{font:inherit;margin:9px 0 14px;color:inherit}
+#bl-choices div{display:flex;gap:10px;flex-wrap:wrap}
+#bl-metrics button{font:600 14px/1.4 system-ui;cursor:pointer;min-height:44px;border-radius:8px;border:1px solid #172a37;background:#172a37;color:white;padding:8px 14px;flex:1}
+#bl-metrics button:hover{background:#913824}
+#bl-metrics button:focus-visible{outline:3px solid #2861a8;outline-offset:3px}
+#bl-metrics #bl-options{font-size:13px;background:#f4eddf;color:#172a37;margin:8px auto;text-decoration:underline}
+</style>
+<aside id="bl-metrics" aria-label="Preferências de medição" hidden>
+  <button type="button" id="bl-options" aria-controls="bl-choices" hidden>Preferências do Google Analytics</button>
   <div id="bl-choices" hidden>
-    <p style="color:inherit;margin:0 auto 12px;max-width:720px">Você aceita cookies do Google Analytics para medir visitas, leituras e cliques? Se aceitar, o Belchior Lab enviará dados de navegação ao Google. A medição agregada da Cloudflare continua ativa. Você pode mudar sua escolha aqui no rodapé.</p>
-    <button type="button" id="bl-no">Recusar</button>
-    <button type="button" id="bl-yes">Aceitar</button>
+    <strong>Como você usa o Belchior Lab?</strong>
+    <p>Podemos usar cookies do Google Analytics para medir visitas, tempo de leitura e cliques? Se aceitar, enviaremos dados de navegação ao Google. A medição agregada da Cloudflare continua ativa. Você pode mudar sua escolha no rodapé.</p>
+    <div><button type="button" id="bl-no">Recusar</button><button type="button" id="bl-yes">Aceitar</button></div>
   </div>
 </aside>
 <script>
@@ -24,9 +36,6 @@
   const options = document.getElementById('bl-options');
   let choice, started = false;
   try { choice = localStorage.getItem(key); } catch {}
-  root.querySelectorAll('button').forEach(b => {
-    b.style.cssText = 'cursor:pointer;font:inherit;color:#fff;background:#24344c;padding:9px 16px;border:1px solid #afc1d5;border-radius:8px;margin:3px;max-width:100%';
-  });
   function display(open) {
     root.hidden = false;
     panel.hidden = !open;
@@ -60,12 +69,15 @@
       if (started) { location.reload(); return; }
     } else start();
     display(false);
-    options.focus();
+    options.focus({preventScroll:true});
   }
   options.onclick = () => { display(true); document.getElementById('bl-no').focus(); };
   document.getElementById('bl-no').onclick = () => save('no');
   document.getElementById('bl-yes').onclick = () => save('yes');
-  window.addEventListener('storage', e => { if (e.key === key || e.key === null) location.reload(); });
+  window.addEventListener('storage', e => { if (e.key !== key && e.key !== null) return;
+    choice = e.newValue;
+    if (choice !== 'yes' && started) { window['ga-disable-' + id] = true; location.reload(); return; }
+    display(!choice); start(); });
   display(choice !== 'yes' && choice !== 'no');
   start();
 })();
