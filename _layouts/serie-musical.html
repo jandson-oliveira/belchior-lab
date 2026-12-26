@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="pt-BR">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#082e35">
+{% include seo.html %}
+
+<link rel="icon" href="{{ '/assets/belchior-logo.svg' | relative_url }}?v=2" type="image/svg+xml">
+<link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}"><link rel="stylesheet" href="{{ '/assets/editorial-pages.css' | relative_url }}?v=20261130-1">
+{% include site-background.html %}
+</head>
+<body class="editorial-page editorial-cartola"><a class="editorial-skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="site-head"><div class="wrap nav"><a class="brand" href="{{ '/' | relative_url }}"><img class="brand-icon" src="{{ '/assets/belchior-logo.svg' | relative_url }}?v=2" alt=""> Belchior<span>Lab</span></a><nav class="links" aria-label="Navegação principal"><a href="{{ '/' | relative_url }}">Início</a><a href="{{ '/sobre/' | relative_url }}">Sobre</a><a href="{{ '/#projetos' | relative_url }}">Projetos</a><a href="{{ '/diario/' | relative_url }}">Diário</a><a href="{{ '/musica/' | relative_url }}">Música &amp; Déjà-vus</a></nav></div></header>
+<main id="conteudo" tabindex="-1">
+<div class="page-head music-article-head">
+  <div class="wrap editorial-hero">
+    <div class="editorial-hero-copy">
+      <div class="kicker">Música &amp; Déjà-vus · Artistas · Parte {{ page.part }}</div>
+      <h1>{{ page.title | escape }}</h1>
+      <p class="lead">{{ page.lead | escape }}</p>
+      <p>Artigo escrito por <strong>{{ page.author | escape }}</strong> com base nas <a href="#fontes">pesquisas citadas ao final do texto</a>.</p>
+      <p class="music-meta">Leitura de {{ page.reading_minutes }} minutos · Biografia · <time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: '%d/%m/%Y' }}</time></p>
+    </div>
+    <figure class="editorial-cover">
+      <img src="{{ page.portrait | relative_url }}" alt="{{ page.cover_alt | escape }}" width="{{ page.portrait_width }}" height="{{ page.portrait_height }}" fetchpriority="high">
+      <figcaption>{{ page.image_credit | escape }}</figcaption>
+    </figure>
+  </div>
+</div>
+<section class="section"><div class="wrap"><div class="music-article-layout">
+<article class="prose">
+{{ content }}
+<p><a href="{{ '/musica/artistas/' | relative_url }}">← Voltar para Artistas</a></p>
+</article>
+<aside class="music-aside" aria-label="Sobre esta matéria"><div class="music-aside-inner">
+  <span class="tag">{{ page.artist | escape }} · PARTE {{ page.part }}</span>
+  <h3>{{ page.series_title | escape }}</h3>
+  <p>{{ page.series_note | escape }}</p>
+  <a class="btn" href="{{ page.related_url | relative_url }}">{{ page.related_label | escape }}</a>
+  <div class="music-rule"></div>
+  <span class="music-aside-note">Belchior Lab · Memória e cultura brasileira</span>
+</div></aside>
+</div></div></section>
+</main><footer class="footer"><div class="wrap">Belchior Lab · Tecnologia, música e aprendizado · <a href="https://github.com/jandson-oliveira/belchior-lab">GitHub</a></div></footer>
+{% include web-analytics.html %}
+</body></html>
